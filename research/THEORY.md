@@ -1,5 +1,7 @@
 # Theory — v4.2 (2026-11-30)
 
+> Generic theory expansion is paused pending measured evidence for the [diagnostic hypothesis](RESEARCH_DIRECTION.md#current-decision).
+
 > Historical theory record. Active problem and candidate: [RESEARCH_DIRECTION.md](RESEARCH_DIRECTION.md) (2026-12-03). Retain these derivations and their limits; do not treat old open lists as the active roadmap.
 
 ## Scope

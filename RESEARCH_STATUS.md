@@ -1,5 +1,9 @@
 # Research status — 2026-12-04 (physical concept reparameterization)
 
+## Current decision
+
+Physical reparameterization is on hold. Sample 16 fails eligibility. See the [decision and conditions for resuming](research/RESEARCH_DIRECTION.md#current-decision).
+
 ## Active handoff
 PR8c DERIVED: [parity decomposition and representation sufficiency](research/RESEARCH_DIRECTION.md). Unique odd/even split; symmetric pair MSE identifies only swap violation energy without truth. Exact cut-based split iff swapped teacher output constant on fibers; sharp component minimax radius quarter swapped-output diameter. Classical parity/projection and prior PR3/C25 overlap; official group averaging literature abstracts checked. No new empirical result or novelty; freeze generic symmetry branch, resume only with concrete utility/new eligible evidence, physical gates unchanged.
 

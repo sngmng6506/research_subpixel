@@ -1,5 +1,7 @@
 # Research roadmap (2026-11-30)
 
+> Current milestone: Sample 16 screened out. Hold pending independently calibrated sessions for the [diagnostic comparison](RESEARCH_DIRECTION.md#current-decision).
+
 > Historical roadmap (preserved). The user-approved active sequence is in [RESEARCH_DIRECTION.md](RESEARCH_DIRECTION.md), section 5. Previous gates and negative results remain evidence; do not follow superseded exploratory next steps.
 Goal: AI top-conference contribution grounded in subpixel localization, not camera reconstruction. CVPR/ICCV/ECCV primary; general ML venues conditional on broader methodological novelty.
 

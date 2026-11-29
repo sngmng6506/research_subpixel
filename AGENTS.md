@@ -1,4 +1,6 @@
 # Research workflow
+
+- Current decision supersedes the previous active sequence below. Hold PR research pending independent measured episodes for the diagnostic comparison.
 - Active direction approved 2026-12-04: follow [research/RESEARCH_DIRECTION.md](research/RESEARCH_DIRECTION.md), PR1–PR2 physical concept reparameterization. Freeze teacher; preserve prediction and evaluate physical activation/intervention fidelity, stability, residual leakage against matched probes/DAS/replay. Subpixel/optics first testbed; pretrained backbones/VLM conditional extensions. A1/A2 and ST/PX/M historical results and independent physical gates preserved; no established novelty.
 - Keep localization (continuous coordinates from discrete observations) central; target CVPR/ICCV/ECCV first. Theory before architecture or performance optimization.
 - Read research/THEORY.md and research/ROADMAP.md before continuing. Record material results, decisions, assumptions, counterexamples, limitations, and next steps; no chat transcripts.
