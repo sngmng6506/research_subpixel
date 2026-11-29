@@ -22,3 +22,15 @@ Rank-based selective correction (integer fallback retained, not removal): oracle
 ## Decision
 Evidence of useful supervised contextual shrinkage on previously explored development scenes, not a deep-learning novelty; no architecture escalation. Require locked independent scenes/devices, exact perfect-Q paper comparator and strong alternative interpolation / direct residual regression; separate coarse-match correctness from conditional local correction. Need ablation of extra search features and equal computation, all-population policy with robust MAE/quantile objectives, and label/vertical-filter sensitivity. Conditional inlier improvements do not justify claiming better overall matching. Real optical mechanism not identified. Complete report, point arrays (GT/d0/base offsets then named features; predicted offsets separate, scene IDs), source in conversation artifact middlebury_reliability_v30.zip; no raw images committed.
 Reproduce after v2.9 run: python experiments/reliability_diagnostic.py data/middlebury_q/trainingQ results/reliability_v30 --baseline results/middlebury_q_dev (new output directory, install numpy pillow scikit-learn). 
+## Two-scene transfer decision
+
+HYPOTHESIS. Linear context shrinkage reduces the all-match error rate above 0.5 Q px on both ArtL and Teddy. Freeze the development extractor and policies, fit on all development frozen rows, evaluate feature, constant and linear on identical available matches. Both test scenes have official dyavg=dymax=0 and no pixelwise vertical map. Apply the official nonocclusion mask and finite horizontal GT. Exclude exposure/rectification variants of development scenes. Before scoring, choose a screening margin of 0.5 percentage points versus each control on each scene and maximum MAE increase 0.005 Q px versus each. These are operational screening choices. Treat a failed screen as grounds to stop expanding the linear rule on this task. Two scenes permit descriptive transfer evidence only.
+
+EMPIRICAL. Official data-Q, GT0-Q and GTy-Q archive SHA256 values matched MIDDLEBURY_Q_DEV.md. Deterministic run, no seed or tuning. Python 3.12, NumPy 2.5.5, sklearn 1.9.1, one OpenBLAS thread. Run python experiments/middlebury_transfer.py PATH/TO/MiddEval3/trainingQ. Development rows 12259, constant alpha 0.534569725260091. Counts and MAE below are in feature, constant, linear order.
+
+| Scene | All available | Failures | MAE (Q px) | Constant rescued/new | Linear rescued/new |
+|---|---:|---|---|---|---|
+| ArtL | 1141 | 381 / 387 / 383 | 3.559699 / 3.574117 / 3.564697 | 17 / 23 | 16 / 18 |
+| Teddy | 2295 | 508 / 540 / 516 | 2.357425 / 2.385648 / 2.372350 | 19 / 51 | 22 / 30 |
+
+Linear shrinkage lost to the original feature correction on failures and MAE in both scenes. Stop this all-match shrinkage branch. Preserve the earlier conditional development observation.

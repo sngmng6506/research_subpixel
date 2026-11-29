@@ -33,9 +33,16 @@ def segment(a,b,e):
     vals=[score(t) for t in ts]; k=np.argmax(vals)
     return ts[k], vals[k]
 
-def extract(root,scene):
+def extract(root,scene,zero_vertical_calibration=False):
     p=root/scene; left,right=[gray(p/f'im{i}.png') for i in (0,1)]
-    gt=pfm(p/'disp0GT.pfm'); vert=pfm(p/'disp0GTy.pfm'); mask=np.asarray(Image.open(p/'mask0nocc.png').convert('L'))
+    gt=pfm(p/'disp0GT.pfm')
+    if zero_vertical_calibration:
+        calibration=dict(line.split('=',1) for line in (p/'calib.txt').read_text().splitlines() if '=' in line)
+        assert float(calibration['dymax']) == 0 and float(calibration['dyavg']) == 0
+        vert=np.zeros_like(gt)
+    else:
+        vert=pfm(p/'disp0GTy.pfm')
+    mask=np.asarray(Image.open(p/'mask0nocc.png').convert('L'))
     assert left.shape==right.shape==gt.shape==vert.shape==mask.shape
     h,w=left.shape; ndisp=int(dict(s.split('=',1) for s in (p/'calib.txt').read_text().splitlines() if '=' in s)['ndisp'])
     out={k:[] for k in ('oracle','frozen')}

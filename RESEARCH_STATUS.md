@@ -1,5 +1,7 @@
 # Research status — 2026-12-04 (physical concept reparameterization)
 
+EMPIRICAL. [ArtL and Teddy transfer screen](research/RELIABILITY_DIAGNOSTIC.md#two-scene-transfer-decision) failed on both scenes. Close all-match linear shrinkage development. Physical research hold continues.
+
 ## Current decision
 
 Physical reparameterization is on hold. Sample 16 fails eligibility. See the [decision and conditions for resuming](research/RESEARCH_DIRECTION.md#current-decision).
