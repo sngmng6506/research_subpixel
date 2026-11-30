@@ -4,10 +4,11 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v2.4).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v2.5).
 - [Factorial residual diagnostic](research/FACTORIAL_DIAGNOSTIC.md): first synthetic image-domain comparison, including negative learning-necessity result.
 - [Held-out model-family diagnostic](research/MISSPECIFICATION.md): predeclared negative gate for current residual learning candidate.
 - [Coupled-edge diagnostic](research/COUPLED_EDGE.md): narrow-line ambiguity and learning gate.
+- [Benchmark protocol](research/BENCHMARK_PROTOCOL.md): modern refinement prior art, reference-label audit and proposed fixed-coarse relative correspondence track.
 - [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
 - [Research decisions and roadmap](research/ROADMAP.md): direction, limitations, next milestones.
 - [AGENTS.md](AGENTS.md): research documentation rules.
@@ -36,4 +37,4 @@ Run `node experiments/task_representation_checks.mjs` for algebraic task-suffici
 Run `node experiments/coupled_edge_diagnostic.mjs` for the three-seed narrow-line paired-world diagnostic; metrics in `experiments/results/coupled_edge_diagnostic.json`.
 
 ## Status
-Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Unknown-contrast coupled-edge universal recovery rejected in the relaxed model. Generic residual neural development suspended; next select an independently labeled identifiable single-image vision benchmark. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
+Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Unknown-contrast coupled-edge universal recovery rejected in the relaxed model. Generic residual neural development suspended; proposed next feasibility track is local relative correspondence in existing rectified image pairs; independent single-image absolute labels remain unresolved. Benchmark data acquisition and baseline reproduction pending. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
