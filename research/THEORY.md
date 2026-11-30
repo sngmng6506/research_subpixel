@@ -1,4 +1,4 @@
-# Theory — v3.9 (2026-11-30)
+# Theory — v4.0 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -295,12 +295,15 @@ See [TRANSFER_INFORMATION.md](TRANSFER_INFORMATION.md). In l(u)=su+phi(u)^T beta
 ## Post-calibration information value (v3.9 DERIVED)
 See [POST_CALIBRATION_VALUE.md](POST_CALIBRATION_VALUE.md). Eliminate unknown scale with anchor a!=0: r_i=y_i-(u_i/a)y_a, c=phi(u)-(u/a)phi(a), W=c^T beta-(u/a)xi_a. Scale-equivariant query predictors have form (u/a)y_a+f(r,z) for fixed scale-invariant descriptor z. Under a common finite-second-moment law, optimal squared-risk gain from z after identical calibration is exactly E[(E[W|r,z]-E[W|r])^2]. Linear Gaussian baseline augments beta with shared anchor noise, avoiding false independent contrast-noise assumptions. Analytic example: noiseless anchors 1,.5 reveal beta_2; descriptor explaining 100/101 coefficient variance provides zero extra query information, descriptor explaining 1/101 eliminates remaining .0001 um^2 query MSE at .25. Standard conditional risk and Gaussian inference applied to the phase model, not novel general theory. Related goal-oriented design and meta-learning literature verified via primary abstract records. Squared-risk benefit does not prove label saving or OOD guarantee; actual DIC experiment paused, frozen protocol unchanged.
 
+## Tolerance utility and contribution gate (v4.0 DERIVED + DECISION)
+See [CALIBRATION_CONTRIBUTION_GATE.md](CALIBRATION_CONTRIBUTION_GATE.md). For fixed tolerance tau the Bayes success action maximizes conditional mass of an interval of width 2tau; conditional mean information need not capture tolerance utility. Constructed W in {0,+1,-1} with probabilities .8/.1/.1, z=|W|, tau=.25: identical optimal MSE .2, optimal tolerance success .8 without z, .9 with z. This is standard decision analysis, not data or new general theory. Proposed evidence gate separates fixed-registration attribution from end-to-end comparison to classical bias prevention, target label use from acquisition cost, and within-device feasibility from independent setup confirmation. Freeze v3.7 experiment unchanged. No new performance trials or architecture until DIC data; if classical one-label calibration suffices or no independent transferable signal, close candidate. Proposed two-fold label reduction endpoint and tolerance/noninferiority thresholds must be locked on development data, not retrospective test choices. No established novelty.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. DIC experiment paused. Prior-transfer value now defined after identical target calibration, with shared-anchor-noise Gaussian baseline. Await frozen DIC feasibility evaluation; independent setups and distinct information gain required before high-capacity learning.
+1. DIC experiment paused; contribution and stop criteria consolidated. Execute frozen v3.7 on actual data first, then only if calibration headroom exists compare strong bias prevention and independent setup-level transfer. No more theoretical variants or neural architecture until empirical gate.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
