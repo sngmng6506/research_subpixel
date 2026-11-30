@@ -7,8 +7,8 @@ function core(){
   if(header()!=="Pf")throw Error("expected single-channel Pf");const [w,h]=header().split(/\s+/).map(Number),s=Number(header());
   if(!Number.isSafeInteger(w)||!Number.isSafeInteger(h)||w<=0||h<=0||!Number.isFinite(s)||!s||bytes.length-pos!==4*w*h)throw Error("invalid PFM");
   const v=new DataView(bytes.buffer,bytes.byteOffset+pos),data=new Float64Array(w*h);
-  for(let y=0;y<h;y++)for(let x=0;x<w;x++)data[y*w+x]=v.getFloat32(4*((h-1-y)*w+x),s<0)*Math.abs(s);
-  return {w,h,data};
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++)data[y*w+x]=v.getFloat32(4*((h-1-y)*w+x),s<0);
+  return {w,h,data,scale:Math.abs(s)};
  }
  function score(a,b){const den=Math.sqrt(dot(a,a)*dot(b,b));return den>1e-14?dot(a,b)/den:-Infinity}
  function segment(a,b,e,maxOffset=1){ // maximize ZNCC on raw-feature linear interpolation, after centering
@@ -33,14 +33,16 @@ function core(){
   for(const a of [right,gt,mask,...(vertical?[vertical]:[])])if(a.w!==w||a.h!==h||a.data.length!==w*h)throw Error("shape mismatch");
   if(!Number.isInteger(ndisp)||ndisp<1||!Number.isInteger(radius)||radius<1||!Number.isInteger(stride)||stride<1||!["oracle","frozen"].includes(track))throw Error("invalid options");
   const patch=(im,x,y)=>{if(x-radius<0||x+radius>=w)return null;let p=[];for(let j=y-radius;j<=y+radius;j++)for(let i=x-radius;i<=x+radius;i++)p.push(im.data[j*w+i]);return center(p)};
+  let cachedY=-1,rightCache=[];
+  function rightPatch(x,y){if(y!==cachedY){cachedY=y;rightCache=[]}if(x-radius<0||x+radius>=w)return null;return rightCache[x]??(rightCache[x]=patch(right,x,y))}
   const data=[],counts={sampled:0,masked:0,vertical:0,eligible:0,coarse_unavailable:0,fallback:0};
   for(let y=radius;y<h-radius;y+=stride)for(let x=radius;x<w-radius;x+=stride){
    counts.sampled++;const i=y*w+x,d=gt.data[i];if(mask.data[i]!==255||!Number.isFinite(d)){counts.masked++;continue}
    if(vertical&&(!Number.isFinite(vertical.data[i])||Math.abs(vertical.data[i])>maxY)){counts.vertical++;continue}
    counts.eligible++;const a=patch(left,x,y);let d0=0,best=-Infinity;
-   if(track==="oracle"){d0=Math.floor(d+.5);if(!patch(right,x-d0,y)||!Number.isFinite(score(a,patch(right,x-d0,y)))){counts.coarse_unavailable++;continue}}
-   else {for(let k=0;k<ndisp;k++){const b=patch(right,x-k,y);if(!b)continue;const s=score(a,b);if(s>best){d0=k;best=s}}if(!Number.isFinite(best)){counts.coarse_unavailable++;continue}}
-   const l=patch(right,x-d0+1,y),b=patch(right,x-d0,y),r=patch(right,x-d0-1,y);
+   if(track==="oracle"){d0=Math.floor(d+.5);if(!rightPatch(x-d0,y)||!Number.isFinite(score(a,rightPatch(x-d0,y)))){counts.coarse_unavailable++;continue}}
+   else {for(let k=0;k<ndisp;k++){const b=rightPatch(x-k,y);if(!b)continue;const s=score(a,b);if(s>best){d0=k;best=s}}if(!Number.isFinite(best)){counts.coarse_unavailable++;continue}}
+   const l=rightPatch(x-d0+1,y),b=rightPatch(x-d0,y),r=rightPatch(x-d0-1,y);
    const o=l&&b&&r?offsets(a,l,b,r,maxOffset):fallback();if(o.failed.some(Boolean))counts.fallback++;
    data.push({d,d0,failed:o.failed,errors:[d0-d,d0+o.parabola-d,d0+o.equiangular-d,d0+o.feature-d]});
   }
@@ -49,7 +51,7 @@ function core(){
  }
  function checks(){
   let cases=0;const assert=(b)=>{if(!b)throw Error("check "+cases);cases++};
-  for(const little of [true,false]){const head=Array.from("Pf\n2 2\n"+(little?"-1":"1")+"\n").map(c=>c.charCodeAt(0)),buf=new Uint8Array(head.length+16);buf.set(head);const v=new DataView(buf.buffer,head.length);[3,4,1,2].forEach((x,i)=>v.setFloat32(i*4,x,little));assert([...pfm(buf).data].join()==="1,2,3,4")}
+  for(const little of [true,false])for(const scale of [1,.003922]){const head=Array.from("Pf\n2 2\n"+(little?-scale:scale)+"\n").map(c=>c.charCodeAt(0)),buf=new Uint8Array(head.length+16);buf.set(head);const v=new DataView(buf.buffer,head.length);[3,4,1,2].forEach((x,i)=>v.setFloat32(i*4,x,little));assert([...pfm(buf).data].join()==="1,2,3,4")}
   const b=center([1,2,4,1]),r=center([2,1,5,3]),a=b.map((v,i)=>v*.7+r[i]*.3);assert(Math.abs(segment(a,b,r).t-.3)<1e-10);
   const w=56,h=24,make=f=>({w,h,data:Float64Array.from({length:w*h},(_,i)=>f(i%w,Math.floor(i/w)))}),texture=(x,y)=>Math.sin(.47*x+.15*y)+.3*Math.cos(.92*x-.7*y)+.2*Math.sin(.17*x*y);
   // Analytic continuous texture sampled independently at shifted coordinates; not real-camera data.
