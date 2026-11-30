@@ -1,4 +1,4 @@
-# Theory — v2.8 (2026-11-30)
+# Theory — v2.9 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -262,12 +262,15 @@ No new theory. Feature ZNCC now maximizes within matched +/-0.5 px correction do
 ## End-to-end benchmark execution readiness (v2.8 EMPIRICAL)
 No new theoretical result. Cached ZIP, PNG/PFM, both fixed-coarse tracks and scene aggregation tested end-to-end with synthetic files in independent Python/Node runtime, exact code blobs verified. Batch script records input/code hashes and enforces development scene selection. Actual Middlebury archives remain unavailable due to DNS failure; live download and actual layout unverified. No real benchmark or paper reproduction. See [BENCHMARK_PROTOCOL.md](BENCHMARK_PROTOCOL.md). Real data remains the blocking dependency.
 
+## First real-data development diagnostic (v2.9 EMPIRICAL)
+See [MIDDLEBURY_Q_DEV.md](MIDDLEBURY_Q_DEV.md). Corrected Middlebury PFM raw pixel units; 18 checks passed. Oracle pooled MAE integer/parabola/feature .249512/.212668/.234570; frozen fixed-inlier .227455/.163190/.150974 Q px (9 nonempty scenes). Feature reduces mean phase bias yet causes large oracle tail errors (14.78% >.5 px); performance ranking changes with coarse track. Distinct sample populations and scoring filter; no causal inference or AI advantage. Next diagnose confidence/selection using only observable predictors, compare classical fallback/shrinkage and held-out evaluation. No new theory.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. File-based integration tested and reproducible local batch runner implemented. Real Q data remains unavailable; next execute on actual archives and reproduce direct baselines. No learning until actual repeatable gap.
+1. Real Q development evaluation completed after PFM correction; observable confidence and tail-risk analysis next, exact paper reproduction and independent held-out evaluation still open.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
