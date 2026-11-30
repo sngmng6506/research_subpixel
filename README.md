@@ -4,9 +4,10 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v2.3).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v2.4).
 - [Factorial residual diagnostic](research/FACTORIAL_DIAGNOSTIC.md): first synthetic image-domain comparison, including negative learning-necessity result.
 - [Held-out model-family diagnostic](research/MISSPECIFICATION.md): predeclared negative gate for current residual learning candidate.
+- [Coupled-edge diagnostic](research/COUPLED_EDGE.md): narrow-line ambiguity and learning gate.
 - [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
 - [Research decisions and roadmap](research/ROADMAP.md): direction, limitations, next milestones.
 - [AGENTS.md](AGENTS.md): research documentation rules.
@@ -32,5 +33,7 @@ Run `node experiments/task_directed_model_checks.mjs` for local analytic risk an
 
 Run `node experiments/task_representation_checks.mjs` for algebraic task-sufficiency and transfer counterexamples; results in `experiments/results/task_representation_checks.json`.
 
+Run `node experiments/coupled_edge_diagnostic.mjs` for the three-seed narrow-line paired-world diagnostic; metrics in `experiments/results/coupled_edge_diagnostic.json`.
+
 ## Status
-Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Single-image spatial geometry validity under review; neural escalation suspended. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
+Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Unknown-contrast coupled-edge universal recovery rejected in the relaxed model. Generic residual neural development suspended; next select an independently labeled identifiable single-image vision benchmark. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
