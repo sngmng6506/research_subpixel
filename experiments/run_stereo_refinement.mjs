@@ -7,7 +7,7 @@ const args=process.argv.slice(2);
 if(args[0]==="--self-test"){console.log(JSON.stringify(checks(),null,2));process.exit(0)}
 const root=args.shift();if(!root)throw Error("scene directory required");
 const opts={};
-const flags=new Set(["--perfect"]),values=new Set(["--vertical","--max-y","--unit","--track","--stride","--radius","--gt","--mask","--output"]);
+const flags=new Set(["--perfect"]),values=new Set(["--vertical","--max-y","--unit","--track","--stride","--radius","--gt","--mask","--output","--max-offset","--scene-id"]);
 while(args.length){const k=args.shift();if(flags.has(k))opts[k]=true;else if(values.has(k)){if(!args.length||args[0].startsWith("--"))throw Error("missing value "+k);opts[k]=args.shift()}else throw Error("unknown option "+k)}
 if(!opts["--perfect"]&&!opts["--vertical"])throw Error("specify --perfect only for verified perfect data, or --vertical FILE for vertical-error subset");
 if(!["Q","H","F"].includes(opts["--unit"]))throw Error("explicit --unit Q|H|F required");
@@ -18,6 +18,6 @@ const calib=Object.fromEntries(readFileSync(join(root,"calib.txt"),"utf8").split
 if(Number(calib.width)!==left.w||Number(calib.height)!==left.h)throw Error("calibration/image dimension mismatch");
 const vertical=opts["--vertical"]?pfm(readFileSync(join(root,opts["--vertical"]))):null,maxY=Number(opts["--max-y"]??.05);
 if(!Number.isFinite(maxY)||maxY<0)throw Error("invalid max-y");
-const result=evaluate({left,right,gt,mask,vertical,perfect:!!opts["--perfect"],maxY,ndisp:Number(calib.ndisp),radius:Number(opts["--radius"]??2),stride:Number(opts["--stride"]??4),track:opts["--track"]??"frozen",unit:opts["--unit"]});
-const report={scene:root,rectification:vertical?"vertical-GT scoring subset":"caller-verified perfect",maxY:vertical?maxY:null,gt:opts["--gt"]??"disp0GT.pfm",mask:opts["--mask"]??"mask0nocc.png",...result};
+const result=evaluate({left,right,gt,mask,vertical,perfect:!!opts["--perfect"],maxY,ndisp:Number(calib.ndisp),radius:Number(opts["--radius"]??2),stride:Number(opts["--stride"]??4),track:opts["--track"]??"frozen",unit:opts["--unit"],maxOffset:Number(opts["--max-offset"]??.5)});
+const report={scene:root,scene_id:opts["--scene-id"]??null,rectification:vertical?"vertical-GT scoring subset":"caller-verified perfect",maxY:vertical?maxY:null,gt:opts["--gt"]??"disp0GT.pfm",mask:opts["--mask"]??"mask0nocc.png",...result};
 const out=JSON.stringify(report,null,2)+"\n";if(opts["--output"])writeFileSync(opts["--output"],out);else console.log(out);
