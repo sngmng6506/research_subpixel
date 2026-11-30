@@ -4,7 +4,7 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v3.1).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v3.2).
 - [Factorial residual diagnostic](research/FACTORIAL_DIAGNOSTIC.md): first synthetic image-domain comparison, including negative learning-necessity result.
 - [Held-out model-family diagnostic](research/MISSPECIFICATION.md): predeclared negative gate for current residual learning candidate.
 - [Coupled-edge diagnostic](research/COUPLED_EDGE.md): narrow-line ambiguity and learning gate.
@@ -12,6 +12,7 @@ Develop a theoretically grounded AI method for robust, continuous subpixel local
 - [First real Middlebury Q diagnostic](research/MIDDLEBURY_Q_DEV.md): PFM correction, paired scene results and tail-error analysis.
 - [Reliability diagnostic](research/RELIABILITY_DIAGNOSTIC.md): scene-held-out contextual shrinkage and all-match limitation.
 - [Reliability ablation](research/RELIABILITY_ABLATION.md): local vs extra-search features, direct/mixture baselines, robust optimization limitation.
+- [MAE refinement and proposed validity focus](research/MAE_REFINEMENT.md): converged smooth surrogate and non-accuracy research hypothesis.
 - [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
 - [Research decisions and roadmap](research/ROADMAP.md): direction, limitations, next milestones.
 - [AGENTS.md](AGENTS.md): research documentation rules.
@@ -44,4 +45,4 @@ Run `node experiments/run_stereo_refinement.mjs --self-test` for fixed-coarse ev
 For the end-to-end synthetic file integration check: `python -m pip install numpy pillow`, then `python experiments/test_middlebury_q.py`. For actual official Q development data on a networked machine: `python experiments/run_middlebury_q.py --root data/middlebury_q --output results/middlebury_q_dev --download` (requires Pillow and Node; output must be new). See protocol for provenance and limits.
 
 ## Status
-Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Unknown-contrast coupled-edge universal recovery rejected in the relaxed model. Generic residual neural development suspended; proposed next feasibility track is local relative correspondence in existing rectified image pairs; independent single-image absolute labels remain unresolved. Local batch runner and file-based synthetic end-to-end test completed. User-uploaded Q archives evaluated after PFM unit correction; first real development scores recorded, 9 nonempty scenes. Scene-held-out contextual shrinkage improves conditional localization, not all-match MAE. Local-only shrinkage competitive; robust optimizer incomplete. Locked held-out testing, exact paper reproduction and stronger baselines pending. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
+Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Unknown-contrast coupled-edge universal recovery rejected in the relaxed model. Generic residual neural development suspended; proposed next feasibility track is local relative correspondence in existing rectified image pairs; independent single-image absolute labels remain unresolved. Local batch runner and file-based synthetic end-to-end test completed. User-uploaded Q archives evaluated after PFM unit correction; first real development scores recorded, 9 nonempty scenes. Scene-held-out contextual shrinkage improves conditional localization, not all-match MAE. Local-only shrinkage competitive; smooth robust surrogate certified to stated numerical tolerance. Validity-centric contribution proposed, not established. Locked held-out testing, exact paper reproduction and stronger baselines pending. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
