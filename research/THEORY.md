@@ -1,4 +1,4 @@
-# Theory — v2.9 (2026-11-30)
+# Theory — v3.0 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -265,12 +265,15 @@ No new theoretical result. Cached ZIP, PNG/PFM, both fixed-coarse tracks and sce
 ## First real-data development diagnostic (v2.9 EMPIRICAL)
 See [MIDDLEBURY_Q_DEV.md](MIDDLEBURY_Q_DEV.md). Corrected Middlebury PFM raw pixel units; 18 checks passed. Oracle pooled MAE integer/parabola/feature .249512/.212668/.234570; frozen fixed-inlier .227455/.163190/.150974 Q px (9 nonempty scenes). Feature reduces mean phase bias yet causes large oracle tail errors (14.78% >.5 px); performance ranking changes with coarse track. Distinct sample populations and scoring filter; no causal inference or AI advantage. Next diagnose confidence/selection using only observable predictors, compare classical fallback/shrinkage and held-out evaluation. No new theory.
 
+## Local correction reliability (v3.0 DERIVED + EMPIRICAL)
+For coarse residual t=d*-d0 and proposed correction u, contextual shrinkage alpha(z) in [0,1] minimizes conditional squared loss E[(t-alpha u)^2|z] at clip(E[ut|z]/E[u^2|z],0,1) if E[u^2|z]>0, by quadratic minimization; if denominator zero any alpha equivalent. For clipped training target, this is the clipped-target risk, not necessarily the true full-disparity risk. Standard regression, not novelty. Any correction bounded |delta|<=r satisfies |d0+delta-d*|>=max(0,|d0-d*|-r); no local refiner can fix arbitrarily wrong coarse correspondences. See [RELIABILITY_DIAGNOSTIC.md](RELIABILITY_DIAGNOSTIC.md): exact v2.9 baseline count/MAE reproduction, 9-scene LOSO. Quadratic context shrinkage gives .177796 oracle and .140467 frozen-inlier MAE vs feature .234570/.150974 Q px, but frozen all worsens 7.908954->7.916523. Linear nearly as effective. No independent test data, no neural novelty. Additional full/reverse matching computation and GT-defined evaluation subsets; no GT feature other than privileged oracle coarse coordinate. Require locked evaluation and stronger baselines before architecture selection.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. Real Q development evaluation completed after PFM correction; observable confidence and tail-risk analysis next, exact paper reproduction and independent held-out evaluation still open.
+1. Real Q LOSO context shrinkage improves conditional local refinement, not all-match MAE. Next locked held-out/device data, equal-computation ablation and stronger direct baselines; no neural escalation yet.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
