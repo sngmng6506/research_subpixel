@@ -49,3 +49,10 @@ Evidence: primary landing pages/abstracts and indexed descriptions checked, not 
 - [Grossberg and Nayar, TPAMI 2003](https://cave.cs.columbia.edu/old/publications/pdfs/Grossberg_PAMI03.pdf): camera response recovery and ambiguity under exposure variation.
 - [Grossberg and Nayar, TPAMI 2004](https://pubmed.ncbi.nlm.nih.gov/15641715/): modeling the space of response functions.
 Primary records/abstracts checked, not full-text audit. Exposure-based response calibration and low-dimensional response priors are established. v1.5 finite-edge ambiguity and polynomial cancellation are derived diagnostic results, not verified novel contributions. Do not claim novelty for radiometric calibration; compare against it at equal acquisition budget. Next evaluate residual learnability and stationarity under controlled physical compositions.
+
+## v1.8 active measurement overlap
+- [Balcan, Beygelzimer, Langford, Agnostic Active Learning, 2006](https://www.cs.cmu.edu/~ninamf/papers/active-final.pdf): noiseless threshold bisection and logarithmic versus inverse-accuracy passive query complexity are established.
+- [Ramdas et al., AISTATS 2014](https://proceedings.mlr.press/v33/ramdas14.html): minimax active/passive threshold estimation with feature noise.
+- [Bisection Search with Noisy Responses](https://doi.org/10.1137/120861898): existing noisy bisection literature.
+- [Computing c-optimal experimental designs using the simplex method of linear programming](https://www.sciencedirect.com/science/article/pii/S0167947308003320): task-specific linear functional measurement design is established.
+Primary abstracts/indexed passages screened; no exhaustive citation audit. The v1.8 finite-frame lower bound and rank-based reduction concern a particular shared monotone edge model. Neither bisection nor task-directed acquisition constitutes AI novelty. Shared-reference feasibility and drift must be independently checked before further method development.
