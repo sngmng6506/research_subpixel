@@ -4,8 +4,9 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v1.6).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v1.7).
 - [Factorial residual diagnostic](research/FACTORIAL_DIAGNOSTIC.md): first synthetic image-domain comparison, including negative learning-necessity result.
+- [Held-out model-family diagnostic](research/MISSPECIFICATION.md): predeclared negative gate for current residual learning candidate.
 - [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
 - [Research decisions and roadmap](research/ROADMAP.md): direction, limitations, next milestones.
 - [AGENTS.md](AGENTS.md): research documentation rules.
@@ -17,5 +18,7 @@ Run `python experiments/phase_oracle.py` with NumPy installed. Synthetic coordin
 
 Run `node experiments/factorial_diagnostic.mjs` for the deterministic anchored image-domain diagnostic; recorded metrics in `experiments/results/factorial_diagnostic.json`.
 
+Run `node experiments/misspecification_diagnostic.mjs` for the three-seed held-out family test; complete metrics in `experiments/results/misspecification_diagnostic.json`.
+
 ## Status
-Theoretical design. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
+Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; neural escalation suspended. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
