@@ -1,4 +1,4 @@
-# Theory — v3.7 (2026-11-30)
+# Theory — v3.8 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -289,12 +289,15 @@ See [DIC_CALIBRATION_BUDGET.md](DIC_CALIBRATION_BUDGET.md). Under l(u)=s u+h(u),
 ## Frozen calibration transfer evaluation (v3.7 DECISION)
 See [DIC_TRANSFER_PROTOCOL.md](DIC_TRANSFER_PROTOCOL.md). Exposure-held-out source phase calibration with separate source scales, target-only and transferred phase baselines, nested 1/2/4/8/16/23 target-label budgets; all use identical target labels and fixed even-frame evaluation. Seven synthetic implementation checks pass; no actual DIC performance. User deferred data upload; pause this empirical track until supplied. No further synthetic performance claims or neural escalation.
 
+## Transfer information and bounded calibration error (v3.8 DERIVED + HYPOTHESIS)
+See [TRANSFER_INFORMATION.md](TRANSFER_INFORMATION.md). In l(u)=su+phi(u)^T beta with unrestricted scale, bounded source-target phase drift ||beta-beta_s||<=rho and independent label errors <=eta, a single nonzero anchor a yields exact feasible query radius rho||phi(u)-(u/a)phi(a)||+eta|u/a|. For K anchors, weights w^T U=u give exact worst-case affine prediction error rho||phi(u)-H^T w||+eta||w||_1; minimize convex bound. Conditional model and prior radius, not measured DIC validity or novel optimal-recovery theory. Without bounded target drift, source prior does not certify missing phase directions. Target-label selection from acquired frames is not physical acquisition savings. Direct literature already covers texture-spectrum interpolation bias prediction, deep/transfer DIC and optimal calibration design. Narrow candidate: learn transferable residual phase prior beyond classical prediction, at matched target-label tolerance and source cost. DIC single setup insufficient for cross-device learning claim; actual experiments remain paused. No architecture or novelty claim.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. DIC transfer evaluation protocol and code frozen and smoke-tested. User deferred upload; pause real-data experiment until available. Distinct AI contribution unverified.
+1. DIC experiment paused. Targeted novelty screen and conditional calibration transfer bounds completed. Sole candidate is residual phase-prior transfer beyond classical prediction; requires frozen DIC feasibility evaluation and multiple independent setups before high-capacity learning.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
