@@ -89,3 +89,6 @@ See [BENCHMARK_PROTOCOL.md](BENCHMARK_PROTOCOL.md) for checked primary links and
 
 ## v3.3 validity and risk-calibration overlap
 Verified current primary records/abstracts: [VALIDITY_PROTOCOL.md](VALIDITY_PROTOCOL.md). Existing stereo confidence (Hu/Mordohai, Poggi et al.), task-driven conformal UQ (ECCV 2024), Conformal Risk Control (ICLR 2024), Learn then Test and hierarchical conformal inference preclude novelty claims based solely on confidence, task-specific intervals or scene grouping. Physical feasible-set and certified registration literature review remains open. Prior v1.8–v2.5 source checks have not been independently reverified in this step; treat earlier screening descriptions as provisional until primary-source audit. No novelty established.
+
+## v3.4 physical feasible sets overlap
+[PHYSICAL_VALIDITY.md](PHYSICAL_VALIDITY.md) records checked search excerpts for CFNet CVPR 2021, possibility-theory stereo confidence intervals (arXiv:2404.06273), cost-curve ambiguity (ISPRS 2021), set-membership localization (2011). Exact continuous bounded photometric projection is equivalent to profiled L-infinity cost sublevel. Neither multimodal sets nor feasibility alone establishes novelty. No exhaustive review, no real verified bounds, no AI contribution.
