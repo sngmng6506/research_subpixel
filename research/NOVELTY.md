@@ -1,0 +1,19 @@
+# Novelty gate — initial screen (2026-11-30)
+Status: PARTIAL; primary-source abstracts/selected descriptions screened, not exhaustive full-text/citation-graph review. No validated novelty claim.
+
+| Work | Established contribution / implication |
+|---|---|
+| [Subpixel Edge Localization with Statistical Error Compensation, 1996](https://re.public.polimi.it/handle/11311/691238) | Statistical systematic localization-error compensation, including camera calibration; simple learned bias correction is insufficient novelty. |
+| [Ha et al., ICCV 2015](https://openaccess.thecvf.com/content_iccv_2015/papers/Ha_Accurate_Camera_Calibration_ICCV_2015_paper.pdf) | Known displayed patterns, Gaussian deconvolution, joint blur and subpixel feature localization; multiple observations with physics are established. |
+| [Finn et al., MAML, ICML 2017](https://proceedings.mlr.press/v70/finn17a.html) | Few-shot regression/adaptation is established. |
+| [Goal-oriented optimal experimental design, 2018](https://arxiv.org/abs/1802.06517) | Optimize uncertainty of quantity of interest rather than full inverse parameters; task-directed information selection alone is established. |
+| [Chi et al., CVPR 2021](https://openaccess.thecvf.com/content/CVPR2021/html/Chi_Test-Time_Fast_Adaptation_for_Dynamic_Scene_Deblurring_via_Meta-Auxiliary_Learning_CVPR_2021_paper.html) | Self-supervised meta-auxiliary adaptation to unseen blurred images; test-time physics adaptation alone is insufficient. |
+| [Kim, Pollefeys, Barath, ECCV 2024](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10082_ECCV_2024_paper.php) | Detector-agnostic learned subpixel offsets optimized for downstream geometry; direct refinement baseline. Relative pose error is not independent absolute edge ground truth. |
+| [Task-Driven Uncertainty Quantification in Inverse Problems via Conformal Prediction, ECCV 2024](https://arxiv.org/abs/2405.18527) | Task-level inverse-problem uncertainty; conformal + physics alone not novelty. |
+| [LUNAR, Nature Communications 2026](https://www.nature.com/articles/s41467-026-73045-9) ([accessible record](https://pmc.ncbi.nlm.nih.gov/articles/PMC13376372/)) | Self-supervised neural-physics joint molecular localization and optical aberration estimation; especially close in spirit, but microscopy emission model differs from edge imaging. Publisher full-text retrieval failed; abstract/search evidence only. |
+
+## Decision
+Reject novelty claims based only on combining physics with neural regression, joint PSF estimation, calibration, few-shot learning, uncertainty sets, or task-oriented OED. The v1.0 context-gain identity is a useful analytical baseline, not new statistical theory.
+Remaining hypothesis: learn geometry-calibrated context adaptation under a fixed support budget and unseen imaging families, using localization-relevant variation instead of full PSF reconstruction. This must show a distinct benefit over strong classical and learned context baselines; not yet a defensible paper contribution.
+## Next
+Full-text and forward/backward citation audit on direct subpixel/physics methods; define realistic episode and coordinate/shift labels. Equal acquisition and compute budgets; distinguish relative and anchored absolute tasks; held-out hardware, nuisance families and compositions. Reject if scalar calibration, conditional GLS, or standard meta-learning is sufficient. Avoid further optics-only derivations unless they change the method. No empirical result this step.
