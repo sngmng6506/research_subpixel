@@ -1,0 +1,734 @@
+{
+  "seeds": [
+    260121,
+    260122,
+    260123
+  ],
+  "noise": 0.002,
+  "cols": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rows": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "episodes_per_seed_group": 3,
+  "report": {
+    "isotropic": {
+      "count": 9,
+      "rmse": {
+        "center_area": 0.02250381960538019,
+        "quadratic_area": 0.02076358311222139,
+        "joint_iso": 0.0016986832715826282,
+        "joint_aniso": 0.0025522729053517614,
+        "joint_cubic": 0.0031791139231751773
+      },
+      "sy_rmse": 0.09392176396451594,
+      "sy_bound_count": 0,
+      "mean_residual_rms": 0.0019051847770216973
+    },
+    "anisotropic": {
+      "count": 9,
+      "rmse": {
+        "center_area": 0.014198165214144978,
+        "quadratic_area": 0.016673587609699256,
+        "joint_iso": 0.006842716035892252,
+        "joint_aniso": 0.002980292578406901,
+        "joint_cubic": 0.0028977888258723853
+      },
+      "sy_rmse": 0.08765995815858155,
+      "sy_bound_count": 0,
+      "mean_residual_rms": 0.0019498086249027538
+    },
+    "weak_curvature": {
+      "count": 9,
+      "rmse": {
+        "center_area": 0.005967481695121597,
+        "quadratic_area": 0.0031833595342002094,
+        "joint_iso": 0.0018786684922818698,
+        "joint_aniso": 0.0031172101299189905,
+        "joint_cubic": 0.003332949202609308
+      },
+      "sy_rmse": 0.4504597238092807,
+      "sy_bound_count": 6,
+      "mean_residual_rms": 0.00199177787011714
+    },
+    "laplace": {
+      "count": 9,
+      "rmse": {
+        "center_area": 0.025374918616150318,
+        "quadratic_area": 0.022160613247796914,
+        "joint_iso": 0.011059716754455636,
+        "joint_aniso": 0.007959387144842588,
+        "joint_cubic": 0.009347712541303963
+      },
+      "sy_rmse": 0.19795910669529426,
+      "sy_bound_count": 1,
+      "mean_residual_rms": 0.0058105047675576175
+    },
+    "cubic": {
+      "count": 9,
+      "rmse": {
+        "center_area": 0.014725709822717618,
+        "quadratic_area": 0.01498772019575595,
+        "joint_iso": 0.004582803078848717,
+        "joint_aniso": 0.0035066923465098777,
+        "joint_cubic": 0.002849095597325234
+      },
+      "sy_rmse": 0.08834576555527654,
+      "sy_bound_count": 0,
+      "mean_residual_rms": 0.002372113180854811
+    }
+  },
+  "variance_identity": {
+    "V": 1.2000000000000002,
+    "est": 1.1999999999999997
+  },
+  "records": [
+    {
+      "seed": 260121,
+      "group": "isotropic",
+      "errors": {
+        "center_area": 0.011005686286318594,
+        "quadratic_area": 0.01632381452351872,
+        "joint_iso": -0.0003296020916662701,
+        "joint_aniso": -0.0004398767320127339,
+        "joint_cubic": -0.00009845507276129428
+      },
+      "sy_error": 0.0025156673428118337,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0020984561687757966
+    },
+    {
+      "seed": 260121,
+      "group": "isotropic",
+      "errors": {
+        "center_area": -0.010493431004812925,
+        "quadratic_area": -0.005982050452192134,
+        "joint_iso": 0.0033362178331212133,
+        "joint_aniso": 0.0007589884067679131,
+        "joint_cubic": 0.0006482570099333729
+      },
+      "sy_error": -0.1124498883005427,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0019158199716329742
+    },
+    {
+      "seed": 260121,
+      "group": "isotropic",
+      "errors": {
+        "center_area": -0.03865536861423846,
+        "quadratic_area": -0.03228673221507167,
+        "joint_iso": 0.000651662090506322,
+        "joint_aniso": 0.0023686240030697525,
+        "joint_cubic": 0.0041935047761278155
+      },
+      "sy_error": 0.025825474568045625,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0016888843832045173
+    },
+    {
+      "seed": 260121,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": 0.023033822338764054,
+        "quadratic_area": 0.021487551041818376,
+        "joint_iso": -0.00016118813848609026,
+        "joint_aniso": -0.0003907180840007629,
+        "joint_cubic": -0.0005929846879998424
+      },
+      "sy_error": 0.002783933481687595,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0019837354140788107
+    },
+    {
+      "seed": 260121,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": 0.019382089901197164,
+        "quadratic_area": 0.022199076987415856,
+        "joint_iso": -0.0038756188302398464,
+        "joint_aniso": -0.002454728442739529,
+        "joint_cubic": -0.002338999384482815
+      },
+      "sy_error": 0.07133789542490976,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0019274971568852158
+    },
+    {
+      "seed": 260121,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": -0.017154211580975326,
+        "quadratic_area": -0.020315206406256586,
+        "joint_iso": -0.004107664151919821,
+        "joint_aniso": -0.0022975033505857057,
+        "joint_cubic": -0.0027407371916222945
+      },
+      "sy_error": 0.0012329202299488085,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0019498121052549634
+    },
+    {
+      "seed": 260121,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": 0.0019245878811043338,
+        "quadratic_area": 0.0061044431341905625,
+        "joint_iso": -0.00020695101811535332,
+        "joint_aniso": -0.002773178673524501,
+        "joint_cubic": -0.0027949436245455206
+      },
+      "sy_error": 0.3273991258349269,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.0021552459740040056
+    },
+    {
+      "seed": 260121,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": -0.01017189556497583,
+        "quadratic_area": -0.003316235458804828,
+        "joint_iso": -0.0010611656541266723,
+        "joint_aniso": -0.0024184850872166763,
+        "joint_cubic": -0.002411285912231581
+      },
+      "sy_error": -0.2343723318073898,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.001833459936449446
+    },
+    {
+      "seed": 260121,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": -0.002728219022825218,
+        "quadratic_area": 0.0010017393826831367,
+        "joint_iso": -0.0016003308643553066,
+        "joint_aniso": -0.003405376559581119,
+        "joint_cubic": -0.0047442044916414655
+      },
+      "sy_error": -0.14676685756665142,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.002246997899249387
+    },
+    {
+      "seed": 260121,
+      "group": "laplace",
+      "errors": {
+        "center_area": 0.01987024943307958,
+        "quadratic_area": 0.019323872303082384,
+        "joint_iso": 0.010122523675414087,
+        "joint_aniso": 0.001116825113326697,
+        "joint_cubic": 0.0013639567101257008
+      },
+      "sy_error": 0.019540974380961584,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.00670827039950061
+    },
+    {
+      "seed": 260121,
+      "group": "laplace",
+      "errors": {
+        "center_area": 0.006775308854290285,
+        "quadratic_area": 0.009057188354756635,
+        "joint_iso": 0.003619942515388358,
+        "joint_aniso": -0.0020510394680226807,
+        "joint_cubic": -0.00493752647279222
+      },
+      "sy_error": -0.04620039185309177,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.004081121930998395
+    },
+    {
+      "seed": 260121,
+      "group": "laplace",
+      "errors": {
+        "center_area": -0.02382374354054806,
+        "quadratic_area": -0.021519091717673244,
+        "joint_iso": -0.0001963626436963517,
+        "joint_aniso": 0.013810589279165897,
+        "joint_cubic": 0.019419737479288185
+      },
+      "sy_error": 0.22267671715757476,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.006707790379710338
+    },
+    {
+      "seed": 260121,
+      "group": "cubic",
+      "errors": {
+        "center_area": 0.014388997991129693,
+        "quadratic_area": 0.01625977425565628,
+        "joint_iso": 0.0015370282643866646,
+        "joint_aniso": -0.005076008779266766,
+        "joint_cubic": -0.002765030146320714
+      },
+      "sy_error": 0.06879887706399901,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0029161611936214926
+    },
+    {
+      "seed": 260121,
+      "group": "cubic",
+      "errors": {
+        "center_area": -0.019387619026006275,
+        "quadratic_area": -0.014999550493698222,
+        "joint_iso": 0.0037012470964153388,
+        "joint_aniso": 0.006195066473423827,
+        "joint_cubic": 0.003217240366006513
+      },
+      "sy_error": 0.18220300831239244,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0023982289026486282
+    },
+    {
+      "seed": 260121,
+      "group": "cubic",
+      "errors": {
+        "center_area": 0.023345749464853877,
+        "quadratic_area": 0.019813796395885458,
+        "joint_iso": -0.00004566506819078664,
+        "joint_aniso": -0.003469234281050171,
+        "joint_cubic": -0.003946527586012244
+      },
+      "sy_error": -0.013539487458723576,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0018987835935882801
+    },
+    {
+      "seed": 260122,
+      "group": "isotropic",
+      "errors": {
+        "center_area": 0.02414597615180214,
+        "quadratic_area": 0.020523843031294953,
+        "joint_iso": -0.000569254961105381,
+        "joint_aniso": 0.00177178620713897,
+        "joint_cubic": 0.0020928040336157805
+      },
+      "sy_error": -0.04714131242438768,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.001921541881377586
+    },
+    {
+      "seed": 260122,
+      "group": "isotropic",
+      "errors": {
+        "center_area": 0.030616310771694022,
+        "quadratic_area": 0.033206401192903245,
+        "joint_iso": 0.0026799069168464418,
+        "joint_aniso": -0.0012477366268875412,
+        "joint_cubic": -0.002313051144267275
+      },
+      "sy_error": 0.06288056714344004,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.00204620048428251
+    },
+    {
+      "seed": 260122,
+      "group": "isotropic",
+      "errors": {
+        "center_area": 0.019859171438665002,
+        "quadratic_area": 0.017277177065194396,
+        "joint_iso": -0.0019268675653694028,
+        "joint_aniso": 0.005322346080398124,
+        "joint_cubic": 0.006244643817742271
+      },
+      "sy_error": -0.2201298983312875,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.001670795599190508
+    },
+    {
+      "seed": 260122,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": -0.012132706375623858,
+        "quadratic_area": -0.014438080417853771,
+        "joint_iso": -0.004253185579797536,
+        "joint_aniso": -0.002323883584538486,
+        "joint_cubic": -0.0026646489646581367
+      },
+      "sy_error": -0.04316910057255119,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.002306620335138421
+    },
+    {
+      "seed": 260122,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": 0.0062060715360827134,
+        "quadratic_area": -0.00018275977993606474,
+        "joint_iso": -0.000023260518236287858,
+        "joint_aniso": 0.0009303086025314999,
+        "joint_cubic": 0.0010107004514470566
+      },
+      "sy_error": 0.019979726860886893,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.001949639990343454
+    },
+    {
+      "seed": 260122,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": 0.0029162196884817138,
+        "quadratic_area": 0.008355841061250091,
+        "joint_iso": 0.0021863579931327842,
+        "joint_aniso": -0.0012851996795124332,
+        "joint_cubic": -0.0013938379217971059
+      },
+      "sy_error": -0.008890886559769218,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0019358923786263332
+    },
+    {
+      "seed": 260122,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": 0.004787828745823619,
+        "quadratic_area": 0.0015882998673271698,
+        "joint_iso": -0.0026854192581310388,
+        "joint_aniso": -0.00040900899419302195,
+        "joint_cubic": -0.0004335030462220002
+      },
+      "sy_error": 0.2590121474815532,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.0017143656522905285
+    },
+    {
+      "seed": 260122,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": 0.0089129823323707,
+        "quadratic_area": 0.001671983511833841,
+        "joint_iso": 0.0034768248150389702,
+        "joint_aniso": 0.003713456864732567,
+        "joint_cubic": 0.004402128909981928
+      },
+      "sy_error": 0.5085940403683895,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0017901627970530426
+    },
+    {
+      "seed": 260122,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": -0.00840387253515612,
+        "quadratic_area": -0.004647314022375448,
+        "joint_iso": 0.002034987103077479,
+        "joint_aniso": 0.004767000353413764,
+        "joint_cubic": 0.004424293193756257
+      },
+      "sy_error": 0.6758819502545521,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.0017226861747249133
+    },
+    {
+      "seed": 260122,
+      "group": "laplace",
+      "errors": {
+        "center_area": -0.03005015855834492,
+        "quadratic_area": -0.01990984168700277,
+        "joint_iso": 0.0008444827369804841,
+        "joint_aniso": 0.0073048609204478115,
+        "joint_cubic": 0.007290855749722935
+      },
+      "sy_error": 0.11082429780735181,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.008537462704718442
+    },
+    {
+      "seed": 260122,
+      "group": "laplace",
+      "errors": {
+        "center_area": -0.03898138463431999,
+        "quadratic_area": -0.03541890151612609,
+        "joint_iso": -0.01700796738073147,
+        "joint_aniso": -0.0009708046022017126,
+        "joint_cubic": -0.0006446395669245774
+      },
+      "sy_error": 0.0033672325073430542,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0032968692782012676
+    },
+    {
+      "seed": 260122,
+      "group": "laplace",
+      "errors": {
+        "center_area": 0.007066817076734289,
+        "quadratic_area": 0.007001301717810715,
+        "joint_iso": -0.002245720031509524,
+        "joint_aniso": -0.007766695681559022,
+        "joint_cubic": -0.00904479036510325
+      },
+      "sy_error": 0.23558363003528648,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0040423624491519716
+    },
+    {
+      "seed": 260122,
+      "group": "cubic",
+      "errors": {
+        "center_area": -0.02324352113646866,
+        "quadratic_area": -0.022216303315512442,
+        "joint_iso": -0.006553408457771193,
+        "joint_aniso": 0.0017991178150689735,
+        "joint_cubic": 0.0015506023504677224
+      },
+      "sy_error": 0.027677869070143246,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.00197337591122682
+    },
+    {
+      "seed": 260122,
+      "group": "cubic",
+      "errors": {
+        "center_area": -0.00969663565111989,
+        "quadratic_area": -0.018009941557014797,
+        "joint_iso": 0.0029396405880827148,
+        "joint_aniso": -0.002841427203152447,
+        "joint_cubic": -0.0033939120273308587
+      },
+      "sy_error": 0.010657257158257272,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0019341541176526496
+    },
+    {
+      "seed": 260122,
+      "group": "cubic",
+      "errors": {
+        "center_area": -0.002326999623666337,
+        "quadratic_area": -0.013764337188834852,
+        "joint_iso": 0.009042670057307578,
+        "joint_aniso": -0.0010755621630985646,
+        "joint_cubic": -0.004133717925301428
+      },
+      "sy_error": -0.08083288186761173,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0026619392651652087
+    },
+    {
+      "seed": 260123,
+      "group": "isotropic",
+      "errors": {
+        "center_area": -0.01803578554369145,
+        "quadratic_area": -0.014478292214592403,
+        "joint_iso": -0.00016322200326795988,
+        "joint_aniso": -0.002708003869040465,
+        "joint_cubic": -0.0036569875194961132
+      },
+      "sy_error": -0.06490930502666392,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0020985620401717505
+    },
+    {
+      "seed": 260123,
+      "group": "isotropic",
+      "errors": {
+        "center_area": 0.022016688872475987,
+        "quadratic_area": 0.021334630401149746,
+        "joint_iso": 0.0008651570843262735,
+        "joint_aniso": 0.00005886176759500872,
+        "joint_cubic": 0.00046192262406696827
+      },
+      "sy_error": 0.013285931851724664,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0016981027488469184
+    },
+    {
+      "seed": 260123,
+      "group": "isotropic",
+      "errors": {
+        "center_area": -0.010369418256927054,
+        "quadratic_area": -0.006947738299649661,
+        "joint_iso": 0.001520580203157415,
+        "joint_aniso": 0.0034477163058763416,
+        "joint_cubic": 0.003260818027902318
+      },
+      "sy_error": 0.08396572844486416,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0020082997157127155
+    },
+    {
+      "seed": 260123,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": -0.0053976964211294165,
+        "quadratic_area": -0.014620605457067115,
+        "joint_iso": 0.009797980567300468,
+        "joint_aniso": -0.005491711704741331,
+        "joint_cubic": -0.0049828992501652625
+      },
+      "sy_error": -0.1084901867711014,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0015552410285790599
+    },
+    {
+      "seed": 260123,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": 0.001005618378463441,
+        "quadratic_area": 0.0060090931220205535,
+        "joint_iso": -0.00942514286556076,
+        "joint_aniso": -0.005217225063018499,
+        "joint_cubic": -0.005224278983527286
+      },
+      "sy_error": 0.2168339227458837,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.00222514217716754
+    },
+    {
+      "seed": 260123,
+      "group": "anisotropic",
+      "errors": {
+        "center_area": -0.019734058970200752,
+        "quadratic_area": -0.02463071827205393,
+        "joint_iso": -0.013482637942071163,
+        "joint_aniso": 0.0017850598445490196,
+        "joint_cubic": 0.0002310885222847059
+      },
+      "sy_error": -0.05414027525978693,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0017146970380509873
+    },
+    {
+      "seed": 260123,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": -0.00509263326392001,
+        "quadratic_area": -0.0019439625148866546,
+        "joint_iso": -0.001418562579458063,
+        "joint_aniso": -0.0023412910024554756,
+        "joint_cubic": -0.0023400921449022866
+      },
+      "sy_error": -0.15937483087182042,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.002028099406729464
+    },
+    {
+      "seed": 260123,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": -0.002260606901631046,
+        "quadratic_area": -0.0020748036297833453,
+        "joint_iso": 0.0012432831601539036,
+        "joint_aniso": 0.004153062951848918,
+        "joint_cubic": 0.004046191603142502
+      },
+      "sy_error": 0.8820998157610028,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0024225143394417375
+    },
+    {
+      "seed": 260123,
+      "group": "weak_curvature",
+      "errors": {
+        "center_area": -0.0013594021601435191,
+        "quadratic_area": 0.002634259404808381,
+        "joint_iso": 0.00101762708590325,
+        "joint_aniso": 0.0017046680933527347,
+        "joint_cubic": 0.0016895963363082744
+      },
+      "sy_error": -0.23768162354826927,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.0020124686511117365
+    },
+    {
+      "seed": 260123,
+      "group": "laplace",
+      "errors": {
+        "center_area": 0.01294741045414205,
+        "quadratic_area": 0.012795248889456934,
+        "joint_iso": -0.0035347465322387306,
+        "joint_aniso": 0.009582795111555548,
+        "joint_cubic": 0.009585462148450102
+      },
+      "sy_error": -0.3053667142987251,
+      "sy_at_bound": true,
+      "fit_residual_rms": 0.00858092333647707
+    },
+    {
+      "seed": 260123,
+      "group": "laplace",
+      "errors": {
+        "center_area": 0.041634383055950464,
+        "quadratic_area": 0.035046186768394494,
+        "joint_iso": 0.026005885776207327,
+        "joint_aniso": 0.0048080220840978904,
+        "joint_cubic": 0.005257501051017077
+      },
+      "sy_error": -0.06222527044440518,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.003395085201062561
+    },
+    {
+      "seed": 260123,
+      "group": "laplace",
+      "errors": {
+        "center_area": -0.02032531680423466,
+        "quadratic_area": -0.020234791773827865,
+        "joint_iso": -0.001191676343594586,
+        "joint_aniso": -0.012016992180179605,
+        "joint_cubic": -0.011320293550459666
+      },
+      "sy_error": -0.3683411470333534,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.006944657228197905
+    },
+    {
+      "seed": 260123,
+      "group": "cubic",
+      "errors": {
+        "center_area": 0.002216220570109867,
+        "quadratic_area": 0.006974057742052314,
+        "joint_iso": 0.0036183231923167802,
+        "joint_aniso": -0.000520090062141404,
+        "joint_cubic": -0.0016916584950965874
+      },
+      "sy_error": 0.031180492338400145,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.001965415849786022
+    },
+    {
+      "seed": 260123,
+      "group": "cubic",
+      "errors": {
+        "center_area": -0.0009076401755567787,
+        "quadratic_area": 0.006412926501339844,
+        "joint_iso": -0.005034698267885496,
+        "joint_aniso": -0.0023758156360285665,
+        "joint_cubic": 0.0010468307325104398
+      },
+      "sy_error": 0.10120893608185089,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0030778578034232193
+    },
+    {
+      "seed": 260123,
+      "group": "cubic",
+      "errors": {
+        "center_area": -0.013350480364379358,
+        "quadratic_area": -0.0065261240164420364,
+        "joint_iso": -0.0010751767033023718,
+        "joint_aniso": 0.004013646676571447,
+        "joint_cubic": 0.002125278994237312
+      },
+      "sy_error": 0.11619449632931567,
+      "sy_at_bound": false,
+      "fit_residual_rms": 0.0025231019905809786
+    }
+  ]
+}
