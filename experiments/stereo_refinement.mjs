@@ -11,37 +11,41 @@ function core(){
   return {w,h,data};
  }
  function score(a,b){const den=Math.sqrt(dot(a,a)*dot(b,b));return den>1e-14?dot(a,b)/den:-Infinity}
- function segment(a,b,e){ // maximize ZNCC on raw-feature linear interpolation, after centering
+ function segment(a,b,e,maxOffset=1){ // maximize ZNCC on raw-feature linear interpolation, after centering
   const v=e.map((x,i)=>x-b[i]),A=dot(a,b),B=dot(a,v),C=dot(b,b),D=dot(b,v),E=dot(v,v),den=B*D-A*E;
-  const ts=[0,1];if(Math.abs(den)>1e-14){const t=(A*D-B*C)/den;if(t>0&&t<1)ts.push(t)}
+  const ts=[0,maxOffset];if(Math.abs(den)>1e-14){const t=(A*D-B*C)/den;if(t>0&&t<maxOffset)ts.push(t)}
   let best={t:0,s:-Infinity};for(const t of ts){const s=score(a,b.map((x,i)=>x+t*v[i]));if(s>best.s)best={t,s}}return best;
  }
- function offsets(a,l,b,r){
+ const names=["integer","parabola","equiangular","feature"];
+ function fallback(){return {parabola:0,equiangular:0,feature:0,failed:[false,true,true,true]}}
+ function offsets(a,l,b,r,maxOffset=.5){
   const L=score(a,l),C=score(a,b),R=score(a,r);
-  if(![L,C,R].every(Number.isFinite))return {parabola:0,equiangular:0,feature:0,fallback:true};
-  const den=2*(2*C-L-R),m=2*Math.max(C-L,C-R),valid=C>=L&&C>=R;
-  const x=segment(a,b,l),y=segment(a,b,r);
-  return {parabola:valid&&den>1e-14?clamp((R-L)/den,-.5,.5):0,equiangular:valid&&m>1e-14?clamp((R-L)/m,-.5,.5):0,feature:y.s>x.s?y.t:-x.t,fallback:!valid||den<=1e-14};
+  if(![L,C,R].every(Number.isFinite))return fallback();
+  const den=2*(2*C-L-R),m=2*Math.max(C-L,C-R),valid=C>=L&&C>=R,pok=valid&&den>1e-14,eok=valid&&m>1e-14;
+  const x=segment(a,b,l,maxOffset),y=segment(a,b,r,maxOffset);
+  const f=y.s>x.s?y.t:-x.t;
+  return {parabola:pok?clamp((R-L)/den,-maxOffset,maxOffset):0,equiangular:eok?clamp((R-L)/m,-maxOffset,maxOffset):0,feature:f,failed:[false,!pok,!eok,!Number.isFinite(Math.max(x.s,y.s))]};
  }
- function evaluate({left,right,gt,mask,vertical=null,perfect=false,maxY=.05,ndisp,radius=2,stride=4,track="frozen",unit="Q"}){
+ function evaluate({left,right,gt,mask,vertical=null,perfect=false,maxY=.05,ndisp,radius=2,stride=4,track="frozen",unit="Q",maxOffset=.5}){
   if(!perfect&&!vertical)throw Error("require verified perfect rectification or vertical GT");
   const {w,h}=left;
+  if(!Number.isSafeInteger(w)||!Number.isSafeInteger(h)||w<1||h<1||left.data.length!==w*h||!Number.isFinite(maxY)||maxY<0||![.5,1].includes(maxOffset)||!["Q","H","F"].includes(unit))throw Error("invalid dimensions or options");
   for(const a of [right,gt,mask,...(vertical?[vertical]:[])])if(a.w!==w||a.h!==h||a.data.length!==w*h)throw Error("shape mismatch");
   if(!Number.isInteger(ndisp)||ndisp<1||!Number.isInteger(radius)||radius<1||!Number.isInteger(stride)||stride<1||!["oracle","frozen"].includes(track))throw Error("invalid options");
   const patch=(im,x,y)=>{if(x-radius<0||x+radius>=w)return null;let p=[];for(let j=y-radius;j<=y+radius;j++)for(let i=x-radius;i<=x+radius;i++)p.push(im.data[j*w+i]);return center(p)};
-  const names=["integer","parabola","equiangular","feature"],data=[],counts={masked:0,vertical:0,coarse_unavailable:0,fallback:0};
+  const data=[],counts={sampled:0,masked:0,vertical:0,eligible:0,coarse_unavailable:0,fallback:0};
   for(let y=radius;y<h-radius;y+=stride)for(let x=radius;x<w-radius;x+=stride){
-   const i=y*w+x,d=gt.data[i];if(mask.data[i]!==255||!Number.isFinite(d)){counts.masked++;continue}
+   counts.sampled++;const i=y*w+x,d=gt.data[i];if(mask.data[i]!==255||!Number.isFinite(d)){counts.masked++;continue}
    if(vertical&&(!Number.isFinite(vertical.data[i])||Math.abs(vertical.data[i])>maxY)){counts.vertical++;continue}
-   const a=patch(left,x,y);let d0=0,best=-Infinity;
-   if(track==="oracle"){d0=Math.floor(d+.5);if(!patch(right,x-d0,y)){counts.coarse_unavailable++;continue}}
+   counts.eligible++;const a=patch(left,x,y);let d0=0,best=-Infinity;
+   if(track==="oracle"){d0=Math.floor(d+.5);if(!patch(right,x-d0,y)||!Number.isFinite(score(a,patch(right,x-d0,y)))){counts.coarse_unavailable++;continue}}
    else {for(let k=0;k<ndisp;k++){const b=patch(right,x-k,y);if(!b)continue;const s=score(a,b);if(s>best){d0=k;best=s}}if(!Number.isFinite(best)){counts.coarse_unavailable++;continue}}
    const l=patch(right,x-d0+1,y),b=patch(right,x-d0,y),r=patch(right,x-d0-1,y);
-   const o=l&&b&&r?offsets(a,l,b,r):{parabola:0,equiangular:0,feature:0,fallback:true};if(o.fallback)counts.fallback++;
-   data.push({d,d0,errors:[d0-d,d0+o.parabola-d,d0+o.equiangular-d,d0+o.feature-d]});
+   const o=l&&b&&r?offsets(a,l,b,r,maxOffset):fallback();if(o.failed.some(Boolean))counts.fallback++;
+   data.push({d,d0,failed:o.failed,errors:[d0-d,d0+o.parabola-d,d0+o.equiangular-d,d0+o.feature-d]});
   }
-  function stats(rows){return Object.fromEntries(names.map((n,k)=>{let a=rows.map(r=>r.errors[k]);return [n,{n:a.length,mae:a.length?mean(a.map(Math.abs)):null,rmse:a.length?Math.sqrt(mean(a.map(x=>x*x))):null,bad:Object.fromEntries([.1,.25,.5].map(t=>[t,a.length?mean(a.map(x=>+(Math.abs(x)>t))):null])),phase:Array.from({length:10},(_,i)=>{const b=rows.filter(r=>Math.min(9,Math.floor(10*(r.d-Math.floor(r.d))))===i).map(r=>r.errors[k]);return {n:b.length,bias:b.length?mean(b):null}})}]}))}
-  return {track,unit,radius,stride,ndisp,counts,all:stats(data),inliers:stats(data.filter(r=>Math.abs(r.d0-r.d)<=.5))};
+  function stats(rows){return Object.fromEntries(names.map((n,k)=>{let a=rows.map(r=>r.errors[k]);return [n,{n:a.length,fallback:rows.filter(r=>r.failed[k]).length,improved:rows.filter(r=>Math.abs(r.errors[k])+1e-12<Math.abs(r.errors[0])).length,degraded:rows.filter(r=>Math.abs(r.errors[k])>Math.abs(r.errors[0])+1e-12).length,mae:a.length?mean(a.map(Math.abs)):null,rmse:a.length?Math.sqrt(mean(a.map(x=>x*x))):null,bad:Object.fromEntries([.1,.25,.5].map(t=>[t,a.length?mean(a.map(x=>+(Math.abs(x)>t))):null])),phase:Array.from({length:10},(_,i)=>{const b=rows.filter(r=>Math.min(9,Math.floor(10*(r.d-Math.floor(r.d))))===i).map(r=>r.errors[k]);return {n:b.length,bias:b.length?mean(b):null}})}]}))}
+  return {schema:2,track,unit,radius,stride,ndisp,maxOffset,counts,coverage:counts.eligible?data.length/counts.eligible:null,all:stats(data),inliers:stats(data.filter(r=>Math.abs(r.d0-r.d)<=.5))};
  }
  function checks(){
   let cases=0;const assert=(b)=>{if(!b)throw Error("check "+cases);cases++};
@@ -54,7 +58,16 @@ function core(){
   assert(result.all.integer.n>0);assert(Math.abs(result.all.integer.mae-.3)<1e-12);assert(result.all.feature.mae<.3);
   const frozen=evaluate({left,right,gt,mask,perfect:true,ndisp:8,track:"frozen",stride:2});assert(frozen.all.integer.n>0);assert(frozen.inliers.integer.n<=frozen.all.integer.n);
   const empty=evaluate({left,right,gt,mask:make(()=>0),perfect:true,ndisp:8});assert(empty.all.integer.n===0&&empty.all.integer.mae===null);
-  return {cases,oracle:result,frozen};
+  assert(Math.abs(segment(a,b,r,.2).t-.2)<1e-10);
+  assert(result.counts.eligible===result.counts.coarse_unavailable+result.all.integer.n);
+  assert(result.counts.sampled===result.counts.masked+result.counts.vertical+result.counts.eligible);
+  assert(Object.values(frozen.all).every(v=>v.n===frozen.all.integer.n&&v.improved+v.degraded<=v.n&&v.phase.reduce((s,p)=>s+p.n,0)===v.n));
+  const wide=evaluate({left,right,gt,mask,perfect:true,ndisp:8,track:"oracle",stride:2,maxOffset:1});
+  assert(wide.all.integer.n===result.all.integer.n);
+  const flat=make(()=>.5),unavailable=evaluate({left:flat,right:flat,gt,mask,perfect:true,ndisp:8,track:"oracle"});
+  assert(unavailable.coverage===0&&unavailable.all.integer.n===0);
+  const vertical=make(()=>.1),rejected=evaluate({left,right,gt,mask,vertical,ndisp:8});assert(rejected.counts.eligible===0&&rejected.coverage===null);
+  return {cases,oracle:result,frozen,wide};
  }
  return {pfm,evaluate,checks};
 }
