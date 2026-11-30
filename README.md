@@ -4,7 +4,7 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v1.4).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v1.5).
 - [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
 - [Research decisions and roadmap](research/ROADMAP.md): direction, limitations, next milestones.
 - [AGENTS.md](AGENTS.md): research documentation rules.
@@ -12,7 +12,7 @@ Develop a theoretically grounded AI method for robust, continuous subpixel local
 The central task is **localization**, not full camera calibration, unrestricted physical-model discovery, or image reconstruction. No novelty or top-conference readiness is established yet.
 
 ## Theory checks
-Run `python experiments/phase_oracle.py` with NumPy installed. Synthetic coordinate checks only, not optical-image performance benchmarks. Run `node experiments/observability_checks.mjs` for algebraic risk/ambiguity checks. Run `node experiments/physical_bias_checks.mjs` for ideal integrated-edge phase-bias checks.
+Run `python experiments/phase_oracle.py` with NumPy installed. Synthetic coordinate checks only, not optical-image performance benchmarks. Run `node experiments/observability_checks.mjs` for algebraic risk/ambiguity checks. Run `node experiments/physical_bias_checks.mjs` for ideal integrated-edge phase-bias checks. Run `node experiments/composition_checks.mjs` for sensor-interaction and exposure-cancellation checks.
 
 ## Status
 Theoretical design. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
