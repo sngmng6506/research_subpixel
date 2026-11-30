@@ -92,3 +92,6 @@ Verified current primary records/abstracts: [VALIDITY_PROTOCOL.md](VALIDITY_PROT
 
 ## v3.4 physical feasible sets overlap
 [PHYSICAL_VALIDITY.md](PHYSICAL_VALIDITY.md) records checked search excerpts for CFNet CVPR 2021, possibility-theory stereo confidence intervals (arXiv:2404.06273), cost-curve ambiguity (ISPRS 2021), set-membership localization (2011). Exact continuous bounded photometric projection is equivalent to profiled L-infinity cost sublevel. Neither multimodal sets nor feasibility alone establishes novelty. No exhaustive review, no real verified bounds, no AI contribution.
+
+## v3.5 calibrated motion and repeatability overlap
+[VALIDITY_INTERVENTION.md](VALIDITY_INTERVENTION.md) records verified official Middlebury variant list and Baldi et al. (2022, DOI 10.1016/j.dib.2022.108156) primary indexed article, data repository DOI 10.17632/2423jdt345.1 directly opened; also iDICs and NIST DIC Challenge 2.0 records. Noise/interpolation bias, known-motion benchmarking and metrological efficiency already established. Repeatability vs common error decomposition is standard algebra. No claim of novelty in this distinction or ordinary intervention benchmarks. Data not acquired; pixel-scale/reference uncertainty require audit. No new AI method.
