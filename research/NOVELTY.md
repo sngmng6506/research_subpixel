@@ -101,3 +101,6 @@ Verified current primary records/abstracts: [VALIDITY_PROTOCOL.md](VALIDITY_PROT
 
 ## v3.8 transfer-information gate
 [TRANSFER_INFORMATION.md](TRANSFER_INFORMATION.md) records primary indexed abstracts retrieved 2026-11-30: DIC speckle-spectrum interpolation-bias kernel, IC-GN spectrum predictor, noise-induced bias, StrainNet, Deep DIC, transfer CNN-SDM, unsupervised/physics-constrained DIC, and optimal linear calibration design. Generic texture-conditioned bias, transfer learning, calibration design and physics constraints are established. Residual phase-prior transfer at fixed target label tolerance remains an untested hypothesis. No exhaustive review or novelty claim.
+
+## v3.9 post-calibration prior value
+Current primary abstract records: Attia et al. (2018, arXiv:1802.06517), Konobeev et al. (ICML 2021, PMLR v139), Iwata et al. (AISTATS 2025, PMLR v258), and NeurIPS 2021 sample-efficient overparameterized meta-learning. [POST_CALIBRATION_VALUE.md](POST_CALIBRATION_VALUE.md) gives links and scope. Goal-directed design, covariance-aware meta-learning and few-shot regularization are established. Scale-eliminated post-calibration risk identity is a standard conditional expectation application; no general mathematical novelty or verified localization-specific empirical gain.
