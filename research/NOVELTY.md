@@ -98,3 +98,6 @@ Verified current primary records/abstracts: [VALIDITY_PROTOCOL.md](VALIDITY_PROT
 
 ## v3.6 DIC calibration budget
 [DIC_CALIBRATION_BUDGET.md](DIC_CALIBRATION_BUDGET.md) records indexed primary article sections 1/2.1–2.3 and dataset landing page plus prior-art abstracts on noise/interpolation bias, known-motion assessment and pre-deformed-reference correction. No novelty in fitting periodic bias or known-motion calibration. Target-label efficiency at matched tolerance and separately accounted source data is a candidate question, not established contribution. Actual DIC data not acquired.
+
+## v3.8 transfer-information gate
+[TRANSFER_INFORMATION.md](TRANSFER_INFORMATION.md) records primary indexed abstracts retrieved 2026-11-30: DIC speckle-spectrum interpolation-bias kernel, IC-GN spectrum predictor, noise-induced bias, StrainNet, Deep DIC, transfer CNN-SDM, unsupervised/physics-constrained DIC, and optimal linear calibration design. Generic texture-conditioned bias, transfer learning, calibration design and physics constraints are established. Residual phase-prior transfer at fixed target label tolerance remains an untested hypothesis. No exhaustive review or novelty claim.
