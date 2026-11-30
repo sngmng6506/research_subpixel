@@ -56,3 +56,10 @@ Primary records/abstracts checked, not full-text audit. Exposure-based response 
 - [Bisection Search with Noisy Responses](https://doi.org/10.1137/120861898): existing noisy bisection literature.
 - [Computing c-optimal experimental designs using the simplex method of linear programming](https://www.sciencedirect.com/science/article/pii/S0167947308003320): task-specific linear functional measurement design is established.
 Primary abstracts/indexed passages screened; no exhaustive citation audit. The v1.8 finite-frame lower bound and rank-based reduction concern a particular shared monotone edge model. Neither bisection nor task-directed acquisition constitutes AI novelty. Shared-reference feasibility and drift must be independently checked before further method development.
+
+## v1.9 spatial edge prior art
+- [Burns, Slanted-Edge MTF for Digital Camera and Scanner Analysis (2000)](https://www.imaging.org/common/uploaded%20files/pdfs/Papers/2000/PICS-0-81/1621.pdf): slanted-edge ESF oversampling established.
+- [Modified slanted-edge method and multidirectional MTF estimation (2014)](https://doi.org/10.1364/OE.22.006040): slanted edge angle/noise and curved-edge effects studied.
+- [Subpixel Localization of Isolated Edges and Streaks in Digital Images](https://pmc.ncbi.nlm.nih.gov/articles/PMC8321028/): 2D image-moment/ramp subpixel methods, small patches.
+- [Accurate subpixel edge location based on partial area effect](https://www.sciencedirect.com/science/article/pii/S0262885612001850): straight and circular edge geometry from pixel integration.
+Evidence: indexed primary-source abstracts/passages, not full-text/citation audit. Spatial phase diversity and area conservation are established, not novelty. Relaxed symmetric ESF halfplane feasibility is derived here; novelty unverified. A tight region under incorrect response symmetry is not a confidence guarantee. Test geometry-aware sharing under actual mismatch against classical methods before claiming an AI contribution.
