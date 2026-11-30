@@ -43,3 +43,9 @@ Screened abstracts/primary records, not exhaustive. v1.3 identities are standard
 - [Unbiased centroiding of point targets close to the Cramer Rao limit, 2023](https://arxiv.org/abs/2307.09557): coarse sampling and ROI truncation bias with analytical variance and correction.
 - [Micro-pixel accuracy centroid displacement estimation and detector calibration, 2011](https://arxiv.org/abs/1102.2248): Fourier representation and Taylor expansion of detector response variation.
 Evidence: primary landing pages/abstracts and indexed descriptions checked, not complete full-text audit. Do not claim a new Fourier centroid theorem. v1.4 is a specific edge-difference baseline and counterexample to assuming globally low-rank coefficients from low-dimensional physics. AI hypothesis survives only if context predicts physically meaningful residual beyond analytic calibration and matched empirical Bayes.
+
+## v1.5 radiometric calibration overlap
+- [Debevec and Malik, SIGGRAPH 1997](https://doi.org/10.1145/258734.258884): multi-exposure camera-response and radiance recovery up to scale; [author PDF](https://people.eecs.berkeley.edu/~malik/papers/debevec-malik97.pdf).
+- [Grossberg and Nayar, TPAMI 2003](https://cave.cs.columbia.edu/old/publications/pdfs/Grossberg_PAMI03.pdf): camera response recovery and ambiguity under exposure variation.
+- [Grossberg and Nayar, TPAMI 2004](https://pubmed.ncbi.nlm.nih.gov/15641715/): modeling the space of response functions.
+Primary records/abstracts checked, not full-text audit. Exposure-based response calibration and low-dimensional response priors are established. v1.5 finite-edge ambiguity and polynomial cancellation are derived diagnostic results, not verified novel contributions. Do not claim novelty for radiometric calibration; compare against it at equal acquisition budget. Next evaluate residual learnability and stationarity under controlled physical compositions.
