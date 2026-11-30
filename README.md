@@ -4,7 +4,7 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v2.0).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v2.1).
 - [Factorial residual diagnostic](research/FACTORIAL_DIAGNOSTIC.md): first synthetic image-domain comparison, including negative learning-necessity result.
 - [Held-out model-family diagnostic](research/MISSPECIFICATION.md): predeclared negative gate for current residual learning candidate.
 - [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
@@ -25,6 +25,8 @@ Run `node experiments/ordinal_acquisition_checks.mjs` for monotone-response ordi
 Run `node experiments/spatial_ordinal_checks.mjs` for single-image slanted-edge coverage and symmetry-mismatch checks; metrics in `experiments/results/spatial_ordinal_checks.json`.
 
 Run `node experiments/spatial_context_checks.mjs` for curved-edge row-area identities and analytic spatial-context risk checks; metrics in `experiments/results/spatial_context_checks.json`.
+
+Run `node experiments/joint_geometry_blur.mjs` for the small single-image joint contour/blur diagnostic; metrics in `experiments/results/joint_geometry_blur.json`.
 
 ## Status
 Theoretical design and exploratory diagnostics. Current residual-regression candidate failed the predeclared gate; active acquisition suspended as primary track. Single-image spatial geometry validity under review; neural escalation suspended. Previously discussed synthetic pilot results are exploratory and require source/provenance verification before being used as evidence.
