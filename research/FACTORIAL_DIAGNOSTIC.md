@@ -1,0 +1,24 @@
+# T5f — factorial residual diagnostic (2026-11-30)
+EMPIRICAL, exploratory 1D synthetic image-domain test, not neural/SOTA/real-camera evidence.
+Source: [factorial_diagnostic.mjs](../experiments/factorial_diagnostic.mjs); [complete results](../experiments/results/factorial_diagnostic.json). Executed deterministic JavaScript in tool runtime; reproduce with node experiments/factorial_diagnostic.mjs. Seed 260113. Node not separately run.
+## Setup
+7 full-fill unit-pitch pixels, ideal rising step, zero-mean .7/.3 Gaussian mixture with means -.3d,+.7d and common std .35..1, post-aperture gain 1+g i/3, black-subtracted response t+q t^2+b t^3, exposures .4/.9, independent additive Gaussian noise sd .001 per raw sample. q in [-.12,.12] throughout; active d in [-1,1], g,b in [-.1,.1]. Train 40 independently drawn episodes per each of 000/100/010/001 (160 total), bits d/g/b. Test independent 16 episodes per all 8 bit patterns, 9 query positions each (-.45..+.45). Support two known absolute coordinates -.5,+.5, two exposures per coordinate; target two exposures. No test query labels used in fitting. Split by episode and combinations, NOT new physical families/hardware. Single-exposure and target-only baselines use less context; full physical fit and context ridge share the same measured support. Model family is known to parametric fit, not nuisance values. Oracle additionally knows true nuisance values. No relative-only track this step.
+## Results (RMSE px)
+| Group | Single area | Two exposure area | Anchor affine | Target ridge | Context ridge | Parametric fit | Known-physics oracle |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 000 | 0.222240 | 0.012577 | 0.017492 | 0.008287 | 0.007412 | 0.001804 | 0.001621 |
+| 100 | 0.169406 | 0.011022 | 0.014504 | 0.007921 | 0.006900 | 0.003875 | 0.001673 |
+| 010 | 0.217816 | 0.115575 | 0.013656 | 0.009128 | 0.006640 | 0.001782 | 0.001555 |
+| 001 | 0.248550 | 0.070607 | 0.016062 | 0.019279 | 0.009093 | 0.002018 | 0.001732 |
+| 110 | 0.174775 | 0.097519 | 0.016068 | 0.009504 | 0.007469 | 0.003963 | 0.001839 |
+| 101 | 0.233227 | 0.061531 | 0.014425 | 0.017849 | 0.007497 | 0.003701 | 0.001682 |
+| 011 | 0.281405 | 0.125345 | 0.015543 | 0.020556 | 0.008326 | 0.002232 | 0.001643 |
+| 111 | 0.273434 | 0.159095 | 0.016682 | 0.017435 | 0.007863 | 0.003837 | 0.001670 |
+| Pooled held-out combinations | 0.244385 | 0.116532 | 0.015702 | 0.016848 | 0.007796 | 0.003504 | 0.001710 |
+Context ridge uses standardized two-exposure query pixels, scalar two-exposure area and support pixels; fixed ridge .1, trained on query coordinate residuals. Target ridge omits support. Anchor affine interpolates scalar two-exposure area using measured support. Parametric fit uses 24 damped finite-difference Gauss-Newton steps on support pixels (five bounded parameters, initialized [.65,0,0,0,0]), then 36 ternary steps on query loss in [-.6,.6]; heuristic optimizer, not certified global optimum. Both use absolute anchor labels; no query label leakage. Known-physics oracle uses same 1D search, true parameters. No runtime comparison, uncertainty intervals, hyperparameter optimization or independent rerun.
+## Findings / decision
+- Context ridge improves over target ridge on every group, including held-out compositions (pooled 0.007796 vs 0.016848). This establishes residual predictability in THIS restricted synthetic family, not learning necessity.
+- Correctly specified parametric fit beats context ridge on every group (pooled 0.003504); known-physics oracle is lower still. Therefore no AI superiority shown, and do not escalate to neural architecture on this evidence.
+- Stationarity check: translating edge and ROI +1 pixel with gain fixed to sensor coordinates changes corresponding raw samples by max 0.039369 for g=.1 vs 5.551e-17 for g=0. A single phase-only correction is not justified for spatially varying gain.
+- Remaining baselines: Fourier/ridge using known physical shifts, conditional empirical Bayes (not equivalent to direct context ridge), radiometric calibration with explicit acquisition budgets, relative-only and noise-free checks. Current experiment uses two exposures and two anchors; no shift-pair learning or exposure-response model mismatch test. Fixed 1D ROI, normalized levels, polynomial response and chosen mixture; no realistic sensor saturation, shot noise, texture or 2D data. One seed, small episode count, no statistical significance claim. 
+Next gate: predeclare a genuinely held-out PSF/response family (not simply another parameter value), include the best physically admissible flexible inverse and same-budget non-neural context baselines; test whether learned context yields reproducible improvement when nominal model is misspecified. If not, reject current residual-learning direction rather than tune neural networks.
