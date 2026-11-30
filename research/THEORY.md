@@ -1,4 +1,4 @@
-# Theory — v1.6 (2026-11-30)
+# Theory — v1.7 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -171,12 +171,15 @@ EMPIRICAL sanity checks: experiments/composition_checks.mjs, deterministic JS ru
 ## Residual predictability gate (v1.6 EMPIRICAL)
 See [FACTORIAL_DIAGNOSTIC.md](FACTORIAL_DIAGNOSTIC.md) for reproducible source, assumptions and results. In a 7-pixel full-fill edge simulator with independent held-out compositions, context ridge improves pooled held-out RMSE (0.007796 px vs target-only 0.016848), but correctly specified support-only physical parameter fitting achieves 0.003504 px with the same support and query observations. This is a negative result for the necessity of learning in the known-family regime. A sensor-fixed spatial gain also breaks integer equivariance under moving ROI, so a universal phase-only model cannot be assumed. No neural model, no new physical family, no relative-shift track, and no actual camera experiment. Next test model-family misspecification with matched information and strong flexible classical/empirical-Bayes baselines; only pursue learning if a reproducible advantage survives. Do not add unrelated optics theory or claim novelty.
 
+## Held-out model-family gate (v1.7 EMPIRICAL)
+See [MISSPECIFICATION.md](MISSPECIFICATION.md), predeclared protocol commit 3ee194939048a3e0249315184c692bef1145c39e. Across 3 seeds, Laplace PSF/rational response/both (180 held-out episodes), context ridge RMSE .009134, nominal fit .005796, residual ridge .005682, flexible fit .005303, nominal empirical-Bayes MAP .005799, privileged true-family reference .001635 px. Paired episode bootstrap conditional on trained models: residual minus nominal MSE -1.309e-6 px^2 (95% [-3.390e-6,8.630e-7]); residual minus flexible +4.162e-6 ([-1.618e-6,9.203e-6]). No consistent benefit: predeclared gate FAIL, suspend neural escalation for current residual-regression candidate. Do not assert statistical superiority of flexible model or general impossibility of AI. Flexible quartic response bounds do not guarantee monotonicity; optimizer is heuristic. Nominal EB is diagonal parameter MAP, not full conditional Fourier EB. No actual camera data/relative-shift track. Next focus on a stricter observation budget and query-specific ambiguity/acquisition to determine whether a distinct task gap remains; stop rather than add generic architectures if no gap. No new theory or novelty established in this step.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. Initial image-domain factorial diagnostic shows context predictability but matched parametric calibration wins. Next: genuinely held-out physical families, strong flexible classical and empirical-Bayes baselines, and reject/retain gate. Independent proof/novelty review remains open.
+1. Held-out PSF/response family diagnostic failed the predeclared residual-learning gate. Suspend neural escalation. Next assess strict-budget query-specific identifiability/acquisition and realistic data availability; independent proof/novelty review remains open.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
