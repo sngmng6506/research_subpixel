@@ -1,4 +1,4 @@
-# Theory — v3.1 (2026-11-30)
+# Theory — v3.2 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -271,12 +271,15 @@ For coarse residual t=d*-d0 and proposed correction u, contextual shrinkage alph
 ## Bounded absolute-loss equivalence (v3.1 DERIVED + EMPIRICAL)
 For t=d*-d0, y=clip(t,-r,r), and |delta|<=r, |t-delta|=|t-y|+|y-delta| exactly by scalar ordering. The first term is independent of policy; clipped-target MAE optimization equals full MAE optimization over the bounded policy class, unlike clipped squared loss. Conditional median of y is optimal within unrestricted bounded functions of observable inputs. A coarse-correctness probability alone does not specify the conditional median. See [RELIABILITY_ABLATION.md](RELIABILITY_ABLATION.md): local-only quadratic shrinkage achieves .140262 frozen-inlier MAE vs .140467 full (scene CI includes zero), direct/mixture weaker, no all-match gain. Extra-search features improve coarse classifier AUC but not inlier localization. Robust fits did not converge in most folds, so robust gate incomplete. No independent data or neural novelty.
  
+## Smooth absolute-loss baseline and proposed validity focus (v3.2 DERIVED + EMPIRICAL)
+See [MAE_REFINEMENT.md](MAE_REFINEMENT.md). Damped Newton converged to the stated numerical strong-convexity gap bound in 72/72 surrogate fits; exact executed blob bb96e0f2a91d00e0b4588ffec1609279bae3a3dc. Full smooth shrinkage oracle/all-frozen/inlier MAE .174789/7.907240/.142139 Q px; no uniform benefit vs squared local shrinkage. Accuracy remains a constraint. User raised whether to prioritize a property other than already competitive point accuracy. Candidate validity-aware localization: distinguish deterministic feasible coordinate sets under stated physical bounds, statistical coverage under explicit sampling assumptions, and conditions for unsupported inference. Ordinary confidence and intervals already established, novelty unverified. No claim of unconditional OOD guarantee or new method.
+ 
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. Local feature ablation and direct/mixture baselines completed; local shrinkage competitive. Bounded absolute-loss equivalence derived. Robust optimization incomplete; next converged MAE baseline and locked independent evaluation, exact paper reproduction. No neural escalation.
+1. Smooth absolute-loss surrogate convergence verified in 72/72 fits. Proposed validity-centric contribution instead of accuracy race; next direct literature and falsifiable coverage/ambiguity protocol, independent test and exact paper reproduction remain open.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
