@@ -1,0 +1,34 @@
+{
+  "synthetic_only": true,
+  "runtime": {
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "node": "v22.16.0"
+  },
+  "tracks": {
+    "oracle": {
+      "eligible": 460,
+      "available": 440,
+      "mae": {
+        "integer": 0.2999999523162842,
+        "parabola": 0.1122685850246717,
+        "equiangular": 0.11003514199661704,
+        "feature": 0.023997593570222246
+      }
+    },
+    "frozen": {
+      "eligible": 460,
+      "available": 460,
+      "mae": {
+        "integer": 0.3304347369981849,
+        "parabola": 0.15086560306707733,
+        "equiangular": 0.14872926625763375,
+        "feature": 0.06643248080629956
+      }
+    }
+  },
+  "negative_checks": [
+    "existing output rejected",
+    "missing input rejected before output"
+  ]
+}
