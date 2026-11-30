@@ -1,0 +1,23 @@
+# Research roadmap (2026-11-30)
+Goal: AI top-conference contribution grounded in subpixel localization, not camera reconstruction. CVPR/ICCV/ECCV primary; general ML venues conditional on broader methodological novelty.
+
+| Decision | Rationale |
+|---|---|
+| Theory before performance | Derive estimator and its limits before choosing architecture/loss |
+| ERF is baseline, not mandatory starting model | Unknown imaging physics; residual may miss location-aligned errors |
+| Physical primitives allowed to compose | Capture realistic nuisance/interactions; full symbolic discovery is not the task |
+| Task-relevant geometry/physics | Preserve continuous displacement response while limiting nuisance sensitivity |
+| Distinguish local and absolute results | Known relative shifts do not establish absolute calibration |
+
+## Milestones
+- T0 local formulation, bias, ambiguity, robust oracle: derived; established theory, not novel.
+- T1 task-relevant risk and misspecification bounds: derived for fixed local estimator.
+- T2 compositional generalization: mixed derivative bound and counterexample derived; global and learning results open.
+- T3 next: nonlinear estimator composition, path consistency/absolute anchor, physical admissibility and identifiability. Acceptance: explicit assumptions, proof or counterexample, clear limitations.
+- T4 verify related work (subpixel keypoint learning, shift equivariance, nuisance-tangent/robust statistics, compositional generalization, physics-aware inverse problems). Acceptance: primary-source comparison and defensible research gap.
+- T5 derive specific learning objective/algorithm only if gap survives; compare against simple joint augmentation and classical adaptive fitting.
+- E0 reproduce prior synthetic pilot with code, configs/seeds and result files; prior chat results not verified in repo.
+- E1 only after theoretical design: synthetic factorial holdout, oracle and calibrated real-image evaluation (relative vs absolute), then 2D tasks and modern baselines.
+
+## Stop conditions
+If unseen compositions are indistinguishable under permitted observations, report ambiguity rather than claim recovery. If simple factorial augmentation/robust regression explains improvements, reassess novelty. No top-conference readiness claim without verified literature and strong experiments.
