@@ -1,4 +1,4 @@
-# Theory — v3.5 (2026-11-30)
+# Theory — v3.6 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -283,12 +283,15 @@ See [PHYSICAL_VALIDITY.md](PHYSICAL_VALIDITY.md). For piecewise linear target b+
 ## Photometric repeatability versus localization validity (v3.5 DERIVED + EMPIRICAL)
 For two errors e1,e2 at same coordinate, m=(e1+e2)/2 and s=(e1-e2)/2, pair mean square=m²+s² and max absolute error=|m|+|s|. Agreement observes 2|s| only; common error remains unconstrained by agreement alone. Independent bound B on |m| implies sufficient tolerance rule B+|s|<=tau; not inferable from repeatability. [VALIDITY_INTERVENTION.md](VALIDITY_INTERVENTION.md): actual Motorcycle/E and Piano/L shared GT/ref/calibration verified. At abs(yGT)<=.25 Q px, feature estimates agree <=.05 yet at least one error >.25 in 508/1287 and 437/1482 oracle accepted, 147/505 and 98/754 frozen inlier accepted. Two correlated scenes, not independent transfer or causal optical attribution. No independently justified error budget, no blind physical certificate. Suspend this candidate for existing stereo pairs. Identified DIC_noise_bias (Baldi et al. 2022) as controlled relative displacement feasibility candidate: independent physical length .um reference; pixel scale derived partly from image interpolation, resolution not total uncertainty. Dataset acquisition failed DNS; no images evaluated. Proposed scope change to measured relative displacement, not absolute boundary localization. No novelty claim.
 
+## Calibration budget for controlled relative displacement (v3.6 DERIVED + EMPIRICAL)
+See [DIC_CALIBRATION_BUDGET.md](DIC_CALIBRATION_BUDGET.md). Under l(u)=s u+h(u), h periodic with h(0)=0 and circle-Lipschitz constant L, label noise bounded eta, one nonzero observed u gives scale error <=(L dist(u,Z)+eta)/|u|; origin-anchored multiple-label LS bound is sum_i |u_i|(L dist(u_i,Z)+eta)/sum_i u_i². Conditional algebra, not validated physical budget. DIC source audit confirms raw 8-bit layout, 45 nonzero-frame labels and image-derived pixel scale; primary target length in micrometers. Implemented 1/2/4/8/16-label evaluation with fixed even-index test frames and classical registration/scale/phase baselines; synthetic smoke and label-isolation tests passed, actual archives unavailable (DNS). Same setup and within-sweep holdout do not establish device transfer. No neural contribution or actual calibration-budget results yet.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. Paired photometric real-image diagnostic shows agreement can coexist with large error. Suspend blind physical certificate for existing stereo pairs; next audit and acquire independently measured relative displacement data and test calibration burden/validity at fixed accuracy. Distinct AI contribution unverified.
+1. Controlled DIC data format audited; calibration-budget evaluator smoke-tested, actual archive acquisition blocked. Next evaluate measured relative displacement, freeze external condition split and compare simple transfer at equal label budget. Distinct AI contribution unverified.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
