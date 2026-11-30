@@ -95,3 +95,6 @@ Verified current primary records/abstracts: [VALIDITY_PROTOCOL.md](VALIDITY_PROT
 
 ## v3.5 calibrated motion and repeatability overlap
 [VALIDITY_INTERVENTION.md](VALIDITY_INTERVENTION.md) records verified official Middlebury variant list and Baldi et al. (2022, DOI 10.1016/j.dib.2022.108156) primary indexed article, data repository DOI 10.17632/2423jdt345.1 directly opened; also iDICs and NIST DIC Challenge 2.0 records. Noise/interpolation bias, known-motion benchmarking and metrological efficiency already established. Repeatability vs common error decomposition is standard algebra. No claim of novelty in this distinction or ordinary intervention benchmarks. Data not acquired; pixel-scale/reference uncertainty require audit. No new AI method.
+
+## v3.6 DIC calibration budget
+[DIC_CALIBRATION_BUDGET.md](DIC_CALIBRATION_BUDGET.md) records indexed primary article sections 1/2.1–2.3 and dataset landing page plus prior-art abstracts on noise/interpolation bias, known-motion assessment and pre-deformed-reference correction. No novelty in fitting periodic bias or known-motion calibration. Target-label efficiency at matched tolerance and separately accounted source data is a candidate question, not established contribution. Actual DIC data not acquired.
