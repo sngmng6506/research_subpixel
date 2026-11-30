@@ -1,0 +1,23 @@
+# T9i — DIC execution readiness (v4.4)
+DECISION: User deferred DIC archive. No new model, theory variant, or performance experiment. Preserve frozen Stage A v3.7. This is a software/readiness audit, not scientific validation.
+
+## Executed regression checks
+Local Python 3.13.5, Node installed v22.16.0, NumPy 2.3.5, SciPy 1.17.0, single BLAS/OMP thread. Independently reran the four existing Python --self-test entrypoints successfully; exact Git blobs matched current repository:
+- dic_budget.py e08e21786906defa9619dbe6f95351beacc1356c
+- dic_fourier_baseline.py 9bcd324a4f4f7933eeb30d600b5f3df659dc9d57
+- dic_spectrum_baseline.py e977d2cf39078e9339faaaa0dbe5b3a2e5d2c8c3
+- dic_symmetric_baseline.py cc15e4c3013f74ce972b4bb318bf7489d5d9c95f
+These are ideal fixture checks, not a new evaluation. The previous JS transfer self-test is recorded in v3.7; this step inspected its source but did not independently rerun its Node CLI.
+
+## Verified failure and decision
+Constructed 192x192 textured reference .5+.2*sin(.31*x+.19*y) and constant target .5. Actual frozen dic_budget.estimate returned [-3,-3.5,-3.5] for parabola/linear/cubic. Its flat-target score sentinel (-1) is allowed to enter argmax, giving an apparent coarse match with no usable support. Fourier/spectrum/symmetric comparators instead raise ValueError on this fixture. Do not silently count these arbitrary estimates or remove affected frames. Keep original v3.7 source unchanged for provenance; run a separate read-only preflight first. Any failure blocks execution pending review and a predeclared failure-handling protocol. This checks only the specific unsupported-coarse-search condition; nonflat images may still be mismatched, flat candidates can tie valid scores, and the check does not validate physical correctness. The frozen transfer script can also abort on unobservable scale (sum of squared anchor estimates <=1e-12); do not turn such a failure into a successful condition or silently change anchor selection. Record and review it before further evaluation.
+
+## Preflight
+[experiments/dic_preflight.py](../experiments/dic_preflight.py) reuses the existing reader for all 12 expected exposure/averaging folders, checks expected 46 frames and label shapes/finite values, raw image byte sizes, nine patch supports and existence of a nonflat integer-search target candidate. Records SHA256, sizes, names, .um/.px ranges and affected patch/frame coordinates. Returns nonzero exit code (2) if any condition fails, with JSON report retained. It does not modify files, use labels for registration, score accuracy, validate source authenticity, infer correct frame-to-label alignment, or guarantee real geometry. Label sign/units, actual acquisition grouping and reference uncertainty require separate manual review. Full 12-condition real layout not yet observed. Actual DIC files absent in mounted /mnt/data; direct GitHub git DNS also failed; repository inspected via connected GitHub tools.
+EMPIRICAL SOFTWARE CHECK: exact executed source Git blob d0b12cfffb0b5e4db70a1b586f4addec2b0764ab, SHA256 0f1128a6ab2be1d8aa0bab48deab44b31366c5671859d85e9edab67ee534b258. Six check groups pass (valid support, flat target, flat reference, raw manifest/hashes, missing frame, wrong raw size). Raw-format fixture contains one synthetic 46-frame folder with repeated identical image bytes via hard links and artificial labels; deliberately tests structural integrity only, not real acquisition or label-image correspondence. No full 12-condition data run.
+
+## Run sequence after upload
+1. Audit archive names, extraction safety, actual directory structure, physical reference units/sign, filename-to-label alignment, and dataset provenance. Do not guess file mapping if format differs.
+2. Run `python experiments/dic_preflight.py --root <extracted-root> --output dic_preflight_report.json`; proceed only after successful audit and manual review. Preserve report and input hashes; no implicit removal of failed frames.
+3. Run frozen `python experiments/dic_budget.py --root <extracted-root> --output dic_budget_report.json`, then `node experiments/dic_transfer.mjs dic_budget_report.json dic_transfer_report.json`. Keep all output paths new. If unobservable calibration or failed frames occur, stop and document explicit failure handling before revising protocol. Retain v3.7 unchanged until first actual audit.
+4. Only if Stage A leaves calibration headroom, run separate Stage B baselines with identical target budgets, as previously documented. No new experiments before DIC upload. No verified accuracy, calibration saving, generalization or novelty claim.
