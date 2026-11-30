@@ -21,7 +21,8 @@ Goal: AI top-conference contribution grounded in subpixel localization, not came
 - T3f local Gaussian context-gain identity derived; strict improvement requires overlap with localization-relevant nuisance direction. Not novel estimation theory.
 - T4a initial primary-source/abstract novelty screen recorded in [NOVELTY.md](NOVELTY.md); several proposed novelty claims rejected, remaining hypothesis unverified. Next: fixed-budget episodic task and full-text comparison. Sensor-response uncertainty remains open.
 - T4b complete full-text/citation-graph review of related work (subpixel keypoint learning, shift equivariance, nuisance-tangent/robust statistics, compositional generalization, physics-aware inverse problems). Acceptance: primary-source comparison and defensible research gap.
-- T5 derive specific learning objective/algorithm only if gap survives; compare against simple joint augmentation and classical adaptive fitting.
+- T5a phase-aware relative supervision: population spectral observability, optimal single-shift design for finite harmonic band, finite-support rank condition and ridge-adaptation candidate specified. Assumes stationary integer-equivariant response; no novelty or empirical claim.
+- T5b next: independently check derivations and implement a minimal non-neural Fourier correction oracle with exact/noisy synthetic checks (not performance tuning); audit SPIFF and phase correction literature. Only then test whether a learned context prior/basis improves sample efficiency against fixed Fourier ridge and matched meta-learning. Reject if not.
 - E0 reproduce prior synthetic pilot with code, configs/seeds and result files; prior chat results not verified in repo.
 - E1 only after theoretical design: synthetic factorial holdout, oracle and calibrated real-image evaluation (relative vs absolute), then 2D tasks and modern baselines.
 
