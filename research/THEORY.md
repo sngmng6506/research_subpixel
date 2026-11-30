@@ -1,4 +1,4 @@
-# Theory — v4.1 (2026-11-30)
+# Theory — v4.2 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -300,6 +300,9 @@ See [CALIBRATION_CONTRIBUTION_GATE.md](CALIBRATION_CONTRIBUTION_GATE.md). For fi
 
 ## Classical comparator readiness (v4.1 DECISION + software check)
 [FOURIER_COMPARATOR.md](FOURIER_COMPARATOR.md): separate Fourier-resampled ZNCC baseline and matched target-only scale/harmonic budgets implemented and software-tested; no new theory, real performance result or exact paper replication. Whole-row periodic interpolation has boundary/aliasing assumptions and additional compute. Frozen Stage A unchanged; empirical gate remains blocked until DIC supplied.
+
+## Reference-spectrum comparator readiness (v4.2 DERIVED + software check)
+[SPECTRUM_COMPARATOR.md](SPECTRUM_COMPARATOR.md): exact periodic noiseless ZNCC response for linear interpolation from reference spectrum R(q), three-point parabola and signed segment maximization, sampled phase-map inversion with fallback. Ideal software checks passed; not published IC-GN replication, new theory or real-data performance. Finite patch periodicity, ignored Nyquist energy, sampling and noise assumptions explicitly limit applicability. Frozen Stage A unchanged; empirical gate blocked.
 
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
