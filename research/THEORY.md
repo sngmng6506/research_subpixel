@@ -1,4 +1,4 @@
-# Theory — v2.6 (2026-11-30)
+# Theory — v2.7 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -256,12 +256,15 @@ Label uncertainty: if measured disparity d_GT differs from true d by at most eta
 ## Fixed-coarse baseline evaluator (v2.6 DERIVED + EMPIRICAL)
 For centered reference vector a and target segment b+t v, maximize ZNCC (a^T(b+tv))/(||a|| ||b+tv||), t in [0,1]. With A=a^T b, B=a^T v, C=b^T b, D=b^T v, E=v^T v, stationary condition BC-AD+t(BD-AE)=0. Evaluate t=(AD-BC)/(BD-AE) when valid, plus endpoints. Degenerate patches use explicit fallback. Known feature interpolation baseline (IJCV 2025 sec 4.2.1), not novelty. See [BENCHMARK_PROTOCOL.md](BENCHMARK_PROTOCOL.md) for implementation and synthetic smoke results (9 assertions). Official archive download failed due to network/DNS; no Middlebury image evaluated and full paper protocol not reproduced. CLI not independently exercised with PNG data. Next run real Q subset and exact perfect-Q preparation, complete classical baselines and matched evaluation before learning.
 
+## Matched-domain evaluator hardening (v2.7 EMPIRICAL)
+No new theory. Feature ZNCC now maximizes within matched +/-0.5 px correction domain; report per-method fallback and degradation with fixed denominator, explicit coarse coverage, physical-scene macro versus pooled metrics. 16 synthetic assertions passed in tool runtime and exact-core independent Node v22.16.0 rerun. Aggregator mock grouping/rejection checks passed. Official archives still inaccessible (DNS), PNG CLI not end-to-end verified; no real performance or IJCV replication. See [BENCHMARK_PROTOCOL.md](BENCHMARK_PROTOCOL.md). Real Q data is next blocking dependency; do not extend generic synthetic theory or train networks in its absence.
+
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. Fixed-coarse evaluator core and classical feature interpolation baseline implemented and synthetic-smoke checked; actual official data access blocked. Next real Q subset/verified perfect-Q replication and complete baselines. Prior generic residual gates remain failed.
+1. Matched-domain evaluator and scene aggregation hardened; exact core rerun in Node. Real Q data unavailable in execution environment; next local archive evaluation, verified perfect-Q replication and remaining baselines. No learning until actual repeatable gap.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
