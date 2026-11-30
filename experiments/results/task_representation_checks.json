@@ -1,0 +1,30 @@
+{
+  "pca": {
+    "variance": [
+      100,
+      0.01
+    ],
+    "discarded_task_risk": 0.0009,
+    "full_linear_risk": 0
+  },
+  "interaction": {
+    "linear": 0.0009,
+    "quadratic": 0,
+    "cross_covariance": [
+      0,
+      0
+    ]
+  },
+  "shift": {
+    "no_correction": 0.0009,
+    "learned": 0.0036
+  },
+  "gaussian": {
+    "v0": 0.000004,
+    "rho": 0.03,
+    "sd": 0.01,
+    "gain": 0.8999999999999999,
+    "base": 0.000904,
+    "optimal": 0.000094
+  }
+}
