@@ -1,4 +1,4 @@
-# Theory — v4.0 (2026-11-30)
+# Theory — v4.1 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -297,6 +297,9 @@ See [POST_CALIBRATION_VALUE.md](POST_CALIBRATION_VALUE.md). Eliminate unknown sc
 
 ## Tolerance utility and contribution gate (v4.0 DERIVED + DECISION)
 See [CALIBRATION_CONTRIBUTION_GATE.md](CALIBRATION_CONTRIBUTION_GATE.md). For fixed tolerance tau the Bayes success action maximizes conditional mass of an interval of width 2tau; conditional mean information need not capture tolerance utility. Constructed W in {0,+1,-1} with probabilities .8/.1/.1, z=|W|, tau=.25: identical optimal MSE .2, optimal tolerance success .8 without z, .9 with z. This is standard decision analysis, not data or new general theory. Proposed evidence gate separates fixed-registration attribution from end-to-end comparison to classical bias prevention, target label use from acquisition cost, and within-device feasibility from independent setup confirmation. Freeze v3.7 experiment unchanged. No new performance trials or architecture until DIC data; if classical one-label calibration suffices or no independent transferable signal, close candidate. Proposed two-fold label reduction endpoint and tolerance/noninferiority thresholds must be locked on development data, not retrospective test choices. No established novelty.
+
+## Classical comparator readiness (v4.1 DECISION + software check)
+[FOURIER_COMPARATOR.md](FOURIER_COMPARATOR.md): separate Fourier-resampled ZNCC baseline and matched target-only scale/harmonic budgets implemented and software-tested; no new theory, real performance result or exact paper replication. Whole-row periodic interpolation has boundary/aliasing assumptions and additional compute. Frozen Stage A unchanged; empirical gate remains blocked until DIC supplied.
 
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
