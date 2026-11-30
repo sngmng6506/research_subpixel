@@ -4,7 +4,8 @@
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
 ## Research record
-- [Theory and open questions](research/THEORY.md): compact mathematical record (v0.9).
+- [Theory and open questions](research/THEORY.md): compact mathematical record (v1.0).
+- [Novelty gate](research/NOVELTY.md): initial related-work screen and rejection criteria.
 - [Research decisions and roadmap](research/ROADMAP.md): direction, limitations, next milestones.
 - [AGENTS.md](AGENTS.md): research documentation rules.
 
