@@ -70,3 +70,9 @@ Evidence: indexed primary-source abstracts/passages, not full-text/citation audi
 - [Fan and Gijbels, Adaptive Order Polynomial Fitting (1995)](https://doi.org/10.1080/10618600.1995.10474678) and [Data-Driven Bandwidth Selection in Local Polynomial Fitting (1995)](https://doi.org/10.1111/j.2517-6161.1995.tb02034.x): local order/bandwidth selection by estimated bias and variance.
 - [Subpixel Localization of Isolated Edges and Streaks in Digital Images](https://pmc.ncbi.nlm.nih.gov/articles/PMC8321028/): Zernike/ramp and comparison with partial-area methods.
 Primary records/abstracts checked; no full-text audit. Adaptive patch size and curvature correction are established. v2.0 area-summary ambiguity is a restricted derived result, not a theorem about full images. A useful AI contribution must go beyond classical joint contour/blur estimation and adaptive local regression.
+
+## v2.3 task-directed representation prior art
+- [Li, Sliced Inverse Regression for Dimension Reduction (JASA 1991)](https://doi.org/10.1080/01621459.1991.10475035): supervised dimension reduction is established.
+- [A Review on Dimension Reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC3685755/): central mean subspace and related supervised methods.
+- [Learned Full Waveform Inversion Incorporating Task Information for Ultrasound Computed Tomography](https://pmc.ncbi.nlm.nih.gov/articles/PMC11343509/): task-specific features and task-aware learning in inverse imaging are established.
+Primary indexed abstracts/passages reviewed, not full-text audit. v2.3 geometry-equivariant estimator characterization and conditional mean decomposition are derived for fixed local linear experiment; do not claim novel general learning principle. Need a localization-specific physical transfer mechanism beyond ordinary supervised regression. No real data or verified AI novelty.
