@@ -13,7 +13,8 @@ Goal: AI top-conference contribution grounded in subpixel localization, not came
 - T0 local formulation, bias, ambiguity, robust oracle: derived; established theory, not novel.
 - T1 task-relevant risk and misspecification bounds: derived for fixed local estimator.
 - T2 compositional generalization: mixed derivative bound and counterexample derived; global and learning results open.
-- T3 next: nonlinear estimator composition, path consistency/absolute anchor, physical admissibility and identifiability. Acceptance: explicit assumptions, proof or counterexample, clear limitations.
+- T3 global scalar minimax characterization, finite nonlinear bounds and cycle/anchor consistency: derived; symmetric unknown PSF point-sampling ambiguity gives p/4 noiseless worst-case absolute error (restricted model class, novelty unverified).
+- T3b next: quantify tighter physically admissible classes (fixed pixel integration, bandlimit, known sensor response, multi-frame context); derive whether the ambiguity shrinks and how training/acquisition identifies task-relevant information. Do not generalize the p/4 bound to fixed-aperture cameras without proof.
 - T4 verify related work (subpixel keypoint learning, shift equivariance, nuisance-tangent/robust statistics, compositional generalization, physics-aware inverse problems). Acceptance: primary-source comparison and defensible research gap.
 - T5 derive specific learning objective/algorithm only if gap survives; compare against simple joint augmentation and classical adaptive fitting.
 - E0 reproduce prior synthetic pilot with code, configs/seeds and result files; prior chat results not verified in repo.
