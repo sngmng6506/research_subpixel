@@ -1,0 +1,1389 @@
+{
+  "cases": 16,
+  "oracle": {
+    "schema": 2,
+    "track": "oracle",
+    "unit": "Q",
+    "radius": 2,
+    "stride": 2,
+    "ndisp": 8,
+    "maxOffset": 0.5,
+    "counts": {
+      "sampled": 260,
+      "masked": 0,
+      "vertical": 0,
+      "eligible": 260,
+      "coarse_unavailable": 20,
+      "fallback": 0
+    },
+    "coverage": 0.9230769230769231,
+    "all": {
+      "integer": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 0,
+        "degraded": 0,
+        "mae": 0.29999999999999866,
+        "rmse": 0.29999999999999977,
+        "bad": {
+          "0.1": 1,
+          "0.25": 1,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.29999999999999866
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "parabola": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13483271124090498,
+        "rmse": 0.17336923312070218,
+        "bad": {
+          "0.1": 0.525,
+          "0.25": 0.14166666666666666,
+          "0.5": 0.004166666666666667
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.07469817568705944
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "equiangular": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13764261278587384,
+        "rmse": 0.1798144756211654,
+        "bad": {
+          "0.1": 0.6,
+          "0.25": 0.11666666666666667,
+          "0.5": 0.025
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.02299927504542047
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "feature": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 240,
+        "degraded": 0,
+        "mae": 0.02797157098019572,
+        "rmse": 0.04595059956131932,
+        "bad": {
+          "0.1": 0.04583333333333333,
+          "0.25": 0.004166666666666667,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.013929158953250257
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      }
+    },
+    "inliers": {
+      "integer": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 0,
+        "degraded": 0,
+        "mae": 0.29999999999999866,
+        "rmse": 0.29999999999999977,
+        "bad": {
+          "0.1": 1,
+          "0.25": 1,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.29999999999999866
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "parabola": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13483271124090498,
+        "rmse": 0.17336923312070218,
+        "bad": {
+          "0.1": 0.525,
+          "0.25": 0.14166666666666666,
+          "0.5": 0.004166666666666667
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.07469817568705944
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "equiangular": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13764261278587384,
+        "rmse": 0.1798144756211654,
+        "bad": {
+          "0.1": 0.6,
+          "0.25": 0.11666666666666667,
+          "0.5": 0.025
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.02299927504542047
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "feature": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 240,
+        "degraded": 0,
+        "mae": 0.02797157098019572,
+        "rmse": 0.04595059956131932,
+        "bad": {
+          "0.1": 0.04583333333333333,
+          "0.25": 0.004166666666666667,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.013929158953250257
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      }
+    }
+  },
+  "frozen": {
+    "schema": 2,
+    "track": "frozen",
+    "unit": "Q",
+    "radius": 2,
+    "stride": 2,
+    "ndisp": 8,
+    "maxOffset": 0.5,
+    "counts": {
+      "sampled": 260,
+      "masked": 0,
+      "vertical": 0,
+      "eligible": 260,
+      "coarse_unavailable": 0,
+      "fallback": 20
+    },
+    "coverage": 1,
+    "all": {
+      "integer": {
+        "n": 260,
+        "fallback": 0,
+        "improved": 0,
+        "degraded": 0,
+        "mae": 0.4538461538461519,
+        "rmse": 0.7529429440024518,
+        "bad": {
+          "0.1": 1,
+          "0.25": 1,
+          "0.5": 0.07692307692307693
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 260,
+            "bias": -0.4538461538461519
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "parabola": {
+        "n": 260,
+        "fallback": 20,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.30138404114545103,
+        "rmse": 0.7152558816962651,
+        "bad": {
+          "0.1": 0.5615384615384615,
+          "0.25": 0.2076923076923077,
+          "0.5": 0.08076923076923077
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 260,
+            "bias": -0.2458752390957471
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "equiangular": {
+        "n": 260,
+        "fallback": 20,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.30397779641772965,
+        "rmse": 0.7167232567367308,
+        "bad": {
+          "0.1": 0.6307692307692307,
+          "0.25": 0.18461538461538463,
+          "0.5": 0.1
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 260,
+            "bias": -0.19815317696500348
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "feature": {
+        "n": 260,
+        "fallback": 20,
+        "improved": 240,
+        "degraded": 0,
+        "mae": 0.20274298859710366,
+        "rmse": 0.6969900943563044,
+        "bad": {
+          "0.1": 0.11923076923076924,
+          "0.25": 0.08076923076923077,
+          "0.5": 0.07692307692307693
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 260,
+            "bias": -0.18978076211069256
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      }
+    },
+    "inliers": {
+      "integer": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 0,
+        "degraded": 0,
+        "mae": 0.29999999999999866,
+        "rmse": 0.29999999999999977,
+        "bad": {
+          "0.1": 1,
+          "0.25": 1,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.29999999999999866
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "parabola": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13483271124090498,
+        "rmse": 0.17336923312070218,
+        "bad": {
+          "0.1": 0.525,
+          "0.25": 0.14166666666666666,
+          "0.5": 0.004166666666666667
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.07469817568705944
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "equiangular": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13764261278587384,
+        "rmse": 0.1798144756211654,
+        "bad": {
+          "0.1": 0.6,
+          "0.25": 0.11666666666666667,
+          "0.5": 0.025
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.02299927504542047
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "feature": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 240,
+        "degraded": 0,
+        "mae": 0.02797157098019572,
+        "rmse": 0.04595059956131932,
+        "bad": {
+          "0.1": 0.04583333333333333,
+          "0.25": 0.004166666666666667,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.013929158953250257
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      }
+    }
+  },
+  "wide": {
+    "schema": 2,
+    "track": "oracle",
+    "unit": "Q",
+    "radius": 2,
+    "stride": 2,
+    "ndisp": 8,
+    "maxOffset": 1,
+    "counts": {
+      "sampled": 260,
+      "masked": 0,
+      "vertical": 0,
+      "eligible": 260,
+      "coarse_unavailable": 20,
+      "fallback": 0
+    },
+    "coverage": 0.9230769230769231,
+    "all": {
+      "integer": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 0,
+        "degraded": 0,
+        "mae": 0.29999999999999866,
+        "rmse": 0.29999999999999977,
+        "bad": {
+          "0.1": 1,
+          "0.25": 1,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.29999999999999866
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "parabola": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13483271124090498,
+        "rmse": 0.17336923312070218,
+        "bad": {
+          "0.1": 0.525,
+          "0.25": 0.14166666666666666,
+          "0.5": 0.004166666666666667
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.07469817568705944
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "equiangular": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13764261278587384,
+        "rmse": 0.1798144756211654,
+        "bad": {
+          "0.1": 0.6,
+          "0.25": 0.11666666666666667,
+          "0.5": 0.025
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.02299927504542047
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "feature": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 240,
+        "degraded": 0,
+        "mae": 0.02797157098019572,
+        "rmse": 0.04595059956131932,
+        "bad": {
+          "0.1": 0.04583333333333333,
+          "0.25": 0.004166666666666667,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.013929158953250257
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      }
+    },
+    "inliers": {
+      "integer": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 0,
+        "degraded": 0,
+        "mae": 0.29999999999999866,
+        "rmse": 0.29999999999999977,
+        "bad": {
+          "0.1": 1,
+          "0.25": 1,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.29999999999999866
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "parabola": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13483271124090498,
+        "rmse": 0.17336923312070218,
+        "bad": {
+          "0.1": 0.525,
+          "0.25": 0.14166666666666666,
+          "0.5": 0.004166666666666667
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.07469817568705944
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "equiangular": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 217,
+        "degraded": 23,
+        "mae": 0.13764261278587384,
+        "rmse": 0.1798144756211654,
+        "bad": {
+          "0.1": 0.6,
+          "0.25": 0.11666666666666667,
+          "0.5": 0.025
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.02299927504542047
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      },
+      "feature": {
+        "n": 240,
+        "fallback": 0,
+        "improved": 240,
+        "degraded": 0,
+        "mae": 0.02797157098019572,
+        "rmse": 0.04595059956131932,
+        "bad": {
+          "0.1": 0.04583333333333333,
+          "0.25": 0.004166666666666667,
+          "0.5": 0
+        },
+        "phase": [
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 240,
+            "bias": -0.013929158953250257
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          },
+          {
+            "n": 0,
+            "bias": null
+          }
+        ]
+      }
+    }
+  }
+}
