@@ -1,4 +1,4 @@
-# Theory — v3.0 (2026-11-30)
+# Theory — v3.1 (2026-11-30)
 
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
@@ -268,12 +268,15 @@ See [MIDDLEBURY_Q_DEV.md](MIDDLEBURY_Q_DEV.md). Corrected Middlebury PFM raw pix
 ## Local correction reliability (v3.0 DERIVED + EMPIRICAL)
 For coarse residual t=d*-d0 and proposed correction u, contextual shrinkage alpha(z) in [0,1] minimizes conditional squared loss E[(t-alpha u)^2|z] at clip(E[ut|z]/E[u^2|z],0,1) if E[u^2|z]>0, by quadratic minimization; if denominator zero any alpha equivalent. For clipped training target, this is the clipped-target risk, not necessarily the true full-disparity risk. Standard regression, not novelty. Any correction bounded |delta|<=r satisfies |d0+delta-d*|>=max(0,|d0-d*|-r); no local refiner can fix arbitrarily wrong coarse correspondences. See [RELIABILITY_DIAGNOSTIC.md](RELIABILITY_DIAGNOSTIC.md): exact v2.9 baseline count/MAE reproduction, 9-scene LOSO. Quadratic context shrinkage gives .177796 oracle and .140467 frozen-inlier MAE vs feature .234570/.150974 Q px, but frozen all worsens 7.908954->7.916523. Linear nearly as effective. No independent test data, no neural novelty. Additional full/reverse matching computation and GT-defined evaluation subsets; no GT feature other than privileged oracle coarse coordinate. Require locked evaluation and stronger baselines before architecture selection.
 
+## Bounded absolute-loss equivalence (v3.1 DERIVED + EMPIRICAL)
+For t=d*-d0, y=clip(t,-r,r), and |delta|<=r, |t-delta|=|t-y|+|y-delta| exactly by scalar ordering. The first term is independent of policy; clipped-target MAE optimization equals full MAE optimization over the bounded policy class, unlike clipped squared loss. Conditional median of y is optimal within unrestricted bounded functions of observable inputs. A coarse-correctness probability alone does not specify the conditional median. See [RELIABILITY_ABLATION.md](RELIABILITY_ABLATION.md): local-only quadratic shrinkage achieves .140262 frozen-inlier MAE vs .140467 full (scene CI includes zero), direct/mixture weaker, no all-match gain. Extra-search features improve coarse classifier AUC but not inlier localization. Robust fits did not converge in most folds, so robust gate incomplete. No independent data or neural novelty.
+ 
 ## Learning principle (HYPOTHESIS)
 Learn task-relevant geometry response and physical risk rather than reconstruct the full model. Geometry pairs with known dx, same-location physics pairs, repeat noise pairs, and independent absolute anchors may estimate relevant directional responses. Calibrate unit location response, penalize projected nuisance risk and noise amplification. Add mixed interventions or adversarial physically admissible combinations to address interactions. Do not claim that such losses uniquely identify latents or absolute location.
 Potential contribution: interaction-aware, geometry-preserving learning with compositional holdouts, beyond ordinary augmentation. Novelty and feasibility unverified. No network architecture chosen.
 
 ## Open
-1. Real Q LOSO context shrinkage improves conditional local refinement, not all-match MAE. Next locked held-out/device data, equal-computation ablation and stronger direct baselines; no neural escalation yet.
+1. Local feature ablation and direct/mixture baselines completed; local shrinkage competitive. Bounded absolute-loss equivalence derived. Robust optimization incomplete; next converged MAE baseline and locked independent evaluation, exact paper reproduction. No neural escalation.
 2. Define physically admissible primitive families and acquisition protocol; distinguish optical image-plane coordinate from material boundary.
 3. Derive identifiable conditions for learned sensitivities and sample-dependent estimators.
 4. Establish what interaction-aware learning adds beyond robust estimation/Jacobian regularization, factorial augmentation and domain randomization.
