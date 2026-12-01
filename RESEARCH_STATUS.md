@@ -1,0 +1,20 @@
+# Research status — 2026-12-01 (v12.8)
+## Research question
+Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
+
+## Claims and evidence
+| ID | Claim | Status | Scope / evidence |
+|---|---|---|---|
+| C1 | Small local Fisher information does not establish practical finite ambiguity | Verified within stated models | [v11.6](research/WORST_CASE_IDENTIFIABILITY_RESULTS_V116.md), [v11.7](research/FINITE_MINIMAX_RESULTS_V117.md); selected Fourier bins ≠ all pixels |
+| C2 | Unknown relative optical phase can confound translation; PSF tail constraints matter | Derived + synthetic | [v12.4](research/PROSPECTIVE_VALIDATION_GATE_V124.md), [v12.5](research/TOLERANCE_IDENTIFIABILITY_RESULTS_V125.md), [v12.6](research/PSF_ENVELOPE_RESULTS_V126.md), [v12.7](research/RELATIVE_TRANSFER_RESULTS_V127.md); hypothetical noise and optical ranges not measured |
+| C3 | Image residual reduction is not a reliable proxy for location accuracy | Retrospective evidence | [v12.0](research/EMPIRICAL_MISMATCH_RESULTS_V120.md), [v12.1](research/TASK_RESIDUAL_RESULTS_V121.md); shared reference/sequence, no independent test |
+| C4 | One far-point scale or two-point affine calibrations suffice on most existing DIC frames | Retrospective evidence | [v12.2](research/CALIBRATION_EFFICIENCY_RESULTS_V122.md); 263/264 or 264/264 at tight tolerance, not prospective risk |
+| C5 | Bounded curvature/label error give a two-point minimax design | Derived, conditional | [v12.3](research/ROBUST_CALIBRATION_RESULTS_V123.md); exact abscissae, deterministic bounds, no measured K/epsilon |
+| C6 | Joint phase score + model guard alone restores practical tight acceptance at sigma .03 | Screening gate not met | [v12.8](research/JOINT_PHASE_RESULTS_V128.md): oracle20/64 vs required32/64; b=.006 +3 vs required+4. Intermediate-noise gain preserved. Not universal impossibility. |
+| C7 | Learned prior improves performance or calibration economy beyond matched classical method | Not established / paused | v12.1–2, v12.4; no independent physical evidence, literature gap not established |
+
+## Decision
+Freeze synthetic expansions and repeated DIC optimization. Retain B0 Fourier-ZNCC Mean, B1 far-point Scale, B2 separated-point Affine, B22 reference; do not present reused 552 images as independent validation. [v11.9 data audit](research/MEASURED_PHYSICS_RESULTS_V119.md) identifies missing repeated raw frames, optics and metrology. [v12.4](research/PROSPECTIVE_VALIDATION_GATE_V124.md) governs prospective evaluation; thresholds provisional and subject to researcher approval before data/test. Study measured relative transfer phase, stage truth uncertainty, drift/noise and independent sessions before resuming method development. Distinguish screening from confirmatory gate. If classical B1/B2 passes practical gate, stop accuracy-only AI direction; if baseline misses, diagnose recoverable discrepancy and compare strong classical methods before AI. Independent data, prior-art full review, exact code preservation in repo, human proof and final paper review remain incomplete.
+
+## Next action and constraint
+Obtain new independent raw acquisition(s) and acquisition metadata per v12.4; if unavailable, pause the empirical/method-development track, not manufacture a harder synthetic problem. A compact acquisition checklist or measured-data parser is justified only if it enables this dependency. Apply [Oh-My-Research](https://github.com/sngmng6506/Oh-My-Research) per [AGENTS](AGENTS.md); historical [THEORY](research/THEORY.md) and [ROADMAP](research/ROADMAP.md) preserve earlier theory, but their old status predates the DIC uploads and later research. Detailed notes and checksums linked above; v12.8 executable package delivered locally, not in GitHub. No claim independent replication, AI novelty or submission readiness.
