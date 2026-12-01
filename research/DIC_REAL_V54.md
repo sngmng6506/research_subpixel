@@ -1,0 +1,9 @@
+# DIC real-data diagnostic v5.4
+Development only. Resumed unchanged local Fourier128 estimator with 3 workers and atomic checkpoint. Three additional conditions completed before 200 s timeout; six total (1000/x1,x2,x4,x8 and 200/x1,x2). Budget 1, anchor 45, even query IDs. Fourier scale MAE um by those conditions: .032681,.026713,.036611,.033658,.037024,.032824; Gaussian: .025536,.023245,.031940,.030851,.034598,.033400. Pass-all at .1 um: Fourier 5/6, Gaussian 6/6. No 50 us Fourier data yet. No full Fourier transfer inference.
+
+## Residual diagnostic
+Recomputed signed residuals from stored Stage A and Gaussian estimates, one endpoint anchor. Cross-exposure pairs (48, dependent), Pearson correlation over 22 corresponding even frame indices: parabola mean .938722 median .939777 range [.879155,.985445]; Gaussian mean .210907 median .245585 range [-.532454,.678459]. Descriptive only: frame indices are not identical physical positions, pairs share conditions, scale-anchor errors may induce trends. Not independent repetitions, causal noise decomposition or proof of transferable signal.
+
+Recomputed adaptive parabola predictions from stored coefficients and verified absolute errors agree with stored report for all 12 conditions. Budget 1 paired pass outcomes vs Gaussian scale: both 8, parabola only 2 (50/x1,x4), Gaussian only 1 (1000/x8), neither 1 (50/x2). Oracle union 11/12 is not deployable performance.
+
+Current mounted symmetric raw report has all 12 conditions; previous missing-output concern no longer observed. Local diagnostic and checkpoint scripts/results retained; not committed here. Exact upstream CLI equivalence and independent setup validation remain open. Next: complete Fourier low-exposure comparison, investigate source-only predictor and matched strong classical baselines before any learned selection. No architecture escalation.
