@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v14.5; shared-image information / Star5 v14.2 screen)
+# Research status — 2026-12-02 (v14.6; context representation dimension / Star5 v14.2 screen)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -77,3 +77,6 @@ v14.4: [Noisy slope placement](research/NOISY_SLOPE_PLACEMENT_V144.md), C17 DERI
 
 
 v14.5: [Shared-image information](research/SHARED_IMAGE_INFORMATION_V145.md), C18 DERIVED: under fixed linear design and quadratic worst-risk metric Q, summary fusion has I_S=||P_{Q^(1/2)S} Q^(-1/2)g||², R_S=1/I_S>=R_raw; equality iff Q^(-1)g belongs to feature-weight span S. Added orthogonal innovation r gains (z^T r)^2/||r||², zero if target-irrelevant. Nested mean covariance counterexample; 264 arithmetic checks. Classical estimation/compression, no novelty or image scores. Next compare covariance-aware fusion vs direct matched-support polynomial/raw estimator with independently justified covariance and discrepancy bounds; no target tuning. v142/v124 unchanged.
+
+
+v14.6: [Context representation dimension](research/CONTEXT_REPRESENTATION_DIMENSION_V146.md), C19 DERIVED: exact common feature span must contain all environment-specific oracle directions; constrained reduced-basis width quantifies excess risk. Explicit signed-axis family has optimal worst risk ratio 1+alpha²(1-(k-1)/m) for power-of-two m and shared k-dimensional linear features with context known at decoder; hidden-context fixed linear decision has ratio 1+alpha² regardless of feature count. 2220 arithmetic checks. Classical approximation/robust estimation, not AI novelty or measured physical family. Next establish independently observable context and physical oracle-direction variability before proposing learning; compare matched classical reduced basis and robust calibration. v142 empirical comparator and v124 gate unchanged.
