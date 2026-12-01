@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v14.3; task-directed residual theory / Star5 v14.2 screen)
+# Research status — 2026-12-02 (v14.4; noisy slope placement / Star5 v14.2 screen)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -71,3 +71,6 @@ v14.2 empirical track: [Star5 multiscale screen](research/STAR5_MULTISCALE_V142.
 
 
 v14.3: [Task-directed residual means](research/TASK_RESIDUAL_MEANS_V143.md), C16 DERIVED: exact minimax radius eta+E*d²/2+(K/4)(1-(E/K)²)*sum h_j² for bounded residual curvature K>0 and independently admissible interval-average errors epsilon, E=min(epsilon,K); uniform partition minimizes radius at fixed m. Exact means give eta+Kd²/(4m); systematic measurement floor persists. 288 arithmetic comparisons passed. Classical optimal recovery, no demonstrated sensor availability, AI novelty, or new image scores. Next assess correlated slope/strain measurement error and actual independent observability; v14.2 empirical covariance-aware baseline and v124 gate unchanged.
+
+
+v14.4: [Noisy slope placement](research/NOISY_SLOPE_PLACEMENT_V144.md), C17 DERIVED: shared nodal slope measurements induce dependent interval-mean errors. Under bounded nodal errors and known zero origin slope, exact fixed-node minimax radius eta+integral min(Kt,min_i(zeta+K|t-t_i|)); optimal free nodes t_i=a+2i(d-a)/(2m+1), a=min(d,zeta/K), and radius eta+Ka²/2+zeta(d-a)+K(d-a)²/[2(2m+1)]. 180 numerical quadrature checks. Classical optimal integration; no demonstrated measurement feasibility, empirical score, or AI novelty. Next prioritize actual shared-image observation covariance and independently justified residual bounds rather than hypothetical sensor variants. v142 empirical decision and v124 gate unchanged.
