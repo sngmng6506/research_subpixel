@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v13.6; observation-conditioned enclosure / Star5 pending)
+# Research status — 2026-12-02 (v13.6; texture blind-spot theory / Star5 pending)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -50,3 +50,6 @@ v13.5: [bounded deformation minimax frontier](research/BOUNDED_DEFORMATION_RISK_
 
 
 v13.6: [observation-conditioned enclosure](research/OBSERVATION_ENCLOSURE_V136.md), C12 DERIVED: exact bounded-error point-displacement interval with jointly constrained slope and noise; residual alone cannot bound location-aligned model discrepancy. 60 feasible numerical grid checks, no containment violation; not real image or independent proof validation. Classical set inversion, no novelty. Next identify independent interventions that constrain aligned discrepancy at matched acquisition budget; no practical certificate without justified physical bounds. Star5 and v124 gate unchanged.
+
+
+v13.6: [Texture blind-spot recovery](research/TEXTURE_BLIND_SPOT_V136.md), C12 DERIVED: in the scalar known-gradient linearized model with zero gradient inside radius d and |u''|<=K, even perfect external displacement and boundary slopes leave exact oracle minimax center absolute error Kd²/4. Constructive indistinguishable pair and matching endpoint estimator; weak-gradient Gaussian testing lower bound Phi(-||G b||/sigma) when tolerance intervals disjoint. Classical optimal recovery, no measured curvature or novel AI claim. Twenty deterministic arithmetic checks passed; no image scores. Next theory: information conditions for physically independent observations to break the blind direction; compare classical fusion before any learning. Star5/v124 gate unchanged.
