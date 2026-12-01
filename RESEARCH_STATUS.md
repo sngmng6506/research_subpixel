@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v13.1; local truth readiness)
+# Research status — 2026-12-01 (v13.2; local truth readiness)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -31,3 +31,6 @@ v13.0 resolved the descriptive spatial-field screening question. The same-textur
 
 
 v13.1: [local truth readiness](research/LOCAL_TRUTH_READINESS_V131.md) identifies Sample14 as primary known-nonuniform-motion control based on the original paper, with explicit Eulerian/Lagrangian conversion and point-vs-patch evaluation requirements. Exact uploaded archive and previous estimator could not be reopened due to execution errors; attachment metadata verified only. No new scores, no change to C1–C9 or physical validation gate. Next action: reopen the same uploaded archive and v12.9 code, audit local truth and coordinate convention, then freeze applicable comparison before scoring. Do not tune Sample16 again or substitute synthetic truth for independent physical metrology.
+
+
+v13.2: [conditional local affine risk analysis](research/LOCAL_AFFINE_RISK_V132.md) derives the fixed-design center bias–variance criterion. Include conditioning and slope diagnostics in the already planned Sample14 comparison, but do not treat oracle criterion as an adaptive selector. Runtime remains inaccessible; no new image scores or changes to C1–C9. Do not extend theory or synthetic experiments solely to work around this blocker. Actual Sample14 truth and original estimator audit remain next dependency.
