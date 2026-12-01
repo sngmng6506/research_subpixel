@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v13.7; intervention information / Star5 pending)
+# Research status — 2026-12-02 (v13.8; nonlinear texture ambiguity / Star5 pending)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -56,3 +56,6 @@ v13.6: [Texture blind-spot recovery](research/TEXTURE_BLIND_SPOT_V136.md), C12b 
 
 
 v13.7: [intervention information](research/INTERVENTION_INFORMATION_V137.md), C13 DERIVED: additional observations remove target ambiguity iff the target annihilates the stacked operator null space; exact conditional noise radius and classical minimum-variance fusion, sensitivity mismatch limits. 20 arithmetic checks passed; no physical validation or novelty. Disambiguate duplicate C12 IDs as C12a/C12b, preserve both historical notes. Next audit existing data for independently informative calibrated channels; no active-acquisition pivot or additional synthetic variants without a concrete gap. Star5/v124 unchanged.
+
+
+v13.8: [nonlinear texture ambiguity](research/NONLINEAR_TEXTURE_AMBIGUITY_V138.md), C14 DERIVED: the v136 curvature-limited indistinguishable pair remains exactly indistinguishable under monotone finite radiance warp when the pre-optical material texture is constant on the gap (Kd/2<1). Any common downstream optical/pixel operation preserves equality. Weak-texture Lipschitz bound gives Gaussian two-world tolerance-failure lower bound including pixel aperture, extendable to independent channels. 48 arithmetic checks, no image experiment. Established stabilizer symmetry verified in two primary HTML texts; specific bound novelty unverified. Next prioritize independently justified material-radiance/deformation restrictions; no practical guarantee from blurred texture alone. Star5 and v124 unchanged.
