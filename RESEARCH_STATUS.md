@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v14.7; task context identifiability / Star5 v14.2 screen)
+# Research status — 2026-12-02 (v14.8; repeat-reference risk / Star5 v14.2 screen)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -86,3 +86,6 @@ v14.7: [Task context identifiability](research/TASK_CONTEXT_IDENTIFIABILITY_V147
 
 
 v15.0 empirical track: [Star5 held-out nuisance audit](research/STAR5_HELDOUT_INFORMATION_V150.md). Actual reference-based fixed-linear computation, 197 centers, 7092 assertion checks. Three known efficient scores retain 100% within the three design models but ~0% in both union and extended held-out combinations (197/197). Union score restores union information, with median raw information 20.83% of affine; fails unmodeled cubic. Extended oracle is not blind generalization. No new displacement scores, AI necessity or physical guarantee. Code/report local, hashes recorded. Prioritize independently grounded physical context and covariance-aware direct comparator rather than unbounded polynomial expansion. C1–C20 and v124 unchanged.
+
+
+v14.8: [Repeat-reference risk](research/REPEAT_REFERENCE_RISK_V148.md), C21 DERIVED: a nominal static repeat provides a shared-noise innovation without direct target-displacement response. Fixed-projection worst MSE t+(1-w)^2 r+w^2(n+D^2) under uncorrelated frame noise and bounded mismatch D; optimum w=r/(r+n+D^2), naive averaging helps iff n+D²<3r. Difference variance S alone cannot identify individual r,n; allocation-robust w=min(.5,S/(S+D²)) for S>0. 138 arithmetic checks; no measured independence, drift bound, or scores. If using Star5 Noise as second reference, explicitly separate three-frame information budget and do not reuse that frame as independent noise evaluation. Preserve official score and v142 two-frame comparator; v124 unchanged. No AI novelty.
