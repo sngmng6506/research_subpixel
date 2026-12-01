@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v13.9; imperfect prior / Star5 audited)
+# Research status — 2026-12-02 (v14.3; task-directed residual theory / Star5 v14.2 screen)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -68,3 +68,6 @@ v13.9: [Imperfect prior boundary recovery](research/IMPERFECT_PRIOR_V139.md), C1
 
 
 v14.2 empirical track: [Star5 multiscale screen](research/STAR5_MULTISCALE_V142.md), existing 197-center pilot reused with reference-only second/fourth even-moment cancellation. 985 moment checks and 7 evaluator checks pass. Def RMSE .055785 -> .035263 px (Affine9 vs Cancel4), but noise RMSE .019874 -> .027250 and tight failures 118 ->129/197; reject unregularized cancellation as tight-tolerance solution. No independent confirmation, AI necessity or physical guarantee. Code/report local, hashes recorded. Next covariance-aware classical regularization and direct polynomial comparator with independent prior/noise bounds; no target tuning. C1–C15 and v124 unchanged.
+
+
+v14.3: [Task-directed residual means](research/TASK_RESIDUAL_MEANS_V143.md), C16 DERIVED: exact minimax radius eta+E*d²/2+(K/4)(1-(E/K)²)*sum h_j² for bounded residual curvature K>0 and independently admissible interval-average errors epsilon, E=min(epsilon,K); uniform partition minimizes radius at fixed m. Exact means give eta+Kd²/(4m); systematic measurement floor persists. 288 arithmetic comparisons passed. Classical optimal recovery, no demonstrated sensor availability, AI novelty, or new image scores. Next assess correlated slope/strain measurement error and actual independent observability; v14.2 empirical covariance-aware baseline and v124 gate unchanged.
