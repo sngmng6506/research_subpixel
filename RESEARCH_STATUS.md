@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v12.8)
+# Research status — 2026-12-01 (v12.8; external-data feasibility update)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -18,3 +18,5 @@ Freeze synthetic expansions and repeated DIC optimization. Retain B0 Fourier-ZNC
 
 ## Next action and constraint
 Obtain new independent raw acquisition(s) and acquisition metadata per v12.4; if unavailable, pause the empirical/method-development track, not manufacture a harder synthetic problem. A compact acquisition checklist or measured-data parser is justified only if it enables this dependency. Apply [Oh-My-Research](https://github.com/sngmng6506/Oh-My-Research) per [AGENTS](AGENTS.md); historical [THEORY](research/THEORY.md) and [ROADMAP](research/ROADMAP.md) preserve earlier theory, but their old status predates the DIC uploads and later research. Detailed notes and checksums linked above; v12.8 executable package delivered locally, not in GitHub. No claim independent replication, AI novelty or submission readiness.
+
+External screening candidate identified: [DIC Challenge 1.0 Sample 16 audit](research/EXTERNAL_DATA_FEASIBILITY.md). Different experimental setup with encoder-referenced translations; archive download blocked by DNS. Request the original Sample 16 images and displacement metadata, then audit before freezing a pixel-domain evaluation. It does not replace v12.4 independent prospective metrology or provide a certificate at ±0.1 μm. No new performance result. Common-principles document references updated to the current upstream index in AGENTS.
