@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v13.3; Star5 readiness)
+# Research status — 2026-12-01 (v13.4; point-risk theory / Star5 pending)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -41,3 +41,6 @@ Container command failed ClientError again; no Sample14 bytes or scores this tur
 
 
 v13.3: [Star5 readiness](research/STAR5_READINESS_V133.md) records newly supplied ZIP and three TIFF attachments, literature-defined centerline truth, zero-motion control, and official noise/spatial resolution/MEI evaluation. Prioritize Star5 as requested alternative to Sample14, conditional on actual bytes/coordinate audit. File metadata verified; pixels and archive content inaccessible (runtime ClientError), no new scores. No need to request another dataset just to resolve runtime errors; physical gate and C1–C9 unchanged. Next: decode existing Star5 images, verify orientation and center-row sign, audit original estimator, freeze matched comparison and execute. Do not invent full-field labels or present readiness as completed evaluation.
+
+
+v13.4: User requests continued theoretical exploration while image execution is blocked. Supersede blanket theoretical pause, not the empirical/physical gate or ban on unsupported synthetic performance extensions. [Point-risk analysis](research/POINT_RISK_V134.md) derives exact conditional fixed-linear worst-case bias (slope and curvature) and constructs equal peak-response and equal population noise kernels with different affine point bias (0 vs .02px at slope .04). C10: peak-only metrics do not determine point risk within stated 1D model; DERIVED, no actual Star5 or AI novelty claim. Next theory: gradient-dependent attainable risk frontier under photometric nuisance and texture rank degeneracy; compare established optimal recovery and affine shape functions before suggesting learning. Continue Star5 data audit independently when runtime accessible. Existing C1–C9 and v124 gate unchanged.
