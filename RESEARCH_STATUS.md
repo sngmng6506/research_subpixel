@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v13.5; bounded deformation risk / Star5 pending)
+# Research status — 2026-12-01 (v13.6; observation-conditioned enclosure / Star5 pending)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -47,3 +47,6 @@ v13.4: User requests continued theoretical exploration while image execution is 
 
 
 v13.5: [bounded deformation minimax frontier](research/BOUNDED_DEFORMATION_RISK_V135.md), C11 DERIVED: fixed-linear minimax under bounded slope and known projected image design continuously interpolates translation and affine, no worse than either in worst-case MSE under matched information. Rank degeneracy and ellipsoidal nuisance generalization recorded; five arithmetic checks passed. Classical result, not novelty. No new empirical scores or measured prior. Next examine independently observable restrictions on model discrepancy/slope and matched classical prior; do not escalate generic blending to AI. Star5 and v124 gate unchanged.
+
+
+v13.6: [observation-conditioned enclosure](research/OBSERVATION_ENCLOSURE_V136.md), C12 DERIVED: exact bounded-error point-displacement interval with jointly constrained slope and noise; residual alone cannot bound location-aligned model discrepancy. 60 feasible numerical grid checks, no containment violation; not real image or independent proof validation. Classical set inversion, no novelty. Next identify independent interventions that constrain aligned discrepancy at matched acquisition budget; no practical certificate without justified physical bounds. Star5 and v124 gate unchanged.
