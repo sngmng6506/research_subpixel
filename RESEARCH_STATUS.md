@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v13.0; spatial consistency)
+# Research status — 2026-12-01 (v13.1; local truth readiness)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -28,3 +28,6 @@ Sample16 acquired in user ZIP; prior DNS blocker resolved for this dataset. See 
 
 
 v13.0 resolved the descriptive spatial-field screening question. The same-texture uniform Fourier-motion controls do not reproduce real field variation, but matched-model controls cannot identify physical cause. [Frozen protocol](research/SPATIAL_LOCALIZATION_PROTOCOL_V130.md), [results](research/SPATIAL_LOCALIZATION_RESULTS_V130.md). Retain patchwise command-domain gain as diagnostic, not proven optical calibration. Next inspect supplied Challenge metadata for credible local displacement ground truth (including units, validity masks and coordinate convention) before any further scoring. No new neural model or repeated Sample16 fitting. If local truth unavailable, stop the local accuracy claim and require independent geometry/optics metrology. v124 gate unchanged. Source and report in local package.
+
+
+v13.1: [local truth readiness](research/LOCAL_TRUTH_READINESS_V131.md) identifies Sample14 as primary known-nonuniform-motion control based on the original paper, with explicit Eulerian/Lagrangian conversion and point-vs-patch evaluation requirements. Exact uploaded archive and previous estimator could not be reopened due to execution errors; attachment metadata verified only. No new scores, no change to C1–C9 or physical validation gate. Next action: reopen the same uploaded archive and v12.9 code, audit local truth and coordinate convention, then freeze applicable comparison before scoring. Do not tune Sample16 again or substitute synthetic truth for independent physical metrology.
