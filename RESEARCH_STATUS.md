@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v13.8; nonlinear texture ambiguity / Star5 pending)
+# Research status — 2026-12-02 (v13.9; imperfect prior / Star5 audited)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -62,3 +62,6 @@ v13.8: [nonlinear texture ambiguity](research/NONLINEAR_TEXTURE_AMBIGUITY_V138.m
 
 
 Star5 input audit (2026-12-02, parallel empirical track): [verified bytes](research/STAR5_INPUT_AUDIT.md); ZIP/TIFF recovered, 3/3 SHA256 matches, decode and archive integrity pass. Correct height 500 to 501, center zero-based row 250 grounded by geometry and worked example. Zero-motion noise control is not an independent calibrated observation of deformed state. No displacement scores, physical validation or change to C1–C14. Exact v129 source not recovered; next freeze explicitly identified classical evaluator, signed-control and common-support checks before scoring. v124 unchanged.
+
+
+v13.9: [Imperfect prior boundary recovery](research/IMPERFECT_PRIOR_V139.md), C15 DERIVED: exact absolute minimax radius eta+Kd²/2-max(Kd-zeta,0)^2/(4K) for residual curvature bounded by K>0 and bounded boundary value/slope errors eta,zeta; K=0 gives eta. Slope summaries help iff zeta<Kd. Matching extremal worlds; 90 arithmetic cases. Understating K reduces advertised uncertainty without reducing true worst error. Classical optimal recovery, not novelty or measured prior. Next seek independently justified task-relevant residual bounds and compare classical mechanical priors; no architecture escalation. Preserve parallel Star5 input audit and v124 gate, no new displacement scores.
