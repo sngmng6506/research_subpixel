@@ -1,0 +1,2 @@
+# Runtime amendment
+Initial 128/cell run reached five completed cells but timed out before aggregate save; no metrics retained or inspected. Reduce to 24/cell (144 total), first 24 draws per original seed, preserve all methods and thresholds. Save each cell immediately. Fixed1 uses ky=0 column index5. No claim original sample size completed; exploratory only.
