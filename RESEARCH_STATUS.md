@@ -1,4 +1,4 @@
-# Research status — 2026-12-01 (v13.4; point-risk theory / Star5 pending)
+# Research status — 2026-12-01 (v13.5; bounded deformation risk / Star5 pending)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -44,3 +44,6 @@ v13.3: [Star5 readiness](research/STAR5_READINESS_V133.md) records newly supplie
 
 
 v13.4: User requests continued theoretical exploration while image execution is blocked. Supersede blanket theoretical pause, not the empirical/physical gate or ban on unsupported synthetic performance extensions. [Point-risk analysis](research/POINT_RISK_V134.md) derives exact conditional fixed-linear worst-case bias (slope and curvature) and constructs equal peak-response and equal population noise kernels with different affine point bias (0 vs .02px at slope .04). C10: peak-only metrics do not determine point risk within stated 1D model; DERIVED, no actual Star5 or AI novelty claim. Next theory: gradient-dependent attainable risk frontier under photometric nuisance and texture rank degeneracy; compare established optimal recovery and affine shape functions before suggesting learning. Continue Star5 data audit independently when runtime accessible. Existing C1–C9 and v124 gate unchanged.
+
+
+v13.5: [bounded deformation minimax frontier](research/BOUNDED_DEFORMATION_RISK_V135.md), C11 DERIVED: fixed-linear minimax under bounded slope and known projected image design continuously interpolates translation and affine, no worse than either in worst-case MSE under matched information. Rank degeneracy and ellipsoidal nuisance generalization recorded; five arithmetic checks passed. Classical result, not novelty. No new empirical scores or measured prior. Next examine independently observable restrictions on model discrepancy/slope and matched classical prior; do not escalate generic blending to AI. Star5 and v124 gate unchanged.
