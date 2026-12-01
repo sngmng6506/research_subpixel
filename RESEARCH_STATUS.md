@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v14.8; repeat-reference risk / Star5 v14.2 screen)
+# Research status — 2026-12-02 (v15.1; robust tolerance / Star5 v15.0 audit)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -89,3 +89,6 @@ v15.0 empirical track: [Star5 held-out nuisance audit](research/STAR5_HELDOUT_IN
 
 
 v14.8: [Repeat-reference risk](research/REPEAT_REFERENCE_RISK_V148.md), C21 DERIVED: a nominal static repeat provides a shared-noise innovation without direct target-displacement response. Fixed-projection worst MSE t+(1-w)^2 r+w^2(n+D^2) under uncorrelated frame noise and bounded mismatch D; optimum w=r/(r+n+D^2), naive averaging helps iff n+D²<3r. Difference variance S alone cannot identify individual r,n; allocation-robust w=min(.5,S/(S+D²)) for S>0. 138 arithmetic checks; no measured independence, drift bound, or scores. If using Star5 Noise as second reference, explicitly separate three-frame information budget and do not reuse that frame as independent noise evaluation. Preserve official score and v142 two-frame comparator; v124 unchanged. No AI novelty.
+
+
+v15.1: [Robust tolerance](research/ROBUST_TOLERANCE_V151.md), C21 DERIVED: for finite nominal coordinate/correction law and W1 ambiguity radius rho>0, worst tolerance success equals max_{lambda>=0}[sum w_i min(1,lambda(tau-|x_i-a|)_+)-lambda rho], fractional transport-budget criterion; handle strict failure boundary and rho=0 separately. Margin bound and constructed nominal/robust action reversal, 180 numerical checks. Established distributionally robust chance optimization, no novelty or calibrated ambiguity radius. Next establish independently justified uncertainty and matched classical raw-pixel/covariance-aware comparison, not arbitrary radius tuning. v15.0 empirical audit and v124 prospective gate unchanged.
