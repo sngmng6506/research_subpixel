@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v14.6; context representation dimension / Star5 v14.2 screen)
+# Research status — 2026-12-02 (v14.7; task context identifiability / Star5 v14.2 screen)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -80,3 +80,6 @@ v14.5: [Shared-image information](research/SHARED_IMAGE_INFORMATION_V145.md), C1
 
 
 v14.6: [Context representation dimension](research/CONTEXT_REPRESENTATION_DIMENSION_V146.md), C19 DERIVED: exact common feature span must contain all environment-specific oracle directions; constrained reduced-basis width quantifies excess risk. Explicit signed-axis family has optimal worst risk ratio 1+alpha²(1-(k-1)/m) for power-of-two m and shared k-dimensional linear features with context known at decoder; hidden-context fixed linear decision has ratio 1+alpha² regardless of feature count. 2220 arithmetic checks. Classical approximation/robust estimation, not AI novelty or measured physical family. Next establish independently observable context and physical oracle-direction variability before proposing learning; compare matched classical reduced basis and robust calibration. v142 empirical comparator and v124 gate unchanged.
+
+
+v14.7: [Task context identifiability](research/TASK_CONTEXT_IDENTIFIABILITY_V147.md), C20 DERIVED: hidden-sign location-equivariant model gives exact posterior-soft MSE sigma²+4alpha² E[p(1-p)], posterior-compression excess 4alpha² E[(p-E[p|W])²]; under bounded noise and separated correction signs, tolerance-optimal MAP failure e_B and compression need only preserve action. Explicit hard/soft risk ranking reversal; 252 arithmetic checks. General conditional-risk and decision-focused principles known, no AI novelty or real image result. Next establish a concrete independently observable physical context mechanism and test against matched classical calibration/decision baselines; no generic architecture escalation. v142 and v124 unchanged.
