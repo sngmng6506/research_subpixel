@@ -1,4 +1,4 @@
-# Research status — 2026-12-03 (v19.4; capacitive-reference acquisition candidate)
+# Research status — 2026-12-03 (v19.5; acquisition preflight)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -219,3 +219,5 @@ v19.3 (2026-12-03): [cross-domain acquisition triage](research/DATA_ACQUISITION_
 
 
 v19.4 (2026-12-03): [independent capacitive-reference candidate](research/DATA_ACQUISITION_V170.md#v194--independent-capacitive-reference-candidate-2026-12-03). Frenzel et al. KITopen DOI 10.5445/IR/1000126261 metadata confirms five real surface-image families, drift/step data and classical scripts; indexed primary article describes capacitive stage readout. Archive bytes, synchronized measured labels, uncertainty and usage terms unverified; DOI loops to metadata, runtime DNS fails. Prioritize complete copper/gold sequences plus measured logs/geometry for intake over nominal-step Cellocity, conditional on actual labels. No new scoring or scope change; v192 closure and physical/comparator gates unchanged.
+
+v19.5 (2026-12-03): [Cellocity label/phase preflight](research/DATA_ACQUISITION_V170.md#v195--cellocity-label-and-phase-preflight-2026-12-03). Pinned 5eea93a public source uses artificial 1s interval, filename grouping, file-order page selection; documented MM scale branch absent in actual _read_px_size (static, not executed). Uniform 10-frame step gives 45 dependent pairs/9 lag magnitudes; adjacent relative phase fixed, nominal .125um pitch integer-only. Require original metadata and independently measured signed labels, no filename fallback. EBI unavailable, no new images/scores. Concurrent v194 KITopen remains higher acquisition priority; v124/v169/v192 and comparator gates unchanged.
