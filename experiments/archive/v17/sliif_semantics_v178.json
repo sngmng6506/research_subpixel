@@ -1,0 +1,53 @@
+{
+  "torch_version": "2.10.0+cpu",
+  "cuda_available": false,
+  "seed": 178,
+  "checks": 24,
+  "cases": [
+    {
+      "registered": false,
+      "detached": false,
+      "expert_in_checkpoint": false,
+      "expert_in_optimizer": false,
+      "expert_gradient": true,
+      "coordinate_gradient": true,
+      "gate_gradient": true,
+      "expert_updated": false,
+      "checks": 6
+    },
+    {
+      "registered": false,
+      "detached": true,
+      "expert_in_checkpoint": false,
+      "expert_in_optimizer": false,
+      "expert_gradient": false,
+      "coordinate_gradient": false,
+      "gate_gradient": true,
+      "expert_updated": false,
+      "checks": 6
+    },
+    {
+      "registered": true,
+      "detached": false,
+      "expert_in_checkpoint": true,
+      "expert_in_optimizer": true,
+      "expert_gradient": true,
+      "coordinate_gradient": true,
+      "gate_gradient": true,
+      "expert_updated": true,
+      "checks": 6
+    },
+    {
+      "registered": true,
+      "detached": true,
+      "expert_in_checkpoint": true,
+      "expert_in_optimizer": true,
+      "expert_gradient": false,
+      "coordinate_gradient": false,
+      "gate_gradient": true,
+      "expert_updated": false,
+      "checks": 6
+    }
+  ],
+  "scope": "Independent CPU semantics probe, not upstream execution or localization performance"
+}
