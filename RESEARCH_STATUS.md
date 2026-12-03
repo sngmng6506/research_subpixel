@@ -262,3 +262,6 @@ v21.1 (2026-12-03): [industrial dimensional-reference candidate](research/DATA_A
 
 
 v21.2 (2026-12-03): [CMM formula and raster audit](research/DATA_ACQUISITION_V170.md#v212--cmm-formula-and-image-raster-audit-2026-12-03). All 45 cached K match explicit/shared formula 100*J/(2*B), not README outer ratio (relative factor .62113–.62271). J radial vs diametral semantics unresolved; do not silently change labels. Two actual PNG rasters decoded (4,456,448 pixels), CRC/Adler and identity gray palettes verified; intensity linearity unverified. Evaluate.m only CCD4/crop, no label join; comparator denominators differ. No performance scoring. Require CMM definition/mapping/uncertainty, common geometry contract and part grouping; existing physical and novelty stops unchanged.
+
+
+v21.3 (2026-12-03): [legacy inspection-log cross-reference](research/DATA_ACQUISITION_V170.md#v213--legacy-inspection-log-cross-reference-2026-12-03). Both original OLE/BIFF XLS files decoded; CCD4 45/45 IDs match CMM workbook, Q=2*K exactly, P=100*N/H (equipment outer average diameter), Q=100*J/B (CMM inner diameter). Not independent second CMM truth; radial/diametral and image/plane/calibration/uncertainty unresolved. Unsent author clarification prepared; stop duplicate metadata/worksheet searches and no geometry scoring until new evidence. Physical and prior novelty gates unchanged.
