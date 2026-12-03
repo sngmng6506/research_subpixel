@@ -1,0 +1,508 @@
+{
+  "seed": 166,
+  "checks": 23,
+  "grid_step": 0.005,
+  "noise_mc": [
+    {
+      "phase": 0.0,
+      "variance": 1.0,
+      "trace": 48.0,
+      "mc_trace": 48.02291595686612
+    },
+    {
+      "phase": 0.25,
+      "variance": 0.870750056583616,
+      "trace": 41.6682645276735,
+      "mc_trace": 41.67251531531234
+    },
+    {
+      "phase": 0.5,
+      "variance": 0.7561297639481269,
+      "trace": 36.053205436630364,
+      "mc_trace": 36.04175552716995
+    },
+    {
+      "phase": 0.75,
+      "variance": 0.8707500570831779,
+      "trace": 41.66826455187342,
+      "mc_trace": 41.67029371969934
+    },
+    {
+      "phase": 1.0,
+      "variance": 1.0,
+      "trace": 48.0,
+      "mc_trace": 48.0200030408997
+    }
+  ],
+  "results": [
+    {
+      "sigma": 0.0,
+      "truth": 0.1,
+      "clean_min": 0.1,
+      "expected_ssd_min": 0.1,
+      "mean_empirical_ssd_min": 0.1,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.0,
+      "truth": 0.3,
+      "clean_min": 0.3,
+      "expected_ssd_min": 0.3,
+      "mean_empirical_ssd_min": 0.3,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.0,
+      "truth": 0.5,
+      "clean_min": 0.5,
+      "expected_ssd_min": 0.5,
+      "mean_empirical_ssd_min": 0.5,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.0,
+      "truth": 0.7,
+      "clean_min": 0.7000000000000001,
+      "expected_ssd_min": 0.7000000000000001,
+      "mean_empirical_ssd_min": 0.7000000000000001,
+      "methods": {
+        "ssd": {
+          "mean_error": 1.1102230246251565e-16,
+          "rmse": 1.1102230246251565e-16,
+          "success": 512,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 1.1102230246251565e-16,
+          "rmse": 1.1102230246251565e-16,
+          "success": 512,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": 1.1102230246251565e-16,
+          "rmse": 1.1102230246251565e-16,
+          "success": 512,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.0,
+      "truth": 0.9,
+      "clean_min": 0.9,
+      "expected_ssd_min": 0.9,
+      "mean_empirical_ssd_min": 0.9,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": 0.0,
+          "rmse": 0.0,
+          "success": 512,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.02,
+      "truth": 0.1,
+      "clean_min": 0.1,
+      "expected_ssd_min": 0.15,
+      "mean_empirical_ssd_min": 0.155,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.051601562499999996,
+          "rmse": 0.10206223208782962,
+          "success": 40,
+          "boundary": 44
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.011113281249999996,
+          "rmse": 0.07439141100456423,
+          "success": 66,
+          "boundary": 44
+        },
+        "zncc": {
+          "mean_error": 0.05,
+          "rmse": 0.10080631955636511,
+          "success": 41,
+          "boundary": 44
+        }
+      }
+    },
+    {
+      "sigma": 0.02,
+      "truth": 0.3,
+      "clean_min": 0.3,
+      "expected_ssd_min": 0.34500000000000003,
+      "mean_empirical_ssd_min": 0.35000000000000003,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.046386718750000014,
+          "rmse": 0.08274761609103916,
+          "success": 63,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.007705078125000018,
+          "rmse": 0.08146096409860984,
+          "success": 61,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": 0.04547851562500002,
+          "rmse": 0.08270954685297824,
+          "success": 63,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.02,
+      "truth": 0.5,
+      "clean_min": 0.5,
+      "expected_ssd_min": 0.5,
+      "mean_empirical_ssd_min": 0.5,
+      "methods": {
+        "ssd": {
+          "mean_error": -0.002246093749999987,
+          "rmse": 0.06528109292704895,
+          "success": 85,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": -0.002773437499999986,
+          "rmse": 0.08410605284401355,
+          "success": 70,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": -0.0021289062499999867,
+          "rmse": 0.06575656454872016,
+          "success": 84,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.02,
+      "truth": 0.7,
+      "clean_min": 0.7000000000000001,
+      "expected_ssd_min": 0.655,
+      "mean_empirical_ssd_min": 0.66,
+      "methods": {
+        "ssd": {
+          "mean_error": -0.03558593749999994,
+          "rmse": 0.08366950422645036,
+          "success": 52,
+          "boundary": 0
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.003906250000000061,
+          "rmse": 0.0874670696962577,
+          "success": 52,
+          "boundary": 0
+        },
+        "zncc": {
+          "mean_error": -0.034140624999999945,
+          "rmse": 0.08367183852706953,
+          "success": 50,
+          "boundary": 0
+        }
+      }
+    },
+    {
+      "sigma": 0.02,
+      "truth": 0.9,
+      "clean_min": 0.9,
+      "expected_ssd_min": 0.85,
+      "mean_empirical_ssd_min": 0.85,
+      "methods": {
+        "ssd": {
+          "mean_error": -0.048701171875000004,
+          "rmse": 0.10315222178593635,
+          "success": 40,
+          "boundary": 51
+        },
+        "trace_corrected_ssd": {
+          "mean_error": -0.009072265625000004,
+          "rmse": 0.07611059233526565,
+          "success": 60,
+          "boundary": 51
+        },
+        "zncc": {
+          "mean_error": -0.046123046875000004,
+          "rmse": 0.10142418466211596,
+          "success": 44,
+          "boundary": 52
+        }
+      }
+    },
+    {
+      "sigma": 0.1,
+      "truth": 0.1,
+      "clean_min": 0.1,
+      "expected_ssd_min": 0.455,
+      "mean_empirical_ssd_min": 0.46,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.32404296875000005,
+          "rmse": 0.37956672461834695,
+          "success": 0,
+          "boundary": 72
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.24806640624999998,
+          "rmse": 0.45000119357480595,
+          "success": 4,
+          "boundary": 222
+        },
+        "zncc": {
+          "mean_error": 0.279482421875,
+          "rmse": 0.3924527862725974,
+          "success": 1,
+          "boundary": 153
+        }
+      }
+    },
+    {
+      "sigma": 0.1,
+      "truth": 0.3,
+      "clean_min": 0.3,
+      "expected_ssd_min": 0.47500000000000003,
+      "mean_empirical_ssd_min": 0.47000000000000003,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.16210937500000003,
+          "rmse": 0.2531842137530498,
+          "success": 5,
+          "boundary": 58
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.09986328125,
+          "rmse": 0.4014746985723384,
+          "success": 7,
+          "boundary": 197
+        },
+        "zncc": {
+          "mean_error": 0.12984375,
+          "rmse": 0.30761383182693525,
+          "success": 14,
+          "boundary": 135
+        }
+      }
+    },
+    {
+      "sigma": 0.1,
+      "truth": 0.5,
+      "clean_min": 0.5,
+      "expected_ssd_min": 0.5,
+      "mean_empirical_ssd_min": 0.5,
+      "methods": {
+        "ssd": {
+          "mean_error": 0.004199218750000009,
+          "rmse": 0.17064188332220787,
+          "success": 45,
+          "boundary": 38
+        },
+        "trace_corrected_ssd": {
+          "mean_error": 0.008984375000000008,
+          "rmse": 0.40077707721999273,
+          "success": 11,
+          "boundary": 190
+        },
+        "zncc": {
+          "mean_error": 0.010234375000000007,
+          "rmse": 0.2725318932024287,
+          "success": 32,
+          "boundary": 114
+        }
+      }
+    },
+    {
+      "sigma": 0.1,
+      "truth": 0.7,
+      "clean_min": 0.7000000000000001,
+      "expected_ssd_min": 0.525,
+      "mean_empirical_ssd_min": 0.52,
+      "methods": {
+        "ssd": {
+          "mean_error": -0.16804687499999996,
+          "rmse": 0.26314151521804763,
+          "success": 5,
+          "boundary": 63
+        },
+        "trace_corrected_ssd": {
+          "mean_error": -0.12399414062499994,
+          "rmse": 0.4209366300102368,
+          "success": 6,
+          "boundary": 213
+        },
+        "zncc": {
+          "mean_error": -0.14166015624999995,
+          "rmse": 0.3208694852467277,
+          "success": 10,
+          "boundary": 140
+        }
+      }
+    },
+    {
+      "sigma": 0.1,
+      "truth": 0.9,
+      "clean_min": 0.9,
+      "expected_ssd_min": 0.545,
+      "mean_empirical_ssd_min": 0.555,
+      "methods": {
+        "ssd": {
+          "mean_error": -0.31473632812499996,
+          "rmse": 0.3735667271176262,
+          "success": 0,
+          "boundary": 78
+        },
+        "trace_corrected_ssd": {
+          "mean_error": -0.209775390625,
+          "rmse": 0.41783955363048747,
+          "success": 6,
+          "boundary": 239
+        },
+        "zncc": {
+          "mean_error": -0.259228515625,
+          "rmse": 0.3854701750581684,
+          "success": 0,
+          "boundary": 181
+        }
+      }
+    }
+  ],
+  "summary": {
+    "0.0": {
+      "ssd": {
+        "rmse": 4.965068306494546e-17,
+        "success": 2560,
+        "n": 2560,
+        "boundary": 0
+      },
+      "trace_corrected_ssd": {
+        "rmse": 4.965068306494546e-17,
+        "success": 2560,
+        "n": 2560,
+        "boundary": 0
+      },
+      "zncc": {
+        "rmse": 4.965068306494546e-17,
+        "success": 2560,
+        "n": 2560,
+        "boundary": 0
+      }
+    },
+    "0.02": {
+      "ssd": {
+        "rmse": 0.08850588124879046,
+        "success": 280,
+        "n": 2560,
+        "boundary": 95
+      },
+      "trace_corrected_ssd": {
+        "rmse": 0.08085432502346426,
+        "success": 309,
+        "n": 2560,
+        "boundary": 95
+      },
+      "zncc": {
+        "rmse": 0.08788008964634708,
+        "success": 282,
+        "n": 2560,
+        "boundary": 96
+      }
+    },
+    "0.1": {
+      "ssd": {
+        "rmse": 0.29869293714971734,
+        "success": 55,
+        "n": 2560,
+        "boundary": 309
+      },
+      "trace_corrected_ssd": {
+        "rmse": 0.4185887749331078,
+        "success": 34,
+        "n": 2560,
+        "boundary": 1061
+      },
+      "zncc": {
+        "rmse": 0.3389582789131282,
+        "success": 57,
+        "n": 2560,
+        "boundary": 723
+      }
+    }
+  },
+  "numpy": "2.3.5",
+  "source_sha256": "eda5d2431977e78d8c3be830d4b04db0b93fd8e61a43d1b1d6915c10898b34e0"
+}
