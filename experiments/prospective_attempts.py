@@ -5,6 +5,8 @@ import argparse
 import hashlib
 import json
 import math
+from decimal import Decimal
+from fractions import Fraction
 from pathlib import Path
 from v124_gate import gate
 
@@ -27,19 +29,31 @@ def evaluate(plan_bytes, expected_sha256, rows):
     actual = unique_ids([r.get('block_id') for r in rows])
     if actual != planned:
         raise ValueError(f'roster mismatch: missing={sorted(planned-actual)}, unexpected={sorted(actual-planned)}')
+    exact_rows = []
     for r in rows:
+        exact = dict(r)
         if type(r.get('accepted')) is not bool:
             raise ValueError('accepted must be boolean')
         if not r['accepted'] and (type(r.get('reason')) is not str or not r['reason'].strip()):
             raise ValueError('rejected or unavailable attempt needs a reason')
         for key in ('prediction_um', 'label_um', 'label_bound_um'):
             v = r.get(key)
-            if v is not None and (type(v) not in (int, float) or not math.isfinite(v)):
-                raise ValueError(f'invalid {key}')
-        if r.get('label_bound_um') is not None and r['label_bound_um'] < 0:
+            if v is not None:
+                if type(v) not in (int, float, Decimal):
+                    raise ValueError(f'invalid {key}')
+                try:
+                    if not math.isfinite(v):
+                        raise ValueError(f'invalid {key}')
+                    # CLI decimals are exact; API floats use their shortest decimal spelling.
+                    exact[key] = Fraction(str(v))
+                except (OverflowError, ValueError) as exc:
+                    raise ValueError(f'invalid {key}') from exc
+        if exact.get('label_bound_um') is not None and exact['label_bound_um'] < 0:
             raise ValueError('negative label bound')
+        exact_rows.append(exact)
     return {'plan_sha256': digest, 'roster_complete': True,
-            'conditional_gate': gate(rows),
+            'conditional_gate': gate(exact_rows, tau=Fraction(1, 10)),
+            'label_arithmetic': 'exact decimal rational; API floats interpreted via str',
             'warning': 'Accounting only; confirm frozen method, actual registration timing, iid blocks and valid label bounds externally.'}
 
 
@@ -68,7 +82,21 @@ def selftest():
     assert missing['indeterminate']==1 and not missing['conditional_numeric_pass']
     failed = evaluate(plan, digest, [dict(rows[0], accepted=False, reason='acquisition failed')]+rows[1:])['conditional_gate']
     assert failed['attempted']==368 and failed['accepted']==367 and not failed['conditional_numeric_pass']
-    return {'software_checks': 11, 'status': 'PASS', 'real_data': 'NOT_RUN'}
+    # Verify exact closed success boundary and strict failure boundary.
+    def boundary(pred, label, bound, expected):
+        row = dict(rows[0], prediction_um=pred, label_um=label, label_bound_um=bound)
+        result = evaluate(plan, digest, [row]+rows[1:])['conditional_gate']
+        assert result[expected] == (368 if expected == 'certain_success' else 1)
+        assert result['conditional_numeric_pass'] == (expected == 'certain_success')
+    boundary(.1, 0, 1e-20, 'indeterminate')
+    boundary(.08, 0, .02, 'certain_success')
+    boundary(.12, 0, .02, 'indeterminate')
+    boundary(Decimal('0.12000000000000000001'), 0, .02, 'certain_failure')
+    boundary(Decimal('10000000000000000.11'), 10000000000000000, 0, 'certain_failure')
+    boundary(-.1, 0, 0, 'certain_success')
+    parsed = json.loads('[0.10000000000000000001]', parse_float=Decimal)[0]
+    boundary(parsed, 0, 0, 'certain_failure')
+    return {'software_checks': 18, 'status': 'PASS', 'real_data': 'NOT_RUN'}
 
 
 if __name__ == '__main__':
@@ -81,6 +109,6 @@ if __name__ == '__main__':
     if a.self_test:
         print(json.dumps(selftest(), indent=2))
     elif a.plan and a.plan_sha256 and a.results:
-        print(json.dumps(evaluate(a.plan.read_bytes(), a.plan_sha256, json.loads(a.results.read_text())), indent=2))
+        print(json.dumps(evaluate(a.plan.read_bytes(), a.plan_sha256, json.loads(a.results.read_text(), parse_float=Decimal)), indent=2))
     else:
         p.error('provide --self-test or --plan, --plan-sha256 and --results')
