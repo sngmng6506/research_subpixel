@@ -1,4 +1,4 @@
-# Research status — 2026-12-03 (response estimator theory)
+# Research status — 2026-12-03 (structured response learner)
 
 ## Active handoff
 User approved focused Physics-Informed Subpixel Localization under Imperfect Physical Priors. [RESEARCH_DIRECTION.md](research/RESEARCH_DIRECTION.md) is the active specification. H-R1: learning conditional discrepancy of nominal physical displacement response with analytic inverse may improve held-out-environment localization at matched information versus classical and direct-learning baselines. Hypothesis only; prior failed residual/model-selection experiments remain evidence. Initial task is signed 1D relative residual displacement after fixed coarse alignment, two images, reference-only context, fixed optics within pair. No scope switch to absolute geometry or other applications.
@@ -7,11 +7,11 @@ User approved focused Physics-Informed Subpixel Localization under Imperfect Phy
 |---|---|
 | Problem definition and candidate specification | Complete (design) |
 | Response estimator theory and comparison to direct regression | Complete (conditional derivation) |
-| Learning objective/parameterization finalization | Next |
-| Focused candidate-specific literature audit | Pending |
+| Learning objective/parameterization finalization | Complete (design only) |
+| Focused candidate-specific literature audit | Next |
 | Independent evaluation | Blocked by evidence and design gates |
 
-Step 2: [R1–R3 derivations](research/RESEARCH_DIRECTION.md#step-2-result--response-identification-transfer-and-stability-2026-12-03). Exact inverse removes source-prior shrinkage under stable conditional moments, but unrestricted affine expressivity is identical; prefer source zero/symmetric physical shifts and justified structural prior. Finite-range stability conditional on response/offset/curvature/covariance bounds, not measured. 400 arithmetic assertions passed, no new image experiments or validated AI contribution. Physical v124/v169 gate remains; no new threshold or independent data. Pause broad surveys, comparator proliferation and historical empirical/synthetic branches. Update only when a substantive milestone or decision changes. Historical records below are unchanged, not the current action list.
+Step 2: [R1–R3 derivations](research/RESEARCH_DIRECTION.md#step-2-result--response-identification-transfer-and-stability-2026-12-03). Exact inverse removes source-prior shrinkage under stable conditional moments, but unrestricted affine expressivity is identical; prefer source zero/symmetric physical shifts and justified structural prior. Finite-range stability conditional on response/offset/curvature/covariance bounds, not measured. 400 arithmetic assertions passed, no new image experiments or validated AI contribution. Step 3: [minimal response learner](research/RESEARCH_DIRECTION.md#step-3-result--minimal-structured-response-learner-2026-12-03) uses 3 odd/even stencils, 3 reference-only context features, 86-parameter MLP and paired physical source loss; C=I, exact reflection/common-affine intensity equivariance checked 902/902 on arithmetic fixtures, no network trained. Compare matched ridge and direct constrained learners; no novelty established. Physical v124/v169 gate remains; no new threshold or independent data. Pause broad surveys, comparator proliferation and historical empirical/synthetic branches. Update only when a substantive milestone or decision changes. Historical records below are unchanged, not the current action list.
 
 ---
 
@@ -294,3 +294,6 @@ Direction reset (2026-12-03): user-approved [active specification](research/RESE
 
 
 Step 2 (2026-12-03): conditional response theory completed, H-R1 narrowed to identifiable source intervention response and structural prior; next design minimal source objective with direct constrained comparator. See active direction; no independent data or novelty.
+
+
+Step 3 (2026-12-03): specified single minimal response architecture, paired source objective, algebraic checks and rejection criteria; advance focused candidate-specific literature audit, not broad exploration.
