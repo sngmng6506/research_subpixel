@@ -1,0 +1,87 @@
+{
+  "scope": "Independent exhaustive check of ANNDSS's two-axis selection rule.\nNo MATLAB, trained model, or image inference executed. Boolean predicates\nrepresent the directional threshold AND gradient guards in ANNDSS.m.\n",
+  "per_length": [
+    {
+      "n": 1,
+      "total": 4,
+      "joint_exists": 1,
+      "joint_exists_wrong": 0,
+      "no_joint": 3,
+      "monotone_both": 4,
+      "monotone_joint_wrong": 0
+    },
+    {
+      "n": 2,
+      "total": 16,
+      "joint_exists": 7,
+      "joint_exists_wrong": 0,
+      "no_joint": 9,
+      "monotone_both": 9,
+      "monotone_joint_wrong": 0
+    },
+    {
+      "n": 3,
+      "total": 64,
+      "joint_exists": 37,
+      "joint_exists_wrong": 2,
+      "no_joint": 27,
+      "monotone_both": 16,
+      "monotone_joint_wrong": 0
+    },
+    {
+      "n": 4,
+      "total": 256,
+      "joint_exists": 175,
+      "joint_exists_wrong": 20,
+      "no_joint": 81,
+      "monotone_both": 25,
+      "monotone_joint_wrong": 0
+    },
+    {
+      "n": 5,
+      "total": 1024,
+      "joint_exists": 781,
+      "joint_exists_wrong": 130,
+      "no_joint": 243,
+      "monotone_both": 36,
+      "monotone_joint_wrong": 0
+    },
+    {
+      "n": 6,
+      "total": 4096,
+      "joint_exists": 3367,
+      "joint_exists_wrong": 700,
+      "no_joint": 729,
+      "monotone_both": 49,
+      "monotone_joint_wrong": 0
+    }
+  ],
+  "totals": {
+    "total": 5460,
+    "joint_exists": 4368,
+    "joint_exists_wrong": 852,
+    "no_joint": 1092,
+    "monotone_both": 139,
+    "monotone_joint_wrong": 0
+  },
+  "example": {
+    "widths": [
+      11,
+      13,
+      15
+    ],
+    "x": [
+      0.009,
+      0.013,
+      0.008
+    ],
+    "y": [
+      0.015,
+      0.009,
+      0.007
+    ],
+    "threshold": 0.01,
+    "public": 13,
+    "joint": 15
+  }
+}
