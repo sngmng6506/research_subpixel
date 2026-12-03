@@ -185,3 +185,6 @@ v17.9: [coordinate derivative audit](research/COORDINATE_GRADIENT_V179.md), deta
 
 
 v18.0 (2026-12-03) reproducibility maintenance: [v17 diagnostic archive](experiments/archive/v17/README.md) preserves exact original code+JSON for v172–176 and v178–179 (14/14 historical SHA256 and committed Git blob checks). Fresh same-environment rerun 7/7, JSON byte-identical; Python3.13.5/NumPy2.3.5/SciPy1.17.0/Torch2.10.0+cpu, BLAS/OMP threads1. Run copies in scratch to preserve results. Earlier artifacts and intermediate failed-run files not included. No new scientific experiment or performance claim; v124/v169/v171 and LIIF-S artifact dependencies unchanged.
+
+
+v18.1/18.2 (2026-12-03): [v15 archive handoff](experiments/archive/v15/README.md) records prior v16 partial preservation (16/22 files remote, complete 22-file local ZIP, missing support_phase_audit.py, 4 numerical replays) and v15 eight original source/report pairs + eight dependencies (24 files local ZIP, 16/16 primary SHA256 match, 15/15 remote blobs verified across v15/v16). Four v15 replays exact: alias, selector, heldout information, nominal risk. Remaining image-dependent fits not rerun; v151/v152 standalone JS code unavailable. No new model, scientific score, or physical validation. Existing physical and LIIF-S artifact gates unchanged.
