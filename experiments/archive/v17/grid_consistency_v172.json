@@ -1,0 +1,51 @@
+{
+  "seed": 172,
+  "graph_cases": 200,
+  "checks": 401,
+  "max_lp_difference": 2.220446049250313e-16,
+  "coarse": [
+    [
+      "1/10"
+    ],
+    [
+      "1/10"
+    ]
+  ],
+  "fine": [
+    [
+      "1/5",
+      "0"
+    ],
+    [
+      "0",
+      "1/5"
+    ]
+  ],
+  "fine_only_radius": [
+    {
+      "edge_tolerance": 0,
+      "radius": 0.25
+    },
+    {
+      "edge_tolerance": 0.05,
+      "radius": 0.2
+    },
+    {
+      "edge_tolerance": 0.1,
+      "radius": 0.15
+    },
+    {
+      "edge_tolerance": 0.2,
+      "radius": 0.04999999999999999
+    },
+    {
+      "edge_tolerance": 0.25,
+      "radius": 0
+    },
+    {
+      "edge_tolerance": 0.3,
+      "radius": 0
+    }
+  ],
+  "scope": "finite scalar graph LP and ideal rectangle pixel integration; not performance or physical validation"
+}
