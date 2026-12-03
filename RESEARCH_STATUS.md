@@ -1,4 +1,4 @@
-# Research status — 2026-12-03 (v19.8; prospective gate arithmetic)
+# Research status — 2026-12-03 (v19.9; prospective intake integrity)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -227,3 +227,5 @@ v19.6 (2026-12-03): [KITopen metric and reference audit](research/DATA_ACQUISITI
 v19.7 (2026-12-03): [RADAR4KIT access handoff](research/DATA_ACQUISITION_V170.md#v197--radar4kit-access-handoff-2026-12-03). Official linked repository and selective download workflow verified; exact legacy package ID not located, DOI/API searches inaccessible. OpenScience official contact and unsent request prepared. No raw data, scores, contact or new theory; stop duplicate metadata discovery, require original files/authorization or distinct evidence. Physical and comparator gates unchanged.
 
 v19.8 (2026-12-03): [exact label-bound arithmetic](research/PROSPECTIVE_VALIDATION_GATE_V124.md#v198--exact-label-bound-arithmetic-2026-12-03). Reproduced float-boundary false success in original wrapper on 368 software rows; exact decimal rational wrapper correctly returns 368 indeterminate and fails numeric gate. Original v124 gate unchanged; 18/18 wrapper checks, 13/13 original checks, CLI counterexample verified; exact input arithmetic only, CP quantiles remain numerical. No real data, independent validation or threshold change; v197 and scientific/comparator gates unchanged.
+
+v19.9 (2026-12-03): [unambiguous JSON intake](research/PROSPECTIVE_VALIDATION_GATE_V124.md#v199--unambiguous-json-intake-2026-12-03). Actual duplicate prediction key fixture falsely passed old decoder; strict plan/result decoder rejects duplicate members and non-JSON numeric constants, preserves exact decimals. 23/23 wrapper and 13/13 original fixture groups pass, CLI rejects duplicate payload. No scientific threshold change or real validation. Close routine software hardening pending concrete defects/actual data; v197 and other gates unchanged.

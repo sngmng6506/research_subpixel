@@ -11,6 +11,23 @@ from pathlib import Path
 from v124_gate import gate
 
 
+def strict_json(data):
+    """Reject ambiguous object members and non-JSON numeric constants."""
+    def unique_object(pairs):
+        obj = {}
+        for key, value in pairs:
+            if key in obj:
+                raise ValueError(f'duplicate JSON member: {key}')
+            obj[key] = value
+        return obj
+
+    def invalid_constant(value):
+        raise ValueError(f'invalid JSON constant: {value}')
+
+    return json.loads(data, parse_float=Decimal, object_pairs_hook=unique_object,
+                      parse_constant=invalid_constant)
+
+
 def unique_ids(ids):
     if not isinstance(ids, list) or not ids or any(type(i) is not str or not i.strip() for i in ids):
         raise ValueError('nonempty list of nonblank block IDs required')
@@ -23,7 +40,7 @@ def evaluate(plan_bytes, expected_sha256, rows):
     digest = hashlib.sha256(plan_bytes).hexdigest()
     if digest != expected_sha256:
         raise ValueError('registered plan hash mismatch')
-    planned = unique_ids(json.loads(plan_bytes))
+    planned = unique_ids(strict_json(plan_bytes))
     if not isinstance(rows, list) or any(not isinstance(r, dict) for r in rows):
         raise ValueError('results must be a list of objects')
     actual = unique_ids([r.get('block_id') for r in rows])
@@ -94,9 +111,25 @@ def selftest():
     boundary(Decimal('0.12000000000000000001'), 0, .02, 'certain_failure')
     boundary(Decimal('10000000000000000.11'), 10000000000000000, 0, 'certain_failure')
     boundary(-.1, 0, 0, 'certain_success')
-    parsed = json.loads('[0.10000000000000000001]', parse_float=Decimal)[0]
+    parsed = strict_json('[0.10000000000000000001]')[0]
     boundary(parsed, 0, 0, 'certain_failure')
-    return {'software_checks': 18, 'status': 'PASS', 'real_data': 'NOT_RUN'}
+    # Duplicate keys must fail before any value can be discarded by decoding.
+    def reject_json(data):
+        try:
+            strict_json(data)
+        except ValueError:
+            return
+        raise AssertionError('ambiguous or invalid JSON accepted')
+    payload = json.dumps(rows).replace('"prediction_um": 0.0',
+                                      '"prediction_um": 1, "prediction_um": 0.0', 1)
+    assert payload != json.dumps(rows)
+    reject_json(payload)
+    reject_json('[{"accepted": false, "accepted": true}]')
+    reject_json('[{"meta": {"x": 1, "x": 2}}]')
+    for token in ('NaN', 'Infinity', '-Infinity'):
+        reject_json('[{"unused": '+token+'}]')
+    assert strict_json('[{"prediction_um": 0.10000000000000000001}]')[0]['prediction_um'] == Decimal('0.10000000000000000001')
+    return {'software_checks': 23, 'status': 'PASS', 'real_data': 'NOT_RUN'}
 
 
 if __name__ == '__main__':
@@ -109,6 +142,6 @@ if __name__ == '__main__':
     if a.self_test:
         print(json.dumps(selftest(), indent=2))
     elif a.plan and a.plan_sha256 and a.results:
-        print(json.dumps(evaluate(a.plan.read_bytes(), a.plan_sha256, json.loads(a.results.read_text(), parse_float=Decimal)), indent=2))
+        print(json.dumps(evaluate(a.plan.read_bytes(), a.plan_sha256, strict_json(a.results.read_bytes())), indent=2))
     else:
         p.error('provide --self-test or --plan, --plan-sha256 and --results')
