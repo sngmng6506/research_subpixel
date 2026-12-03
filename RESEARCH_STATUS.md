@@ -1,7 +1,7 @@
 # Research status — 2026-12-03 (composition-aware representation gate)
 
 ## Active handoff
-User approved exploration of historical v145–146/v150 as highest-value candidates. [H-C1 C23–C24](research/COMPOSITION_REPRESENTATION.md) derives exact 0-or-1 union information retention for stacked individual efficient scores under common-g, whitened, unrestricted joint nuisance, and continuous bounded-nuisance precision formula. 1214 arithmetic checks pass. Not new Star5 scores, measured physics or established novelty. C25–C26 now compare matched reflection augmentation and structure: equal full-paired linear OLS, exact finite partial-augmentation excess (30872 arithmetic checks). Generic augmentation/invariance comparison overlaps prior art. Next test specific non-group physical composition under matched simulator knowledge, primitive closure and raw/classical controls; direct classical dictionary/GLS mandatory. Earlier H-P1 alias branch closed and H-R1/physical gate unchanged.
+User approved exploration of historical v145–146/v150 as highest-value candidates. [H-C1 C23–C24](research/COMPOSITION_REPRESENTATION.md) derives exact 0-or-1 union information retention for stacked individual efficient scores under common-g, whitened, unrestricted joint nuisance, and continuous bounded-nuisance precision formula. 1214 arithmetic checks pass. Not new Star5 scores, measured physics or established novelty. C25–C26 now compare matched reflection augmentation and structure: equal full-paired linear OLS, exact finite partial-augmentation excess (30872 arithmetic checks). Generic augmentation/invariance comparison overlaps prior art. C27 derives exact noninvertible two-pixel optical family, minimax-sufficient mass statistic, strict nominal simulator mismatch and equivalence to robust augmentation; 3614 numerical checks. No inherent structural advantage or AI necessity. Next evidence-supported nonconservative mechanism/observable context, independent physical input required; no arbitrary synthetic variants; direct classical/robust augmented controls mandatory. Earlier H-P1 alias branch closed and H-R1/physical gate unchanged.
 
 User requested rigorous pseudo-space benefit proof. [H-P1 theory](research/PSEUDO_SPACE_THEORY.md): P1 exact risk difference (learning/transfer gain must exceed information loss), P2 exact restricted Gaussian OLS finite-n crossover, P3 conditional physical projection generator and common-bias impossibility. 200 arithmetic checks pass; no image scores or neural training. P4/P5 derive a concrete spectral pseudo-space under shared coherent alias weights, exact phase cancellation and conditional linear correction/noise tradeoff (1400 arithmetic checks). Classical solution suffices in this restricted family; actual shared law unverified. P6 tests nonseparable Lipschitz centroids: exact local minimax radius D*L/(1+L), exact classical feasible intervals under independent error/centroid bounds; 500 arithmetic/LP checks. Smooth optics alone cannot justify centroid smoothness or common law. Close alias-specific AI candidate under current information, general H-P1 conditional theory retained; next requires independently justified residual law or physical signed repeats, not more spectral variants; no unrestricted AI-only dominance or novelty. Previous H-R1 and physical Step5b remain frozen dependencies, not active work this turn.
 
@@ -20,7 +20,8 @@ User approved focused Physics-Informed Subpixel Localization under Imperfect Phy
 | H-P1 nonseparable physical restriction / necessity gate | Complete; alias-specific candidate closed under present evidence |
 | H-C1 stacked-score composition analysis | Complete (conditional derivations) |
 | H-C1 matched symmetry augmentation comparison | Complete (restricted model; generic advantage rejected) |
-| H-C1 finite physical composition and closure | Next |
+| H-C1 finite physical composition and closure | Complete (restricted C27 conservation family; robust augmentation matches structure) |
+| H-C1 nonconservative context mechanism | Requires independently justified physical evidence |
 | Independent physical validation | Blocked on justified physical law or signed repeat input |
 | Independent evaluation | Blocked by evidence and design gates |
 
@@ -331,3 +332,6 @@ H-C1 (2026-12-03): user-approved historical representation exploration, C23/C24 
 
 
 H-C1 C25–C26: matched reflection augmentation vs structure, exact loss projection identity and finite correlated-label OLS excess. 30872 arithmetic checks, no actual image or backbone scores. Full paired augmentation sufficient in linear case. Next non-group physical composition, not generic symmetry or unbalanced augmentation benchmark.
+
+
+H-C1 C27: exact sampled edge family with identical reference and unknown PSF, minimax-sufficient mass statistic and robust simulator equivalence. 3614/3614 arithmetic/quadrature checks. No network, physical scores or novelty; nominal-only augmentation is not a sufficient baseline. Next requires evidence-supported departure from conservation and matched robust augmentation.
