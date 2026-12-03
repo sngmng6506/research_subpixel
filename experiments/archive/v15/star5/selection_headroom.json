@@ -1,0 +1,93 @@
+{
+  "scope": "Retrospective headroom, no fit or tuning. Two fixed candidates affine29/even4.\nCompare fixed models, oracle selection (truth only for evaluation), BIC-style\npenalty on normalized loss (heuristic, not likelihood), min loss, and midpoint.\nInvalid candidates fall back to other valid candidate for adaptive rules only.\nStar5 noise separate; Sample14/15 cases pooled within each reference group.\n",
+  "inputs": {
+    "direct_polynomial.json": "ef7b712a4e7d3a0f6dc819015c6db7d0b5a4d62bf11e86074d03f4cdcd93ecc0",
+    "sample14_transfer.json": "a19e0a957bf3cd975256601f9c03c4c76b4a987398db303c2aa1c149d7bd6a33",
+    "sample15_transfer.json": "9899a0145bf6ba09fa951e6484a11046ebb70ad706b39d6a6b93c8f1367ebea2"
+  },
+  "tolerance": 0.012048192771084336,
+  "self_checks": 6,
+  "source_sha256": "a5459500519c2c43c36bc11ed438aa70d0ae513827945185b16172b8f1846fc3",
+  "results": {
+    "Star5_noise": {
+      "n": 197,
+      "affine": 194,
+      "even4": 146,
+      "both": 144,
+      "affine_only": 50,
+      "even4_only": 2,
+      "neither": 1,
+      "oracle": 196,
+      "minloss": 146,
+      "bic_proxy": 194,
+      "midpoint": 184,
+      "bic_even4": 0,
+      "valid_both": 197,
+      "valid_neither": 0
+    },
+    "Star5_def": {
+      "n": 197,
+      "affine": 42,
+      "even4": 151,
+      "both": 29,
+      "affine_only": 13,
+      "even4_only": 122,
+      "neither": 33,
+      "oracle": 164,
+      "minloss": 151,
+      "bic_proxy": 130,
+      "midpoint": 78,
+      "bic_even4": 133,
+      "valid_both": 197,
+      "valid_neither": 0
+    },
+    "sample14": {
+      "n": 294,
+      "affine": 69,
+      "even4": 56,
+      "both": 23,
+      "affine_only": 46,
+      "even4_only": 33,
+      "neither": 192,
+      "oracle": 102,
+      "minloss": 57,
+      "bic_proxy": 71,
+      "midpoint": 63,
+      "bic_even4": 18,
+      "valid_both": 269,
+      "valid_neither": 5
+    },
+    "sample15": {
+      "n": 376,
+      "affine": 177,
+      "even4": 138,
+      "both": 81,
+      "affine_only": 96,
+      "even4_only": 57,
+      "neither": 142,
+      "oracle": 234,
+      "minloss": 138,
+      "bic_proxy": 189,
+      "midpoint": 165,
+      "bic_even4": 40,
+      "valid_both": 376,
+      "valid_neither": 0
+    },
+    "pooled_deformation": {
+      "n": 867,
+      "affine": 288,
+      "even4": 345,
+      "both": 133,
+      "affine_only": 155,
+      "even4_only": 212,
+      "neither": 367,
+      "oracle": 500,
+      "minloss": 346,
+      "bic_proxy": 390,
+      "midpoint": 306,
+      "bic_even4": 191,
+      "valid_both": 842,
+      "valid_neither": 5
+    }
+  }
+}
