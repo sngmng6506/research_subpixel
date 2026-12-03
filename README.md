@@ -3,11 +3,11 @@
 ## Objective
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
-## Current status (2026-12-03; v18.6)
+## Current status (2026-12-03; v19.4)
 See [current research status](RESEARCH_STATUS.md) for the authoritative handoff. Exploratory theory and DIC diagnostics are complete for the current evidence set; research itself is not complete. Existing classical baselines are retained; learned-prior and synthetic-method expansion remains paused. The [reproducibility index](experiments/archive/README.md) preserves its stated v18.4 scope; the original ANNDSS logic diagnostic is recovered separately. No validated AI-specific contribution or submission readiness.
 
 Next work depends on concrete evidence, not additional synthetic variants:
-- **Physical validation (primary):** independent measured displacement with uncertainty, noise/repeat frames and optics evidence. See [evidence gate](research/EVIDENCE_GATE_V169.md), [acquisition handoff](research/DATA_ACQUISITION_V170.md) and [provisional prospective protocol](research/PROSPECTIVE_VALIDATION_GATE_V124.md). Existing DIC sequences are not independent confirmation.
+- **Physical validation (primary):** independent measured displacement with uncertainty, noise/repeat frames and optics evidence. See [evidence gate](research/EVIDENCE_GATE_V169.md), [acquisition handoff](research/DATA_ACQUISITION_V170.md) and [provisional prospective protocol](research/PROSPECTIVE_VALIDATION_GATE_V124.md). Existing DIC sequences are not independent confirmation. The SUN-DIC stationary estimator comparison (v19.2) is complete; do not treat common apparent motion as error or tune Sample6 further. [KITopen capacitive-reference candidate](research/DATA_ACQUISITION_V170.md#v194--independent-capacitive-reference-candidate-2026-12-03) identified; archive and independent synchronized labels remain unverified.
 - **ANNDSS comparator:** [v18.6 capture handoff](research/ANNDSS_SELECTOR_AUDIT_V185.md#artifact-recovery-and-capture-handoff-2026-12-03); original diagnostic code/report recovered, actual trained predictions not obtained. Require pinned original MATLAB execution or verified original prediction export before further comparison.
 - **LIIF-S comparator:** [reproduction audit](research/LIIFS_REPRODUCIBILITY_V178.md); require complete original checkpoint, DIC integration, provenance, usage permission and compatible runtime. No original localization score reproduced.
 
