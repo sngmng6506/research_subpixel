@@ -188,3 +188,6 @@ v18.0 (2026-12-03) reproducibility maintenance: [v17 diagnostic archive](experim
 
 
 v18.1/18.2 (2026-12-03): [v15 archive handoff](experiments/archive/v15/README.md) records prior v16 partial preservation (16/22 files remote, complete 22-file local ZIP, missing support_phase_audit.py, 4 numerical replays) and v15 eight original source/report pairs + eight dependencies (24 files local ZIP, 16/16 primary SHA256 match, 15/15 remote blobs verified across v15/v16). Four v15 replays exact: alias, selector, heldout information, nominal risk. Remaining image-dependent fits not rerun; v151/v152 standalone JS code unavailable. No new model, scientific score, or physical validation. Existing physical and LIIF-S artifact gates unchanged.
+
+
+v18.3 (2026-12-03): [v14 Star5 archive](experiments/archive/v14/README.md) preserves ten local original code/report files (9 historical SHA256 matches, information_audit.json newly hashed), four exact replays of response/multiscale/information/dimension with verified original TIFFs and frozen pilot. Four new remote files plus three previously archived scripts verified 7/7; three reports remain ZIP-only. Pilot fits and v143–148 standalone JS checks not rerun. No new scientific performance claim; physical and LIIF-S gates unchanged.
