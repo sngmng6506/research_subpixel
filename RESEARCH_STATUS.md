@@ -197,3 +197,6 @@ v18.4 (2026-12-03): [unified reproducibility index](experiments/archive/README.m
 
 
 v18.5 (2026-12-03): [ANNDSS comparator audit](research/ANNDSS_SELECTOR_AUDIT_V185.md), actual pinned upstream MATLAB source 85e22eb; max of first axis-feasible widths need not be jointly feasible without monotone predicates. Independent exhaustive Boolean logic check 5460 patterns, 852/4368 feasible patterns select wrong width; 1092 no feasible, not ANN frequencies. Original checkpoint binary decode/DNS and MATLAB runtime blocked; no actual ANN or DIC evaluation. Local probe hashes recorded, exact remote file transfer failed. Future original-vs-joint selector QA only on actual fixed predictions, no novelty or physical guarantee; v124/v169/v171 unchanged.
+
+
+v18.6: [ANNDSS artifact recovery and handoff](research/ANNDSS_SELECTOR_AUDIT_V185.md). Original v185 source+report now remote (2/2 blob readback, original SHA256 match); fresh replay byte-identical and independent enumeration agrees. ANN.mat supported base64 attempt exceeds connector message limit, no MATLAB/Octave; original inference remains blocked. Minimal actual-prediction MAT export specified, unexecuted. No new algorithm or scientific result; stop ANNDSS variants until actual outputs, maintain physical evidence and LIIF-S blockers.
