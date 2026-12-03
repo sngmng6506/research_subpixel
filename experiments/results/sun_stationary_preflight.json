@@ -1,0 +1,278 @@
+{
+  "scope": "Descriptive exploratory acquisition preflight only; nominally stationary, not independently measured zero displacement or sensor-only noise. Full frames, including background; no ROI selection, no fitting, no inference. 8-bit stored intensity units.",
+  "repo": "gventer/SUN-DICDataSets",
+  "ref": "91fa65bb85141cf8b3ca6e5c54b0e71685b92967",
+  "path": "HEDogbone/Sample6/NoiseFloor/8bit/Camera2/",
+  "inputs": [
+    {
+      "file": "series_step_0.tif",
+      "git_blob_sha": "e60305a2ecd0a3f5b443ffd958ff61ddb12fe313",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_1.tif",
+      "git_blob_sha": "c5c3917e36144fb9c450b448e71e0be5f5c08c8f",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_2.tif",
+      "git_blob_sha": "6f22b330089a7e55b1336c2f785c814cd54583f7",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_3.tif",
+      "git_blob_sha": "4eb12cfa0c8e6d1ea1d6aa55e8279d98f5346d1a",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_4.tif",
+      "git_blob_sha": "f0d2c75ac94ad201f56ed7b27edb979783ba0b60",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_5.tif",
+      "git_blob_sha": "0069fb125ec9a0441a24ddfc12c6636755a62d9c",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_6.tif",
+      "git_blob_sha": "6f333970608bee558054f0cbcdd2a4b32f6a49a6",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_7.tif",
+      "git_blob_sha": "91320a96020d90af035197c6d7c9470f462ebfdd",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_8.tif",
+      "git_blob_sha": "659e87cab7e031931e6760a11cdce42f854852b3",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_9.tif",
+      "git_blob_sha": "1dc07ddd59d3f7813fa0d1affbe7ffb31978c49e",
+      "bytes": 1297728
+    },
+    {
+      "file": "series_step_10.tif",
+      "git_blob_sha": "b69359043ca3ecf44684aabee8c1a11a4e040aba",
+      "bytes": 1297728
+    }
+  ],
+  "width": 1552,
+  "height": 836,
+  "pixels_per_frame": 1297472,
+  "frames": [
+    {
+      "index": 0,
+      "mean": 55.67351280027623,
+      "zero": 192820,
+      "full_scale": 869
+    },
+    {
+      "index": 1,
+      "mean": 55.66815237631332,
+      "zero": 199131,
+      "full_scale": 871
+    },
+    {
+      "index": 2,
+      "mean": 55.664227821486705,
+      "zero": 201884,
+      "full_scale": 875
+    },
+    {
+      "index": 3,
+      "mean": 55.6688367841464,
+      "zero": 200309,
+      "full_scale": 839
+    },
+    {
+      "index": 4,
+      "mean": 55.668725799092385,
+      "zero": 199676,
+      "full_scale": 855
+    },
+    {
+      "index": 5,
+      "mean": 55.66630879124944,
+      "zero": 198458,
+      "full_scale": 862
+    },
+    {
+      "index": 6,
+      "mean": 55.669166656390274,
+      "zero": 196874,
+      "full_scale": 847
+    },
+    {
+      "index": 7,
+      "mean": 55.66796663049376,
+      "zero": 196862,
+      "full_scale": 870
+    },
+    {
+      "index": 8,
+      "mean": 55.66602285058946,
+      "zero": 195565,
+      "full_scale": 857
+    },
+    {
+      "index": 9,
+      "mean": 55.66861327257929,
+      "zero": 192707,
+      "full_scale": 856
+    },
+    {
+      "index": 10,
+      "mean": 55.67288080205199,
+      "zero": 189226,
+      "full_scale": 850
+    }
+  ],
+  "adjacent": [
+    {
+      "from": 0,
+      "to": 1,
+      "mean": -0.005360423962906329,
+      "rms": 1.8242849438629565,
+      "centered_rms": 1.824277068391753
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "mean": -0.0039245548266166825,
+      "rms": 2.0106769341045094,
+      "centered_rms": 2.010673104015002
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "mean": 0.004608962659695161,
+      "rms": 1.982425295014474,
+      "centered_rms": 1.98241993729291
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "mean": -0.00011098505401272628,
+      "rms": 1.8665599102321015,
+      "centered_rms": 1.8665599069325336
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "mean": -0.002417007842943817,
+      "rms": 2.301645609175159,
+      "centered_rms": 2.301644340098699
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "mean": 0.0028578651408277017,
+      "rms": 1.8041192719325836,
+      "centered_rms": 1.8041170083909173
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "mean": -0.001200025896512603,
+      "rms": 1.9404952260290167,
+      "centered_rms": 1.9404948549736618
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "mean": -0.00194377990430622,
+      "rms": 1.9335541728276229,
+      "centered_rms": 1.9335531957975185
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "mean": 0.0025904219898387018,
+      "rms": 2.0394161123873906,
+      "centered_rms": 2.0394144672378918
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "mean": 0.004267529472697677,
+      "rms": 1.7986343743622544,
+      "centered_rms": 1.7986293116786731
+    }
+  ],
+  "fixed_reference": [
+    {
+      "from": 0,
+      "to": 1,
+      "mean": -0.005360423962906329,
+      "rms": 1.8242849438629565,
+      "centered_rms": 1.824277068391753
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "mean": -0.00928497878952301,
+      "rms": 2.0134898654127036,
+      "centered_rms": 2.013468456988722
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "mean": -0.00467601612982785,
+      "rms": 1.7597875401324912,
+      "centered_rms": 1.7597813276878231
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "mean": -0.004787001183840576,
+      "rms": 1.8789702945705284,
+      "centered_rms": 1.8789641967046964
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "mean": -0.007204009026784393,
+      "rms": 1.9683173529799824,
+      "centered_rms": 1.9683041696587615
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "mean": -0.004346143885956691,
+      "rms": 2.074604591071067,
+      "centered_rms": 2.0746000386403334
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "mean": -0.005546169782469294,
+      "rms": 1.7876328472775151,
+      "centered_rms": 1.7876242437006329
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "mean": -0.007489949686775514,
+      "rms": 1.9848812592142866,
+      "centered_rms": 1.9848671275009269
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "mean": -0.004899527696936813,
+      "rms": 1.778940736030153,
+      "centered_rms": 1.7789339889202886
+    },
+    {
+      "from": 0,
+      "to": 10,
+      "mean": -0.0006319982242391358,
+      "rms": 1.7593988011445696,
+      "centered_rms": 1.7593986876337022
+    }
+  ]
+}
