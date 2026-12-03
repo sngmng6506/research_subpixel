@@ -1,5 +1,7 @@
 # Theory — v4.2 (2026-11-30)
 
+> Historical theory record. Active problem and candidate: [RESEARCH_DIRECTION.md](RESEARCH_DIRECTION.md) (2026-12-03). Retain these derivations and their limits; do not treat old open lists as the active roadmap.
+
 ## Scope
 Continuous coordinate x from discrete image y = F(x, phi) + eps; phi denotes nuisance imaging physics. F may compose object, illumination, optics, aperture, sampling, response. Restrict initially to 1D isolated edge, local differentiability, calibrated coordinate units; extension to 2D/keypoints is open. Physical primitives define permissible interventions, not a requirement to discover the full camera.
 

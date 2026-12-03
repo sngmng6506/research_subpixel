@@ -1,4 +1,5 @@
 # Research workflow
+- Active direction approved 2026-12-03: read [research/RESEARCH_DIRECTION.md](research/RESEARCH_DIRECTION.md) first and advance its next milestone. It supersedes the historical roadmap for active design only. Keep one research question and H-R1; do not switch tasks, hunt datasets, or add unrelated theory/benchmarks without a concrete need or explicit scope decision. Preserve all negative results and independent physical evidence gates.
 - Keep localization (continuous coordinates from discrete observations) central; target CVPR/ICCV/ECCV first. Theory before architecture or performance optimization.
 - Read research/THEORY.md and research/ROADMAP.md before continuing. Record material results, decisions, assumptions, counterexamples, limitations, and next steps; no chat transcripts.
 - Label results DERIVED (with assumptions/proof), KNOWN (with verified citation), HYPOTHESIS, or EMPIRICAL (with code, configuration, data provenance, metrics and seed). Never present hypotheses or unreproduced pilot numbers as validated.

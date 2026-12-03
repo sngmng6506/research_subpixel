@@ -1,3 +1,20 @@
+# Research status — 2026-12-03 (direction reset)
+
+## Active handoff
+User approved focused Physics-Informed Subpixel Localization under Imperfect Physical Priors. [RESEARCH_DIRECTION.md](research/RESEARCH_DIRECTION.md) is the active specification. H-R1: learning conditional discrepancy of nominal physical displacement response with analytic inverse may improve held-out-environment localization at matched information versus classical and direct-learning baselines. Hypothesis only; prior failed residual/model-selection experiments remain evidence. Initial task is signed 1D relative residual displacement after fixed coarse alignment, two images, reference-only context, fixed optics within pair. No scope switch to absolute geometry or other applications.
+
+| Milestone | Status |
+|---|---|
+| Problem definition and candidate specification | Complete (design) |
+| Response estimator theory and comparison to direct regression | Next |
+| Learning objective/parameterization finalization | Pending |
+| Focused candidate-specific literature audit | Pending |
+| Independent evaluation | Blocked by evidence and design gates |
+
+No new experiments or validated AI contribution. Physical v124/v169 gate remains; no new threshold or independent data. Pause broad surveys, comparator proliferation and historical empirical/synthetic branches. Update only when a substantive milestone or decision changes. Historical records below are unchanged, not the current action list.
+
+---
+
 # Research status — 2026-12-03 (v20.9; generator conventions and split audit)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
@@ -271,3 +288,6 @@ v21.4 (2026-12-03): [quantized supervision and tolerance identifiability](resear
 
 
 v21.5 (2026-12-03): [coordinate precision and stage-wise contribution screen](research/PROSPECTIVE_VALIDATION_GATE_V124.md#v215--coordinate-precision-and-stage-wise-contribution-screen-2026-12-03). Pinned HLoc conditional FP16 export includes absolute keypoints, Python API default true vs CLI opt-in. 80000 synthetic coordinate HDF5 roundtrips, 24/24 assertions; at 1024px only 240/10000 within historical numeric tolerance after FP16 export, FP32 and local residual pass all. Kornia already retains wider coordinates. Add comparator dtype preflight, close generic precision novelty; no model/physical scores, existing gates unchanged.
+
+
+Direction reset (2026-12-03): user-approved [active specification](research/RESEARCH_DIRECTION.md), H-R1 and ordered milestones. Supersedes broad exploration for theory/design only. Existing classical negative results and data blockers preserved; no claim of novelty, independent validation or model performance.
