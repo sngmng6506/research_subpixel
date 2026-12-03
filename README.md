@@ -13,7 +13,7 @@ Initial scope: fixed coarse alignment, two patches, signed 1D residual displacem
 - [Current status and historical evidence](RESEARCH_STATUS.md)
 - [Physical evidence gate](research/EVIDENCE_GATE_V169.md) · [Acquisition handoff](research/DATA_ACQUISITION_V170.md)
 
-**Current task:** step 4, focused prior-art comparison of the specified 86-parameter reference-conditioned odd/even stencil response learner, symmetric physical source supervision and analytic inverse. Steps 1–3 are design/theory only; no novelty or training claim. No dataset search or new performance benchmark until tied to the candidate. Historical negative findings and physical validation requirements remain binding; no new empirical results. [Pre-reset README (v21.5)](https://github.com/sngmng6506/research_subpixel/blob/1b67aa5e44961c97df37f1a1321cb4526291c845/README.md) preserves the detailed earlier handoff.
+**Current task:** step 5a, freeze one directional-response headroom diagnostic beyond ideal scalar calibration. Step 4 identifies direct overlap with classical optimized motion filters and dynamic filters; the 86-parameter candidate is frozen, not a novel architecture. H-R1 requires observable noncollinear physical response and improvement over matched classical/direct learners; no training or novelty claim. No dataset search or new performance benchmark until tied to the candidate. Historical negative findings and physical validation requirements remain binding; no new empirical results. [Pre-reset README (v21.5)](https://github.com/sngmng6506/research_subpixel/blob/1b67aa5e44961c97df37f1a1321cb4526291c845/README.md) preserves the detailed earlier handoff.
 
 ## Research record
 - [Theory and open questions](research/THEORY.md): compact mathematical record (v4.3).
