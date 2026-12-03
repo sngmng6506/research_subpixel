@@ -3,8 +3,15 @@
 ## Objective
 Develop a theoretically grounded AI method for robust, continuous subpixel localization under uncertain image-formation physics. Primary targets: CVPR / ICCV / ECCV; NeurIPS / ICML / ICLR only if the contribution generalizes beyond vision. Theory first; architecture and performance experiments follow.
 
-## Current status (2026-12-02)
-Exploratory theory and DIC diagnostics through v17.0 are complete for the current evidence set; the research itself is not complete. See [current research status](RESEARCH_STATUS.md) for the authoritative handoff. Existing classical baselines are retained; learned-prior and synthetic-method expansion is paused pending independent measured displacement, noise and optics evidence. [Evidence consolidation](research/EVIDENCE_GATE_V169.md) and [data-acquisition handoff](research/DATA_ACQUISITION_V170.md) explain the remaining dependencies; [v12.4 prospective validation](research/PROSPECTIVE_VALIDATION_GATE_V124.md) defines the provisional confirmation criteria. No validated AI-specific contribution or submission readiness.
+## Current status (2026-12-03; v18.6)
+See [current research status](RESEARCH_STATUS.md) for the authoritative handoff. Exploratory theory and DIC diagnostics are complete for the current evidence set; research itself is not complete. Existing classical baselines are retained; learned-prior and synthetic-method expansion remains paused. The [reproducibility index](experiments/archive/README.md) preserves its stated v18.4 scope; the original ANNDSS logic diagnostic is recovered separately. No validated AI-specific contribution or submission readiness.
+
+Next work depends on concrete evidence, not additional synthetic variants:
+- **Physical validation (primary):** independent measured displacement with uncertainty, noise/repeat frames and optics evidence. See [evidence gate](research/EVIDENCE_GATE_V169.md), [acquisition handoff](research/DATA_ACQUISITION_V170.md) and [provisional prospective protocol](research/PROSPECTIVE_VALIDATION_GATE_V124.md). Existing DIC sequences are not independent confirmation.
+- **ANNDSS comparator:** [v18.6 capture handoff](research/ANNDSS_SELECTOR_AUDIT_V185.md#artifact-recovery-and-capture-handoff-2026-12-03); original diagnostic code/report recovered, actual trained predictions not obtained. Require pinned original MATLAB execution or verified original prediction export before further comparison.
+- **LIIF-S comparator:** [reproduction audit](research/LIIFS_REPRODUCIBILITY_V178.md); require complete original checkpoint, DIC integration, provenance, usage permission and compatible runtime. No original localization score reproduced.
+
+Do not reopen suspended method development without new evidence or an explicit researcher-directed scope decision. These are separate dependencies; comparator reproduction alone cannot satisfy the physical validation gate.
 
 ## Research record
 - [Theory and open questions](research/THEORY.md): compact mathematical record (v4.3).
