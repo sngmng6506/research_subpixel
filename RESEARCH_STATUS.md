@@ -1,6 +1,8 @@
-# Research status — 2026-12-03 (directional diagnostic protocol)
+# Research status — 2026-12-03 (pseudo-space theoretical gate)
 
 ## Active handoff
+User requested rigorous pseudo-space benefit proof. [H-P1 theory](research/PSEUDO_SPACE_THEORY.md): P1 exact risk difference (learning/transfer gain must exceed information loss), P2 exact restricted Gaussian OLS finite-n crossover, P3 conditional physical projection generator and common-bias impossibility. 200 arithmetic checks pass; no image scores or neural training. Next derive a specific physically justified transferable residual representation and latent law; no unrestricted AI-only dominance or novelty. Previous H-R1 and physical Step5b remain frozen dependencies, not active work this turn.
+
 User approved focused Physics-Informed Subpixel Localization under Imperfect Physical Priors. [RESEARCH_DIRECTION.md](research/RESEARCH_DIRECTION.md) is the active specification. H-R1: learning conditional discrepancy of nominal physical displacement response with analytic inverse may improve held-out-environment localization at matched information versus classical and direct-learning baselines. Hypothesis only; prior failed residual/model-selection experiments remain evidence. Initial task is signed 1D relative residual displacement after fixed coarse alignment, two images, reference-only context, fixed optics within pair. No scope switch to absolute geometry or other applications.
 
 | Milestone | Status |
@@ -10,7 +12,9 @@ User approved focused Physics-Informed Subpixel Localization under Imperfect Phy
 | Learning objective/parameterization finalization | Complete (design only) |
 | Focused candidate-specific literature audit | Complete (overlap established; novelty unverified) |
 | Targeted diagnostic protocol (Step 5a) | Complete (provisional design) |
-| Physical response diagnostic (Step 5b) | Blocked: signed independent repeat blocks |
+| Physical response diagnostic (Step 5b) | Paused / blocked: signed independent repeat blocks |
+| H-P1 pseudo-space risk theory | Complete (conditional derivations) |
+| H-P1 specific physical representation | Next |
 | Independent evaluation | Blocked by evidence and design gates |
 
 Step 2: [R1–R3 derivations](research/RESEARCH_DIRECTION.md#step-2-result--response-identification-transfer-and-stability-2026-12-03). Exact inverse removes source-prior shrinkage under stable conditional moments, but unrestricted affine expressivity is identical; prefer source zero/symmetric physical shifts and justified structural prior. Finite-range stability conditional on response/offset/curvature/covariance bounds, not measured. 400 arithmetic assertions passed, no new image experiments or validated AI contribution. Step 3: [minimal response learner](research/RESEARCH_DIRECTION.md#step-3-result--minimal-structured-response-learner-2026-12-03) uses 3 odd/even stencils, 3 reference-only context features, 86-parameter MLP and paired physical source loss; C=I, exact reflection/common-affine intensity equivariance checked 902/902 on arithmetic fixtures, no network trained. Compare matched ridge and direct constrained learners; no novelty established. Step 4: [R5–R6](research/RESEARCH_DIRECTION.md#step-4-result--direct-prior-art-equivalence-and-directional-response-gate-2026-12-03) identifies restricted filter equivalence to ICCV1999, learned filter overlap ICCV2001/NeurIPS2016, and exact conditional oracle variance headroom beyond scalar calibration. 1200 arithmetic checks pass; no image experiment. Keep candidate frozen; first test measurable, predictable noncollinear response, reject if no classical gap. Step 5a: [R7 protocol](research/RESEARCH_DIRECTION.md#step-5a--directional-response-diagnostic-protocol-2026-12-03) specifies disjoint target-block cross energies, 10% provisional practical headroom contrast, matched controls and explicit evidence/stop rules. 28 arithmetic checks over 1280 stipulated pairs; no physical scores. Existing audited data do not establish signed independent repeat blocks. Next obtain eligible inputs, not a broad search; numerical acquisition settings provisional. Physical v124/v169 gate remains; no new threshold or independent data. Pause broad surveys, comparator proliferation and historical empirical/synthetic branches. Update only when a substantive milestone or decision changes. Historical records below are unchanged, not the current action list.
@@ -305,3 +309,6 @@ Step 4 (2026-12-03): direct prior-art overlap and conditional directional headro
 
 
 Step 5a (2026-12-03): pre-scoring directional diagnostic specified; independent signed repeat blocks and metrology missing from verified records. Step 5b blocked; no new model or image result.
+
+
+H-P1 (2026-12-03): user-directed pseudo-space theory extension, P1–P3 and 200 checks; previous H-R1 retained without physical scoring. No new empirical results or universal superiority. Next specific physical law, not broad survey.

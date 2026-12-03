@@ -2,6 +2,8 @@
 
 **Decision (2026-12-03, user approved):** replace open-ended exploration with one theory-led method-design track. This supersedes the previous pause only for focused theory/method design, not physical confirmation or rejected empirical branches. Prior results are evidence and constraints, not the active roadmap. Target CVPR/ICCV/ECCV; no established novelty or acceptance claim.
 
+**Active theoretical extension (user request, 2026-12-03):** [H-P1 pseudo-space residual transfer](PSEUDO_SPACE_THEORY.md) now takes priority over Step 5b while the physical-input dependency remains. Preserve H-R1 candidate and prior protocol; no empirical rejection or topic switch. Next derive a concrete physics-grounded common residual representation before learning.
+
 ## 1. Fixed research question
 
 Can a learned, task-specific physical response improve continuous relative subpixel localization under an imperfect image-formation prior, without reconstructing the whole imaging system, and beyond matched classical and direct learned estimators?
