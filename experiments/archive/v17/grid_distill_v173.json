@@ -1,0 +1,39 @@
+{
+  "checks": 802,
+  "max_normal_equation_error": 5.10702591327572e-15,
+  "seed": 173,
+  "numpy": "2.3.5",
+  "rows": [
+    {
+      "lambda": 0,
+      "fine_mse": 0.0,
+      "fine_abs_error": 0.0,
+      "coarse_mse": 0.0625
+    },
+    {
+      "lambda": 0.25,
+      "fine_mse": 0.0025000000000000005,
+      "fine_abs_error": 0.05,
+      "coarse_mse": 0.0625
+    },
+    {
+      "lambda": 1,
+      "fine_mse": 0.015625,
+      "fine_abs_error": 0.125,
+      "coarse_mse": 0.0625
+    },
+    {
+      "lambda": 4,
+      "fine_mse": 0.04000000000000001,
+      "fine_abs_error": 0.2,
+      "coarse_mse": 0.0625
+    },
+    {
+      "lambda": 9,
+      "fine_mse": 0.050625,
+      "fine_abs_error": 0.225,
+      "coarse_mse": 0.0625
+    }
+  ],
+  "weighted_student": 0.625
+}
