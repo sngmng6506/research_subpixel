@@ -1,4 +1,4 @@
-# Research status — 2026-12-03 (v20.1; alternative scope feasibility)
+# Research status — 2026-12-03 (v20.2; direct prior-art falsification)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -234,3 +234,5 @@ v20.0 (2026-12-03): [scope and paired label uncertainty](research/PROSPECTIVE_VA
 
 
 v20.1 (2026-12-03): [multi-point scope feasibility](research/MULTIPOINT_SCOPE_V201.md). Explore alternative continuous point-set localization without discarding original metrology gate. Prior art screen rejects generic PSF learning/centroiding as novelty. Pinned deepBlink one-slot encoder confirms known grid collision limitation. DERIVED two-point uniform grid collision probability; actual 20-point manual test CSV, 1140 pair checks, default h=4 zero collisions, h=8+ possible (not representative or image scores). Full benchmark NPZs/weights/licenses unverified; next audit actual density and representation headroom before any method development. No final pivot, physical validation or new AI contribution; all earlier stops retained.
+
+v20.2 (2026-12-03): [direct prior-art falsification](research/MULTIPOINT_SCOPE_V201.md#v202--direct-prior-art-falsification-2026-12-03). Piscis explicitly addresses deepBlink grid collisions (58/220 annotated experimental images >5% training-label omissions at h=4); original deepBlink reports ~.0003% multi-spot cells, different denominator. Pinned source and pinned HF file listing inspected, experimental Gaussian-refined/merged labels are proxies. Close generic collision-removal candidate; no new scores, physical claim or established novelty. Original deepBlink full NPZ and actual Piscis bytes not obtained; original gates retained.
