@@ -1,4 +1,4 @@
-# Research status — 2026-12-03 (v20.7; matched optical-model benchmark intake)
+# Research status — 2026-12-03 (v20.9; generator conventions and split audit)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -250,3 +250,6 @@ v20.7 (2026-12-03): [matched-coordinate optical-model benchmark intake](research
 
 
 v20.8 (2026-12-03): [frame attribution counterexample](research/MULTIPOINT_SCOPE_V201.md#v208--frame-attribution-and-pooled-label-evaluation-counterexample-2026-12-03). Original Deep-STORM training 4956 coordinates cyclically reassigned across frames while preserving every frame count and pooled multiset; all IDs change frame. Actual one-to-one matches 0/13/229 at 0/10/50nm vs 4956 each for identity. Evaluation sanity check only, not inference or test performance. EPFL archive still DNS blocked; no pooled substitute. Preserve concurrent v207 NAIRR intake, next inspect generator/conventions and distinct hypothesis before scoring; all physical/comparator stops unchanged.
+
+
+v20.9 (2026-12-03): [generator conventions and split audit](research/MULTIPOINT_SCOPE_V201.md#v209--generator-conventions-and-split-leakage-audit-2026-12-03). Both original generator ZIPs decoded, 26/26 entries pass size/CRC32; source verifies row=y/column=x, seed 1514, last-frame overwrite, asymmetric Airy quadrature (DERIVED 9.99nm/axis shift vs matched midpoint discretization, not observed estimation bias). Original TIFFs: only empty frame #878 all zero in both. Chronological 80:20 split: 217/245 latter IDs shared; 1475/1503 latter activation events from seen IDs. UGIA theoretical truth-plus-noise reference not image-only baseline. No MATLAB execution, scoring, training or held-out access. Require correct forward-model conventions, independent scenes and distinct literature-supported question before simulator scoring; physical and comparator gates unchanged.
