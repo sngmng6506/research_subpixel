@@ -191,3 +191,6 @@ v18.1/18.2 (2026-12-03): [v15 archive handoff](experiments/archive/v15/README.md
 
 
 v18.3 (2026-12-03): [v14 Star5 archive](experiments/archive/v14/README.md) preserves ten local original code/report files (9 historical SHA256 matches, information_audit.json newly hashed), four exact replays of response/multiscale/information/dimension with verified original TIFFs and frozen pilot. Four new remote files plus three previously archived scripts verified 7/7; three reports remain ZIP-only. Pilot fits and v143–148 standalone JS checks not rerun. No new scientific performance claim; physical and LIIF-S gates unchanged.
+
+
+v18.4 (2026-12-03): [unified reproducibility index](experiments/archive/README.md), 70 memberships -> 62 unique originals (31 source + 31 JSON, eight exact duplicates); 47/47 committed blobs verified at e0575c3; 15 JSON package-only. Tested read-only SHA256 verifier and manifest: 62/62 bundle, 7/7 known inputs, simulated repo layout 47/47, corruption/missing rejection. Consolidated ZIP local, CRC and all 62 member hashes verified; not GitHub asset. Prior 19/19 replays not repeated; no new scientific scores. Close routine backward archive expansion, prioritize concrete missing dependencies and independent physical/LIIF-S evidence. Earlier history not exhaustively audited; v124/v169/v171 unchanged.
