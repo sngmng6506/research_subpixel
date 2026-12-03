@@ -265,3 +265,6 @@ v21.2 (2026-12-03): [CMM formula and raster audit](research/DATA_ACQUISITION_V17
 
 
 v21.3 (2026-12-03): [legacy inspection-log cross-reference](research/DATA_ACQUISITION_V170.md#v213--legacy-inspection-log-cross-reference-2026-12-03). Both original OLE/BIFF XLS files decoded; CCD4 45/45 IDs match CMM workbook, Q=2*K exactly, P=100*N/H (equipment outer average diameter), Q=100*J/B (CMM inner diameter). Not independent second CMM truth; radial/diametral and image/plane/calibration/uncertainty unresolved. Unsent author clarification prepared; stop duplicate metadata/worksheet searches and no geometry scoring until new evidence. Physical and prior novelty gates unchanged.
+
+
+v21.4 (2026-12-03): [quantized supervision and tolerance identifiability](research/PROSPECTIVE_VALIDATION_GATE_V124.md#v214--quantized-supervision-and-tolerance-identifiability-2026-12-03). DERIVED original stochastic rounding identifies conditional mean but not tolerance utility; known independent randomized threshold identifies CDF (standard current-status regression). 1001 exact four-atom multisets, 35/41 equal-mean classes have different optimal tolerance mass. Primary prior art on randomized heatmaps/dither/interval learning/current status rejects generic novelty. No actual annotation channel, image scoring or new method; do not expand synthetic branch. Prior gates unchanged.
