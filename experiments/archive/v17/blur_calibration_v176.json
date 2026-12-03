@@ -1,0 +1,155 @@
+{
+  "seed": 176,
+  "checks": 2149,
+  "lp_solves": 200,
+  "max_lp_error": 1.2650991365603659e-12,
+  "max_quantile_bound_violation": 0.0,
+  "rows": [
+    {
+      "sigma": 0.0,
+      "segments": 1,
+      "noiseless_radius": 0.023809523809523836,
+      "noise_radius": 0.02857142857142858
+    },
+    {
+      "sigma": 0.0,
+      "segments": 2,
+      "noiseless_radius": 0.0,
+      "noise_radius": 0.0052631578947368585
+    },
+    {
+      "sigma": 0.0,
+      "segments": 4,
+      "noiseless_radius": 0.0,
+      "noise_radius": 0.0052631578947368585
+    },
+    {
+      "sigma": 0.01,
+      "segments": 1,
+      "noiseless_radius": 0.023806778015043217,
+      "noise_radius": 0.0285708309862672
+    },
+    {
+      "sigma": 0.01,
+      "segments": 2,
+      "noiseless_radius": 0.00039926021255426436,
+      "noise_radius": 0.005456909306305102
+    },
+    {
+      "sigma": 0.01,
+      "segments": 4,
+      "noiseless_radius": 0.0003992602125542921,
+      "noise_radius": 0.00545690930630513
+    },
+    {
+      "sigma": 0.1,
+      "segments": 1,
+      "noiseless_radius": 0.020923581947181302,
+      "noise_radius": 0.025877760674833772
+    },
+    {
+      "sigma": 0.1,
+      "segments": 2,
+      "noiseless_radius": 0.003952184198702302,
+      "noise_radius": 0.008963949841926055
+    },
+    {
+      "sigma": 0.1,
+      "segments": 4,
+      "noiseless_radius": 0.0030176592867728613,
+      "noise_radius": 0.008019531974416322
+    },
+    {
+      "sigma": 0.25,
+      "segments": 1,
+      "noiseless_radius": 0.015949200506207517,
+      "noise_radius": 0.021176823727042188
+    },
+    {
+      "sigma": 0.25,
+      "segments": 2,
+      "noiseless_radius": 0.006306915043484851,
+      "noise_radius": 0.011545429758181541
+    },
+    {
+      "sigma": 0.25,
+      "segments": 4,
+      "noiseless_radius": 0.0031392324484907363,
+      "noise_radius": 0.00837758230002697
+    },
+    {
+      "sigma": 0.5,
+      "segments": 1,
+      "noiseless_radius": 0.013500416916468028,
+      "noise_radius": 0.020821718602061418
+    },
+    {
+      "sigma": 0.5,
+      "segments": 2,
+      "noiseless_radius": 0.006347043107652911,
+      "noise_radius": 0.013670746103326581
+    },
+    {
+      "sigma": 0.5,
+      "segments": 4,
+      "noiseless_radius": 0.0031366552248520696,
+      "noise_radius": 0.010460709571252585
+    },
+    {
+      "sigma": 1.0,
+      "segments": 1,
+      "noiseless_radius": 0.01275750881739815,
+      "noise_radius": 0.025814134215613044
+    },
+    {
+      "sigma": 1.0,
+      "segments": 2,
+      "noiseless_radius": 0.006280381594821666,
+      "noise_radius": 0.019337866367490547
+    },
+    {
+      "sigma": 1.0,
+      "segments": 4,
+      "noiseless_radius": 0.0031287478643566846,
+      "noise_radius": 0.01618641924669742
+    },
+    {
+      "sigma": 5.0,
+      "segments": 1,
+      "noiseless_radius": 0.012510387105583665,
+      "noise_radius": 0.07528199945796574
+    },
+    {
+      "sigma": 5.0,
+      "segments": 2,
+      "noiseless_radius": 0.006251295471736723,
+      "noise_radius": 0.06902305680607773
+    },
+    {
+      "sigma": 5.0,
+      "segments": 4,
+      "noiseless_radius": 0.0031251618432569517,
+      "noise_radius": 0.06589696007084081
+    },
+    {
+      "sigma": 50.0,
+      "segments": 1,
+      "noiseless_radius": 0.012500103906026072,
+      "noise_radius": 0.5
+    },
+    {
+      "sigma": 50.0,
+      "segments": 2,
+      "noiseless_radius": 0.006250012987743053,
+      "noise_radius": 0.5
+    },
+    {
+      "sigma": 50.0,
+      "segments": 4,
+      "noiseless_radius": 0.0031250016232497457,
+      "noise_radius": 0.5
+    }
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}
