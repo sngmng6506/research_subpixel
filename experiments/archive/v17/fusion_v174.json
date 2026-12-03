@@ -1,0 +1,44 @@
+{
+  "seed": 174,
+  "numpy": "2.3.5",
+  "cases": 200,
+  "assertion_statements": 801,
+  "max_absolute_difference": 4.218847493575595e-15,
+  "example": {
+    "compressed": 0.1724137931034483,
+    "joint": 0.13846153846153847,
+    "relative_mse_reduction": 0.19692307692307698
+  },
+  "sweep": [
+    {
+      "nuisance_variance": 0,
+      "compressed": 0.1111111111111111,
+      "joint": 0.1111111111111111
+    },
+    {
+      "nuisance_variance": 0.1,
+      "compressed": 0.12727272727272726,
+      "joint": 0.12328767123287672
+    },
+    {
+      "nuisance_variance": 0.5,
+      "compressed": 0.15789473684210528,
+      "joint": 0.13513513513513511
+    },
+    {
+      "nuisance_variance": 1,
+      "compressed": 0.1724137931034483,
+      "joint": 0.13846153846153847
+    },
+    {
+      "nuisance_variance": 2,
+      "compressed": 0.18367346938775508,
+      "joint": 0.14049586776859505
+    },
+    {
+      "nuisance_variance": 5,
+      "compressed": 0.19266055045871558,
+      "joint": 0.14186851211072665
+    }
+  ]
+}
