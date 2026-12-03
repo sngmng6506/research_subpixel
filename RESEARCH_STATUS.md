@@ -1,4 +1,4 @@
-# Research status — 2026-12-02 (v15.2; reference-weight identifiability / Star5 v15.0 audit)
+# Research status — 2026-12-03 (v18.6; artifact recovery / comparator capture handoff)
 ## Research question
 Continuous relative subpixel displacement from discrete images under uncertain imaging physics, especially reliable measurement at ±0.1 μm (~±0.01205 px in historical DIC setup). Absolute localization is a distinct problem. Need a meaningful, recoverable error source beyond classical calibration before developing AI. Target CVPR/ICCV/ECCV conditional on demonstrated novelty; no established contribution.
 
@@ -200,3 +200,5 @@ v18.5 (2026-12-03): [ANNDSS comparator audit](research/ANNDSS_SELECTOR_AUDIT_V18
 
 
 v18.6: [ANNDSS artifact recovery and handoff](research/ANNDSS_SELECTOR_AUDIT_V185.md). Original v185 source+report now remote (2/2 blob readback, original SHA256 match); fresh replay byte-identical and independent enumeration agrees. ANN.mat supported base64 attempt exceeds connector message limit, no MATLAB/Octave; original inference remains blocked. Minimal actual-prediction MAT export specified, unexecuted. No new algorithm or scientific result; stop ANNDSS variants until actual outputs, maintain physical evidence and LIIF-S blockers.
+
+v18.6 (2026-12-03): [ANNDSS artifact recovery and capture handoff](research/ANNDSS_SELECTOR_AUDIT_V185.md#artifact-recovery-and-capture-handoff-2026-12-03). Original Python/JSON recovered from library, 2/2 historical SHA256 and pinned committed Git blob matches; main already advanced through 6eea31b/31e5b005, no duplicate artifact commit or enumeration. Static upstream audit: returned ANNData lacks gradient guards and overwrites scalar selected index; actual per-query arrays must be captured before return. Proposed debugger capture without upstream source change documented. ANN.mat tree metadata verified (60,842,420 bytes; binary not obtained); DNS and MATLAB/Octave unavailable. No actual ANN outputs, new scores, or novel theory. Stop comparator extensions until original fixed predictions/runtime or independent physical evidence arrives; v124/v169/v171, LIIF-S and H-FINAL gates unchanged.
