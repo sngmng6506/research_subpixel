@@ -1,6 +1,8 @@
 # Research status — 2026-12-04 (physical concept reparameterization)
 
 ## Active handoff
+PR5c: [minimal physical auxiliary state](research/RESEARCH_DIRECTION.md). Exact linear auxiliary rank on observation nullspace, alias-group distinct blur exponents, task-weighted minimax truncated SVD bound; full preactivation replay may need all missing information. Next PR5d local task-specific Jacobian/rank budget and matched replay/PCA controls on frozen low-level localizer; PR5a/PR5b matched comparison still open. No new empirical run or novelty claim.
+
 PR5b: [classical spatial blur controls](research/RESEARCH_DIRECTION.md). Frozen pretrained/random stem diagnostic, circular stride1 exact, sharp alias/stride and ReLU/pool mismatches, zero-pad boundary confound. Reduced 8-object per family single-dose run after timeout; no matched PR5a comparison or suffix fidelity. Next PR5c matched spatial vs learned and preactivation replay, derive minimal retained information for low-level localization. No generic backbone or novelty claim.
 
 PR5a executed: [channel-affine blur operator screen](research/RESEARCH_DIRECTION.md#pr5a--executed-channel-affine-blur-operator-screen-2026-12-04). Held-out stem exp activation NRMSE .458/.362/.315 at v=.125/1/2; deep layer4 unstable, random control often better deeper; no generic backbone claim. Next restrict to early spatial features, classical feature-grid blur and preactivation controls, stable generator and fresh held-out conditions; only then consider task-specific localization backbone. Source and JSON local, no remote code upload or actual metrology evidence. Semigroup identity by construction, not learned evidence.
