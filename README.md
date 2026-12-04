@@ -1,7 +1,10 @@
 # Subpixel Localization Research
 
 ## Active research direction (2026-12-04)
-**Physics-Guided Neural Architecture for Subpixel Localization** — user-approved A1 exploration. Test physical inductive bias against matched classical and learned controls for precision, data efficiency and OOD. [Active A1 and prior results](research/RESEARCH_DIRECTION.md); continuous tracking is downstream. No established novelty or measured advantage. The following earlier direction is historical.
+**Prediction-Preserving Physical Concept Reparameterization** — user-approved PR1–PR2. Reorganize frozen model representations into physically grounded optical/geometry blocks while preserving predictions; validate finite physical interventions rather than claiming interpretability from coordinate labels. [Active PR and historical evidence](research/RESEARCH_DIRECTION.md). Subpixel metrology first, pretrained vision backbone/VLM conditional. No established novelty or empirical validation.
+
+## Historical architecture direction (2026-12-04)
+**Physics-Guided Neural Architecture for Subpixel Localization** — user-approved A1 exploration. Test physical inductive bias against matched classical and learned controls for precision, data efficiency and OOD. [Historical A1 and prior results](research/RESEARCH_DIRECTION.md); continuous tracking is downstream. No established novelty or measured advantage. The following earlier direction is historical.
 
 ## Historical research direction (2026-12-03)
 **Physics-Informed Subpixel Localization under Imperfect Physical Priors**
