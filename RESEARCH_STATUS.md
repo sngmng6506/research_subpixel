@@ -1,6 +1,8 @@
 # Research status — 2026-12-04 (physical concept reparameterization)
 
 ## Active handoff
+PR3: [finite intervention and interaction obstruction](research/RESEARCH_DIRECTION.md). Exact donor edit activation condition, output-only counterexample, mixed four-corner contrast obstructs exclusive fixed blocks; additive surrogate worst-corner lower bound ||M||/4. Even commuting gain/blur interact in pixel activation. Next PR4 frozen pretrained vision feasibility and held-out four-corner/physical dose tests against matched probe/DAS/replay/random controls. No actual model activation evidence or novelty confirmation. PR1–PR2 remain prerequisites.
+
 User-approved PR pivot: [PR1–PR2](research/RESEARCH_DIRECTION.md). Freeze teacher; exact function-preserving cut transform, local/global direct-sum separability and two-line condition-number versus leakage bound (classical Wielandt geometry). Physical edits correspond to original-coordinate oblique projectors; coordinate separation alone does not establish causal mechanism. Next PR3 finite calibrated intervention and composition checks, random controls, DAS/probe/replay comparison, then frozen model test. No activation experiment, independent proof review or novelty confirmation. A2 paused; historical evidence and physical gates preserved.
 
 ## Historical architecture handoff (preserved)
