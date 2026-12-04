@@ -1,6 +1,8 @@
 # Research status — 2026-12-04 (physical concept reparameterization)
 
 ## Active handoff
+PR4b executed frozen pretrained ResNet-18 comparison using user-supplied hash-checked checkpoint: [results](research/RESEARCH_DIRECTION.md#pr4b--executed-frozen-pretrained-resnet-18-comparison-2026-12-04). Three random controls reproduced exactly. Deeper pretrained layers show larger normalized physical interactions and smaller local shift-blur angles on synthetic textures; not evidence of causal physical modularity. Next PR4c/PR5 pixel baseline and held-out low-complexity dose-conditioned operator test; no alignment or actual metrology validation yet. Checkpoint blocker resolved.
+
 PR4a executed random ResNet-18 controls: [results](research/RESEARCH_DIRECTION.md). 32 textures, six digital conditions, three initialization seeds; nonzero interactions without training. Official pretrained checkpoint acquisition blocked; no pretrained results, learned alignment or physical validation. Local script/JSON delivered, not remote. Next PR4b obtain checkpoint and run matched pixel/random/pretrained controls and held-out alignment. Preserve evidence gates.
 
 PR3: [finite intervention and interaction obstruction](research/RESEARCH_DIRECTION.md). Exact donor edit activation condition, output-only counterexample, mixed four-corner contrast obstructs exclusive fixed blocks; additive surrogate worst-corner lower bound ||M||/4. Even commuting gain/blur interact in pixel activation. Next PR4 frozen pretrained vision feasibility and held-out four-corner/physical dose tests against matched probe/DAS/replay/random controls. No actual model activation evidence or novelty confirmation. PR1–PR2 remain prerequisites.
