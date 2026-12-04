@@ -1,6 +1,8 @@
 # Research status — 2026-12-04 (physical concept reparameterization)
 
 ## Active handoff
+PR6b executed: [PR5d–PR6b](research/RESEARCH_DIRECTION.md). k2 learned sensitivity distillation .01958 px vs local SVD .02101, response-only .03527, direct .06285; batch256 encoding ~97x faster than local SVD only (not end-to-end). One synthetic teacher and one auxiliary seed, no novelty or real metrology claim. PR5d–f backfilled from local evidence. Next PR6c matched cheap analytic gradient/optimized cache controls, independent seeds and OOD, full cost; stop if no substantive advantage. Source/results local only, prior physical gates intact.
+
 PR5c: [minimal physical auxiliary state](research/RESEARCH_DIRECTION.md). Exact linear auxiliary rank on observation nullspace, alias-group distinct blur exponents, task-weighted minimax truncated SVD bound; full preactivation replay may need all missing information. Next PR5d local task-specific Jacobian/rank budget and matched replay/PCA controls on frozen low-level localizer; PR5a/PR5b matched comparison still open. No new empirical run or novelty claim.
 
 PR5b: [classical spatial blur controls](research/RESEARCH_DIRECTION.md). Frozen pretrained/random stem diagnostic, circular stride1 exact, sharp alias/stride and ReLU/pool mismatches, zero-pad boundary confound. Reduced 8-object per family single-dose run after timeout; no matched PR5a comparison or suffix fidelity. Next PR5c matched spatial vs learned and preactivation replay, derive minimal retained information for low-level localization. No generic backbone or novelty claim.
