@@ -1,6 +1,9 @@
-# Research status — 2026-12-03 (physical explanation exploration)
+# Research status — 2026-12-04 (architecture exploration)
 
 ## Active handoff
+User-approved A1 pivot: [active direction and A1 phase head](research/RESEARCH_DIRECTION.md). Focus on measured architecture inductive bias, data efficiency and OOD under matched budgets; ST1–ST8 paused as primary research, retained as downstream application. A1 exact ideal phase and swap properties, convex-hull limitation; weighted POC/DPCN/Neural Phase Correlation overlap. Next A2 controlled synthetic prototype and matched classical/learned baselines; no training or scores yet, physical gates unchanged.
+
+## Historical handoffs (preserved)
 PX2–PX3: [physical explanation record](research/PHYSICAL_EXPLANATION.md) now derives selective linear calibration, uniform-gain response, exact cross-model explanation transfer and combined two-sided minimax radius. Same saved raw probes make old output explanations redundant; replay is the mandatory comparator. No demonstrated acquisition reduction, novelty or empirical validation. Next PX4 only if concrete shared physical law transfers across distinct baseline images beyond replay and matched classical calibration; actual model weights, independent signed probes and justified prior radius absent. No new localizer.
 
 User approves physical-unit explanation of frozen metrology AI. [PX1](research/PHYSICAL_EXPLANATION.md) defines physical output/error sensitivity and exact mixed-probe identifiability, shared calibration/Frobenius-ball explanation uncertainty and direct output-response comparator. Classical GUM/TCAV/causal concepts/optimal recovery overlaps; no novelty or empirical validation. Next PX2 concrete optical coupling and finite-intervention validity at matched budget; stop if classical response calibration suffices. M0–M8 paused; no new localizer or final venue/method pivot.
